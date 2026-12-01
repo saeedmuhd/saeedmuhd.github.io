@@ -202,3 +202,42 @@ a.box:hover{transform:translateY(-4px);border-color:var(--acc);box-shadow:0 10px
  .cvr p,.cvf{font-size:9.5pt;color:#444}
  a{color:inherit;text-decoration:none}
 }
+
+/* M3 explainer, scoped to .m3 so it follows the site's light/dark theme */
+.m3{--panel:#ffffff;--fg:#121426;--muted:#555a72;--grid:#e1e3ee;
+  --state:#d0602a;--couple:#2266b0;--ref:#7a8794;
+  --f-display:"Space Grotesk",Inter,sans-serif;--f-body:Inter,system-ui,sans-serif;--f-mono:ui-monospace,Menlo,Consolas,monospace;
+  font-size:15.5px;line-height:1.55}
+/* plain hex colours (not light-dark) because the canvases read them directly */
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .m3{--panel:#141831;--fg:#e9eaf6;--muted:#a4a8c2;--grid:#262a44;--state:#f08a4b;--couple:#6aa8ec;--ref:#8d99a6}}
+:root[data-theme="dark"] .m3{--panel:#141831;--fg:#e9eaf6;--muted:#a4a8c2;--grid:#262a44;--state:#f08a4b;--couple:#6aa8ec;--ref:#8d99a6}
+.m3 .col{max-width:1000px;display:flex;flex-direction:column;gap:18px}
+.m3 .lede{max-width:68ch;margin:0}
+.m3 .lede b{color:var(--state);font-weight:600}
+.m3 .lede i{color:var(--couple);font-style:normal;font-weight:600}
+.m3 .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.m3 .mode{font:500 .9rem var(--f-body);min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--grid);background:var(--panel);color:var(--fg);cursor:pointer}
+.m3 .mode[aria-pressed="true"]{border-color:var(--state);box-shadow:inset 0 0 0 1px var(--state)}
+.m3 .mode:focus-visible,.m3 .ctl:focus-visible{outline:2px solid var(--couple);outline-offset:2px}
+.m3 .ctl{font:500 .85rem var(--f-mono);min-height:44px;padding:8px 12px;border-radius:8px;border:1px solid var(--grid);background:transparent;color:var(--muted);cursor:pointer;margin-left:auto}
+.m3 .ctl+.ctl{margin-left:0}
+.m3 .stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px}
+.m3 .stage .wide{grid-column:1/-1}
+.m3 figure{margin:0;background:var(--panel);border:1px solid var(--grid);border-radius:12px;padding:10px 12px 8px;min-width:0}
+.m3 figcaption{font:500 .8rem var(--f-body);color:var(--muted);margin-bottom:4px}
+.m3 canvas{display:block;width:100%;height:300px}
+.m3 .wide canvas{height:220px}
+.m3 .caption{min-height:3.2em;max-width:72ch;margin:0;padding:10px 14px;border-left:3px solid var(--state);background:var(--panel);border-radius:0 8px 8px 0}
+.m3 .note{font-size:.85rem;color:var(--muted);margin:0;max-width:80ch}
+.m3 .keys{display:flex;flex-wrap:wrap;gap:14px;font-size:.85rem;color:var(--muted)}
+.m3 .sw{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px}
+.m3 .back{font-weight:600;text-decoration:none}
+@media (max-width:640px){.m3 .stage{grid-template-columns:minmax(0,1fr)}.m3 canvas{height:240px}.m3 .ctl{margin-left:0}}
+.demo.m3 .controls{gap:6px}
+.demo.m3 .mode{min-height:40px;padding:6px 10px;font-size:.85rem}
+.demo.m3 .caption{font-size:14px;min-height:0;padding:8px 12px;margin:4px 0 10px}
+.demo.m3 .fig{min-height:0}
+.demo.m3 canvas{height:240px}
+.demos{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.t-link{font-weight:600;text-decoration:none;font-size:15px}
+.t-link:hover{text-decoration:underline}
