@@ -6,7 +6,7 @@ const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const page=document.body.dataset.page;
-const PAGES=[['index.html','Home','home'],['research.html','Research','research'],['talks.html','Talks','talks'],['publications.html','Publications','publications'],['cv.html','CV','cv'],['contact.html','Contact','contact']];
+const PAGES=[['index.html','Home','home'],['research.html','Research','research'],['talks.html','Talks','talks'],['events.html','Events','events'],['publications.html','Publications','publications'],['cv.html','CV','cv'],['contact.html','Contact','contact']];
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const pd=s=>{const [y,m,d]=String(s||'').split('-').map(Number);return new Date(y||1970,(m||1)-1,d||1)};
 const ym=s=>{const [y,m]=String(s||'').split('-');return m?`${MON[+m-1]} ${y}`:(y||'')};
@@ -21,15 +21,30 @@ const upcoming=t=>pd(t.end||t.date)>=today;
 const setTheme=t=>{document.documentElement.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}};
 const themeIcon=()=>document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
 
+/* colour themes: 'indigo' is the site default (its colours can be changed in admin) */
+const PALS=[['indigo','Indigo','#8c98ff'],['ocean','Ocean','#4fd1e8'],['forest','Forest','#6fdc8c'],['sunset','Sunset','#ffa26b'],['graphite','Graphite','#9ca3af']];
+let SITECOL=null,SITEPAL='indigo';
+const userPal=()=>{try{return localStorage.getItem('palette')||''}catch(e){return''}};
+const curPal=()=>document.documentElement.dataset.palette||'indigo';
+const applyPal=p=>{const r=document.documentElement,st=r.style;
+ if(p&&p!=='indigo')r.dataset.palette=p;else delete r.dataset.palette;
+ ['--acc','--acc2','--deep'].forEach(k=>st.removeProperty(k));
+ if((!p||p==='indigo')&&SITECOL){const C=SITECOL;if(C.accent)st.setProperty('--acc',`light-dark(${C.accent},${C.accentDark||C.accent})`);if(C.highlight)st.setProperty('--acc2',C.highlight);if(C.header)st.setProperty('--deep',C.header)}};
+
 /* menu and footer (drawn before data loads) */
 const nav=$('#nav');
 let NAVL={};
 const drawNav=name=>{if(!nav)return;
  nav.innerHTML=`<div class="in"><a class="brand" href="index.html"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="9.5" fill="none" stroke="#7fe6f7" stroke-width="1.4"/><circle cx="11" cy="11" r="5.5" fill="none" stroke="#8c98ff" stroke-width="1.4"/><circle cx="11" cy="11" r="2" fill="#fff"/></svg>${esc(name)}</a>
+ <div class="pal"><button id="palBtn" aria-haspopup="true" aria-expanded="false" aria-label="Colour theme" title="Colour theme"><i></i></button><div class="palmenu" id="palMenu" role="menu" hidden><small>Colour theme</small>${PALS.map(p=>`<button role="menuitemradio" aria-checked="${curPal()===p[0]}" data-p="${p[0]}"><b style="background:${p[2]}"></b>${p[1]}</button>`).join('')}</div></div>
  <button class="tbtn" id="theme" aria-label="Switch light or dark theme" title="Light / dark">${themeIcon()?'☀':'☾'}</button>
  <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
  <div class="links">${PAGES.map(p=>`<a href="${p[0]}"${p[2]===page?' aria-current="page"':''}>${esc(NAVL[p[2]]||p[1])}</a>`).join('')}</div></div>`;
  const b=nav.querySelector('.burger');b.addEventListener('click',()=>{const o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+ const pb=$('#palBtn'),pm=$('#palMenu');
+ pb.addEventListener('click',e=>{e.stopPropagation();pm.hidden=!pm.hidden;pb.setAttribute('aria-expanded',!pm.hidden)});
+ pm.addEventListener('click',e=>{const b=e.target.closest('button[data-p]');if(!b)return;try{localStorage.setItem('palette',b.dataset.p)}catch(_){}applyPal(b.dataset.p);pm.querySelectorAll('button[data-p]').forEach(x=>x.setAttribute('aria-checked',x===b));pm.hidden=true;pb.setAttribute('aria-expanded',false);redraw.forEach(f=>f())});
+ document.addEventListener('click',e=>{if(!pm.hidden&&!e.target.closest('.pal')){pm.hidden=true;pb.setAttribute('aria-expanded',false)}});
  const t=$('#theme');t.addEventListener('click',()=>{setTheme(themeIcon()?'light':'dark');t.textContent=themeIcon()?'☀':'☾';redraw.forEach(f=>f())});
 };
 drawNav('Saeed Muhammad');
@@ -44,14 +59,31 @@ const IC={
  al:'<svg class="ic" viewBox="0 0 64 64"><path d="M4 50 H18 V10 C30 18 40 30 60 36" fill="none" stroke="var(--ink)" stroke-width="2.4"/><line x1="4" y1="38" x2="60" y2="38" stroke="var(--mut)" stroke-dasharray="3 3"/><circle cx="11" cy="38" r="4" fill="var(--acc2)"/></svg>',
  at:'<svg class="ic" viewBox="0 0 64 64"><ellipse cx="32" cy="32" rx="26" ry="10" fill="none" stroke="var(--acc)" stroke-width="2"/><ellipse cx="32" cy="32" rx="26" ry="10" fill="none" stroke="var(--cy)" stroke-width="2" transform="rotate(60 32 32)"/><circle cx="32" cy="32" r="4" fill="var(--acc2)"/></svg>'
 };
+const HV=['map','waves','orbits','spectrum','field'];
+let HSTYLE=HV[Math.floor(Math.random()*HV.length)];
+const HDR={
+ waves:(c,W,H,t)=>{c.clearRect(0,0,W,H);const a=css('--hi')||'#7fe6f7',b=css('--hi2')||'#8c98ff';c.lineWidth=1.6;
+  for(let j=0;j<7;j++){c.beginPath();const yc=H*(.18+.11*j),x0=((t*40+j*90)%(W+240))-120,w=W*.18;c.strokeStyle=j%2?b:a;c.globalAlpha=.25+.08*j;
+   for(let x=0;x<=W;x+=4){const env=Math.exp(-(((x-x0)/w)**2)),y=yc+H*.08*env*Math.sin(.045*x-t*3+j)+H*.012*Math.sin(.01*x+j);x?c.lineTo(x,y):c.moveTo(x,y)}c.stroke()}c.globalAlpha=1},
+ orbits:(c,W,H,t)=>{c.clearRect(0,0,W,H);const a=css('--hi')||'#7fe6f7',b=css('--hi2')||'#8c98ff',cx0=W*.6,cy0=H*.5;c.lineWidth=1.4;
+  for(let j=0;j<4;j++){const rx=W*(.16+.09*j),ry=H*(.16+.07*j),rot=j*.8+t*.05*(j%2?1:-1);c.strokeStyle=j%2?b:a;c.globalAlpha=.45;c.beginPath();c.ellipse(cx0,cy0,rx,ry,rot,0,7);c.stroke();
+   const th=t*(.9-.15*j)+j*2,x=cx0+rx*Math.cos(th)*Math.cos(rot)-ry*Math.sin(th)*Math.sin(rot),y=cy0+rx*Math.cos(th)*Math.sin(rot)+ry*Math.sin(th)*Math.cos(rot);
+   c.globalAlpha=1;c.fillStyle='#fff';c.beginPath();c.arc(x,y,3.2,0,7);c.fill()}
+  c.fillStyle=a;c.beginPath();c.arc(cx0,cy0,6,0,7);c.fill();c.globalAlpha=1},
+ spectrum:(c,W,H,t)=>{c.clearRect(0,0,W,H);const a=css('--hi')||'#7fe6f7',b=css('--hi2')||'#8c98ff';c.lineWidth=1.8;
+  for(let j=0;j<5;j++){const q=2.5*Math.sin(t*.25+j*1.3),e0=W*(.25+.14*j),g=W*.035,base=H*(.85-.13*j);c.strokeStyle=j%2?b:a;c.globalAlpha=.3+.13*j;c.beginPath();
+   for(let x=0;x<=W;x+=3){const e=(x-e0)/g,sv=(q+e)**2/(1+e*e),y=base-H*.05*Math.min(sv,12)/3;x?c.lineTo(x,y):c.moveTo(x,y)}c.stroke()}c.globalAlpha=1},
+ field:(c,W,H,t)=>{c.clearRect(0,0,W,H);const a=css('--hi')||'#7fe6f7',b=css('--hi2')||'#8c98ff',yc=H*.5;c.lineWidth=2;c.strokeStyle=b;c.globalAlpha=.55;c.beginPath();
+  for(let x=0;x<=W;x+=3){const y=yc+H*.22*Math.sin(.02*x-t*2.2)*Math.exp(-(((x-W*.6)/(W*.35))**2));x?c.lineTo(x,y):c.moveTo(x,y)}c.stroke();
+  c.fillStyle=a;for(let k=0;k<26;k++){const ph=(t*.35+k/26)%1,x=W*.25+ph*W*.75,y=yc+H*.18*Math.cos(.02*x-t*2.2+k)*ph+(k%2?1:-1)*H*.25*ph*ph;c.globalAlpha=1-ph;c.beginPath();c.arc(x,y,2.6,0,7);c.fill()}
+  c.globalAlpha=1}
+};
 const kindCls=k=>({Talk:' tk','Invited talk':' tk',Poster:' p',Milestone:' ms',Attended:' ms'}[k]||'');
 
 function applySite(S){
  if(!S)return;
- const C=S.colors||{},r=document.documentElement.style;
- if(C.accent)r.setProperty('--acc',`light-dark(${C.accent},${C.accentDark||C.accent})`);
- if(C.highlight)r.setProperty('--acc2',C.highlight);
- if(C.header)r.setProperty('--deep',C.header);
+ SITECOL=S.colors||{};SITEPAL=S.palette||'indigo';applyPal(userPal()||SITEPAL);
+ if(S.header&&S.header!=='rotate'&&HV.includes(S.header))HSTYLE=S.header;
  NAVL=S.nav||{};
  const pg=(S.pages||{})[page];
  if(pg){const h=$('.ph h1'),p=$('.ph p');if(h&&pg.title&&page!=='cv')h.textContent=pg.title;if(p&&page!=='cv'){if(pg.subtitle)p.textContent=pg.subtitle;else p.remove()}document.title=`${pg.title||document.title.split(' — ')[0]} — ${document.title.split(' — ').pop()}`}
@@ -132,6 +164,28 @@ function render(D){
   if(prof.length)set('profiles','Also on '+prof.map(l=>`<a href="${esc(l.url)}">${esc(l.label)}</a>`).join(' · '));
  }
 
+ /* events: upcoming conferences, schools, visits and fellowship deadlines; past items hide themselves */
+ if(page==='events'){
+  const E=(D.events||[]).map((e,i)=>({...e,i})),KIND=['All',...new Set(E.map(e=>e.kind))];let cur='All';
+  const start=e=>/^\d{4}$/.test(e.date)?null:pd(e.date+(e.date.length===7?'-01':''));
+  const isPast=e=>{if(/^\d{4}$/.test(e.date))return +e.date<today.getFullYear();const end=e.end?pd(e.end):start(e);if(e.date.length===7&&!e.end){const d=start(e);return new Date(d.getFullYear(),d.getMonth()+1,0)<today}return end<today};
+  const when=e=>/^\d{4}$/.test(e.date)?`${e.date}, rolling`:e.date.length===7?ym(e.date):fmt(e.date,e.end);
+  const dd=e=>e.deadline?Math.round((pd(e.deadline)-today)/864e5):null;
+  const stars=n=>'★'.repeat(+n||0)+'☆'.repeat(3-(+n||0));
+  const dls=E.filter(e=>e.deadline&&dd(e)>=0).sort((a,b)=>pd(a.deadline)-pd(b.deadline)).slice(0,4);
+  set('dls',dls.map(e=>{const n=dd(e);return `<div class="dl"><div class="when">${n===0?'Today':n===1?'Tomorrow':`in ${n} days`}</div><b>${esc(e.title)}</b><span>${fmt(e.deadline)}${e.est?' (expected)':''}</span></div>`}).join(''));
+  const card=e=>`<li class="ev"><div class="d">${when(e)}</div><div><h3>${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>`:esc(e.title)}</h3><p>${esc(e.place)}</p>${e.note?`<p>${esc(e.note)}</p>`:''}${e.deadlineText||e.deadline?`<p class="ddl">Deadline: ${e.deadline?fmt(e.deadline)+(e.est?' (expected)':'')+(e.deadlineText?' · ':''):''}${esc(e.deadlineText||'')}</p>`:''}<div class="meta"><span>${esc(e.kind)}</span>${e.funding?`<span class="fund">${esc(e.funding)}</span>`:''}${e.priority?`<span class="pr" title="Priority for my career: ${e.priority} of 3">${stars(e.priority)}</span>`:''}</div></div></li>`;
+  const sortK=e=>start(e)||new Date(+e.date,11,31);
+  const fl=$('#efilters');
+  const draw=()=>{const r=E.filter(e=>cur==='All'||e.kind===cur);const up=r.filter(e=>!isPast(e)).sort((a,b)=>sortK(a)-sortK(b)),old=r.filter(isPast);
+   set('evs',up.length?up.map(card).join(''):'<li class="empty">Nothing upcoming in this category.</li>');
+   set('evPast',old.length?`<details class="past"><summary>Past (${old.length})</summary><ul class="evs">${old.map(card).join('')}</ul></details>`:'')};
+  fl.innerHTML=KIND.map(k=>`<button class="chip" aria-pressed="${k===cur}">${esc(k)}</button>`).join('');
+  fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.textContent;fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+  draw();
+  if(D.eventsUpdated)set('evUpd',`List last checked on ${fmt(D.eventsUpdated)}. Dates marked "expected" are estimates from previous years; always confirm on the event page.`);
+ }
+
  /* contact */
  if(page==='contact'){
   set('clinks',`<a href="mailto:${esc(P.email)}">Email<span>${esc(P.email)}</span></a>`+(P.links||[]).filter(l=>l.url).map(l=>`<a href="${esc(l.url)}">${esc(l.label)}<span>${esc(l.text||l.url)}</span></a>`).join(''));
@@ -142,7 +196,9 @@ function render(D){
  /* CV page */
  if(page==='cv'){
   const per=(a,b)=>`${ym(a)} – ${b?ym(b):'present'}`;
-  set('cvHead',`<h1>${esc(P.name)}</h1><p>${esc(P.position)}, ${esc(P.group)}<br>${esc(P.department)}<br>${esc(P.email)} · saeedmuhd.github.io</p>`);
+  const lk=(re)=>(P.links||[]).find(l=>l.url&&re.test(l.url));const li=lk(/linkedin/i),gi=lk(/github\.com/i),oi=lk(/orcid/i),sc=lk(/scholar/i);
+  const al=(u,t)=>`<a href="${esc(u)}">${esc(t)}</a>`;
+  set('cvHead',`<h1>${esc(P.name)}</h1><p>${esc(P.position)}, ${esc(P.group)}<br>${esc(P.department)}<br>${al('mailto:'+P.email,P.email)} · ${al('https://saeedmuhd.github.io','saeedmuhd.github.io')}${li?' · '+al(li.url,li.text||'LinkedIn'):''}${gi?' · '+al(gi.url,gi.text||'GitHub'):''}${oi?' · '+al(oi.url,'ORCID'):''}${sc?' · '+al(sc.url,'Google Scholar'):''}</p>`);
   if(P.cv)set('cvDl',`<a class="btn p" href="${esc(P.cv)}" download>Download PDF</a>`);
   const sec=(t,h)=>h?`<section class="cvs"><h2>${t}</h2>${h}</section>`:'';
   const row=(l,b,d)=>`<div class="cvr"><span class="cvl">${l}</span><div>${b}${d?`<p>${d}</p>`:''}</div></div>`;
@@ -160,17 +216,25 @@ function render(D){
  }
 }
 
+/* Edit button: appears only in a browser that is signed in to admin.html (the sign-in is kept on this device) */
+{let on=false;try{on=!!(localStorage.getItem('gh_tok')||sessionStorage.getItem('gh_tok'))}catch(e){}
+ const TAB={home:'news',research:'projects',talks:'talks',events:'events',publications:'pubs',cv:'cv',contact:'profile'};
+ if(on&&page!=='404')document.body.insertAdjacentHTML('beforeend',`<a class="editfab" href="admin.html#${TAB[page]||'site'}" title="Edit, upload or remove content">✎ Edit this page</a>`)}
+
 fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(render).catch(()=>{
  const m=$('main');if(m)m.insertAdjacentHTML('afterbegin','<div class="band"><div class="wrap note">Content could not be loaded. If you opened this file directly from your computer, use VS Code Live Server or view the site online.</div></div>');
 });
 
-/* momentum-map animation (home hero and page headers) */
-const stops=[[10,15,51],[30,45,170],[39,65,255],[34,211,238],[255,255,255]];
+/* header animations. The home hero always shows the momentum map; inner-page headers
+   rotate between several physics pictures on each visit (or use one fixed style, set in admin). */
+const MAPST={indigo:[[10,15,51],[30,45,170],[39,65,255],[34,211,238],[255,255,255]],ocean:[[6,26,38],[8,80,100],[20,150,170],[94,234,212],[255,255,255]],forest:[[10,30,18],[24,90,44],[70,170,80],[190,240,110],[255,255,255]],sunset:[[34,10,24],[130,32,64],[235,95,60],[255,190,110],[255,255,255]],graphite:[[16,18,22],[52,58,68],[112,120,132],[205,210,216],[255,255,255]]};
+let stops=MAPST.indigo;
 const cmap=v=>{v=Math.max(0,Math.min(1,v))*(stops.length-1);const i=Math.min(stops.length-2,Math.floor(v)),f=v-i,a=stops[i],b=stops[i+1];return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f]};
 document.querySelectorAll('canvas.map').forEach(cv=>{
  const cx=cv.getContext('2d'),off=document.createElement('canvas'),oc=off.getContext('2d');let img=null,ow=0,oh=0,vis=true;
  const size=()=>{const W=cv.clientWidth,H=cv.clientHeight;if(!W||!H)return;cv.width=W;cv.height=H;ow=Math.max(80,Math.round(W/3));oh=Math.max(50,Math.round(H/3));off.width=ow;off.height=oh;img=oc.createImageData(ow,oh)};
- const draw=t=>{if(!img)return;const d=img.data,s=Math.min(ow,oh)*.4,c0=ow/2,c1=oh/2;
+ const vec=cv.closest('.ph')?HDR:null;
+ const draw=t=>{stops=MAPST[curPal()]||MAPST.indigo;if(vec&&HSTYLE!=='map'){vec[HSTYLE](cx,cv.width,cv.height,t);return}if(!img)return;const d=img.data,s=Math.min(ow,oh)*.4,c0=ow/2,c1=oh/2;
   for(let y=0;y<oh;y++)for(let x=0;x<ow;x++){const kx=(x-c0)/s,ky=(y-c1)/s,k=Math.hypot(kx,ky),cp=k?kx/k:1;
    let r=0;for(let n=1;n<=5;n++){const kn=.17+.15*n+.006*Math.sin(t*.6+n);r+=Math.exp(-(((k-kn)/.034)**2))*Math.exp(-.35*n)}
    const fr=.55+.45*Math.cos(78*k*(1-cp*cp)-t*.9),core=Math.exp(-(kx*kx/.05+ky*ky/.012));

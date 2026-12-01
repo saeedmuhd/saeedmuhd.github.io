@@ -108,7 +108,7 @@ const OWNER='saeedmuhd',REPO='saeedmuhd.github.io',BR='main',FILE='data.json';
 const API=`https://api.github.com/repos/${OWNER}/${REPO}/contents/`;
 const $=s=>document.querySelector(s);
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let D=null,sha=null,tok='',dirty=false,tab='talks',keySha=null;
+let D=null,sha=null,tok='',dirty=false,tab=(location.hash.slice(1)||'talks'),keySha=null;
 const KEYF='admin-key.json';
 
 const st=(t,c)=>{const e=$('#st');e.textContent=t;e.className='st '+(c||'')};
@@ -195,16 +195,18 @@ const S={
  honors:{label:'Honors',title:t=>t.text,blank:()=>({year:'',text:''}),f:[['year','Year','text'],['text','Award or honor','text','wide']]},
  langs:{label:'Languages',title:t=>t.k,blank:()=>({k:'',v:''}),f:[['k','Language','text'],['v','Level','text']]},
  facts:{label:'Facts',title:t=>t.k,blank:()=>({k:'',v:''}),f:[['k','Label','text'],['v','Value','text']]},
+ events:{label:'Events',title:t=>t.title,blank:()=>({kind:'Conference',title:'',date:'',end:'',place:'',url:'',deadline:'',est:false,deadlineText:'',funding:'',priority:2,note:''}),
+  f:[['title','Title','text','wide'],['kind','Type','select',['Conference','Workshop','School','Visit','Fellowship']],['priority','Priority (1–3 stars)','select',['1','2','3']],['date','Start (YYYY-MM-DD, YYYY-MM, or YYYY for rolling)','text'],['end','End date (optional)','text'],['place','Place','text'],['url','Link','url'],['deadline','Deadline (YYYY-MM-DD, optional)','text'],['deadlineText','Deadline note','text','wide'],['funding','Funding / support','text','wide'],['note','Why it matters','textarea','wide']]},
  links:{label:'Links',title:t=>t.label,blank:()=>({label:'',url:'',text:''}),f:[['label','Label','text'],['url','URL','url'],['text','Shown text','text']]}
 };
 const PROF=[['name','Name'],['role','Role line'],['position','Position'],['group','Group'],['groupUrl','Group link'],['university','University'],['department','Department (contact page)'],['address','Address'],['email','Email'],['photo','Photo URL (upload in Files)'],['cv','CV URL (upload in Files)'],['intro','Intro sentence']];
-const TABS=[['talks','Talks'],['news','News'],['pubs','Publications'],['projects','Research'],['cv','CV'],['profile','Profile'],['site','Site settings'],['files','Files'],['security','Login'],['raw','Raw JSON']];
+const TABS=[['talks','Talks'],['events','Events'],['news','News'],['pubs','Publications'],['projects','Research'],['cv','CV'],['profile','Profile'],['site','Site settings'],['files','Files'],['security','Login'],['raw','Raw JSON']];
 
 function drawTabs(){$('#tabs').innerHTML=TABS.map(([k,l])=>`<button role="tab" aria-selected="${k===tab}" data-k="${k}">${l}</button>`).join('')}
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.k;drawTabs();draw()});
 
 const field=(f,v,id)=>{const [k,l,t,o]=f,w=(o==='wide'||t==='textarea')?' class="wide"':'';
- if(t==='select')return `<div${w}><label class="f" for="${id}">${l}</label><select class="in" id="${id}" data-k="${k}">${o.map(x=>`<option${x===v?' selected':''}>${esc(x)}</option>`).join('')}</select></div>`;
+ if(t==='select')return `<div${w}><label class="f" for="${id}">${l}</label><select class="in" id="${id}" data-k="${k}">${o.map(x=>`<option${String(x)===String(v??'')?' selected':''}>${esc(x)}</option>`).join('')}</select></div>`;
  if(t==='textarea')return `<div class="wide"><label class="f" for="${id}">${l}</label><textarea class="in" id="${id}" data-k="${k}">${esc(v)}</textarea></div>`;
  if(t==='list')return `<div${w}><label class="f" for="${id}">${l}</label><input class="in" id="${id}" data-k="${k}" data-list="1" value="${esc((v||[]).join(', '))}"></div>`;
  return `<div${w}><label class="f" for="${id}">${l}</label><input class="in" id="${id}" type="${t}" data-k="${k}" value="${esc(v)}"></div>`};
@@ -227,9 +229,9 @@ function confirmDel(box){if(box.dataset.c){return true}box.dataset.c=1;const b=b
 
 function draw(){
  const p=$('#pane');
- if(['talks','news','pubs','projects'].includes(tab)){
+ if(['talks','events','news','pubs','projects'].includes(tab)){
   D[tab]=D[tab]||[];
-  p.innerHTML=`<section class="panel"><h2>${S[tab].label}</h2><p class="h">${{talks:'Newest first is not required: the site sorts talks by date and marks future ones as Upcoming.',news:'The four newest items appear on the home page.',pubs:'Add a DOI and the title links to the paper automatically. Visitors can copy BibTeX.',projects:'Shown as cards on the Research page, in this order.'}[tab]}</p><div id="le"></div></section>`;
+  p.innerHTML=`<section class="panel"><h2>${S[tab].label}</h2><p class="h">${{events:'Conferences, schools, visits and fellowships on the Events page. Past items hide automatically; items with a deadline appear in “Next deadlines”. Tick “expected” in Raw JSON (est: true) for estimated dates.',talks:'Newest first is not required: the site sorts talks by date and marks future ones as Upcoming.',news:'The four newest items appear on the home page.',pubs:'Add a DOI and the title links to the paper automatically. Visitors can copy BibTeX.',projects:'Shown as cards on the Research page, in this order.'}[tab]}</p><div id="le"></div></section>`;
   listEditor(D[tab],tab,tab,$('#le'));
  }else if(tab==='profile'){
   const P=D.profile;
@@ -259,13 +261,16 @@ function draw(){
   const g=(path)=>path.split('.').reduce((o,k)=>o==null?o:o[k],D);
   const t=(path,label,type='text',wide)=>`<div${wide?' class="wide"':''}><label class="f" for="s-${path}">${label}</label>${type==='textarea'?`<textarea class="in" id="s-${path}" data-p="${path}">${esc(g(path))}</textarea>`:`<input class="in" id="s-${path}" type="${type}" data-p="${path}" value="${esc(g(path)??'')}"${type==='color'?' style="height:46px;padding:4px"':''}>`}</div>`;
   const c=(path,label)=>`<label style="display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px"><input type="checkbox" data-p="${path}" data-b="1"${g(path)!==false?' checked':''}> ${label}</label>`;
-  const PG=[['research','Research'],['talks','Talks'],['publications','Publications'],['cv','CV'],['contact','Contact']];
+  const PG=[['research','Research'],['talks','Talks'],['events','Events'],['publications','Publications'],['cv','CV'],['contact','Contact']];
   PG.forEach(([k])=>S.pages[k]=S.pages[k]||{title:'',subtitle:''});
   p.innerHTML=`<div id="sf">
    <section class="panel"><h2>Colours</h2><p class="h">Main colour for links and buttons (light and dark theme), the highlight colour for posters and curves, and the colour of the menu and page headers.</p>
     <div class="grid">${t('site.colors.accent','Accent (light theme)','color')}${t('site.colors.accentDark','Accent (dark theme)','color')}${t('site.colors.highlight','Highlight','color')}${t('site.colors.header','Header background','color')}</div>
     <div class="row" style="margin-top:12px"><button class="pb o" id="resetC" type="button">Reset colours</button></div></section>
-   <section class="panel"><h2>Menu labels</h2><div class="grid">${Object.keys(S.nav).length?'':''}${['home','research','talks','publications','cv','contact'].map(k=>t('site.nav.'+k,k[0].toUpperCase()+k.slice(1))).join('')}</div></section>
+   <section class="panel"><h2>Theme and headers</h2><p class="h">Visitors can still pick their own colour theme from the menu bar; this sets the default. “Rotate” shows a different animated header on each visit.</p>
+    <div class="grid"><div><label class="f" for="s-pal">Default colour theme</label><select class="in" id="s-pal" data-p="site.palette">${['indigo','ocean','forest','sunset','graphite'].map(x=>`<option${(S.palette||'indigo')===x?' selected':''}>${x}</option>`).join('')}</select></div>
+    <div><label class="f" for="s-hdr">Page header animation</label><select class="in" id="s-hdr" data-p="site.header">${['rotate','map','waves','orbits','spectrum','field'].map(x=>`<option${(S.header||'rotate')===x?' selected':''}>${x}</option>`).join('')}</select></div></div></section>
+   <section class="panel"><h2>Menu labels</h2><div class="grid">${Object.keys(S.nav).length?'':''}${['home','research','talks','events','publications','cv','contact'].map(k=>t('site.nav.'+k,k[0].toUpperCase()+k.slice(1))).join('')}</div></section>
    <section class="panel"><h2>Home page</h2><div class="grid">${t('site.hero.button1','First button')}${t('site.hero.button2','Second button')}${t('site.hero.caption','Picture caption (empty hides it)','text',1)}</div>
     <div class="row" style="margin-top:10px">${c('site.show.heroMap','Show animated picture')}${c('site.show.countdown','Show next-talk card')}${c('site.show.news','Show news')}</div></section>
    <section class="panel"><h2>Page headings</h2><p class="h">Title and one-line description at the top of each page.</p>${PG.map(([k,l])=>`<div class="item"><div class="grid">${t(`site.pages.${k}.title`,l+' title')}${t(`site.pages.${k}.subtitle`,l+' description','text',1)}</div></div>`).join('')}</section>
@@ -297,6 +302,8 @@ function draw(){
   p.innerHTML=`<section class="panel"><h2>Upload a file</h2><p class="h">Upload a photo, your CV or a poster PDF to the <code>assets/</code> folder. You can then use it as your photo or CV, or link to it anywhere.</p>
    ${tok?`<div class="grid"><div><label class="f" for="fi">File</label><input class="in" id="fi" type="file"></div><div><label class="f" for="fn">Save as</label><input class="in" id="fn" placeholder="e.g. cv.pdf"></div></div>
    <div class="row" style="margin-top:12px"><button class="pb" id="up">Upload</button></div><p class="msg" id="umsg"></p>`:'<p class="msg err">Sign in to upload files.</p>'}</section>`;
+  p.insertAdjacentHTML('beforeend',`<section class="panel"><h2>Files on the site</h2><p class="h">Everything in <code>assets/</code>. Removing a file deletes it from the website; links to it will stop working.</p><div id="flist">${tok?'Loading…':'<p class="msg err">Sign in to manage files.</p>'}</div></section>`);
+  if(tok)listFiles();
   if(tok){$('#fi').onchange=e=>{const f=e.target.files[0];if(f)$('#fn').value=f.name.toLowerCase().replace(/[^a-z0-9._-]+/g,'-')};
    $('#up').onclick=upload}
  }else if(tab==='raw'){
@@ -305,6 +312,15 @@ function draw(){
  }
 }
 
+async function listFiles(){
+ const host=$('#flist');
+ try{const fs=(await gh('assets')).filter(f=>f.type==='file');const used=JSON.stringify(D);
+  host.innerHTML=fs.length?fs.map(f=>`<div class="item"><div class="bar"><b><a href="${esc(f.path)}" target="_blank" rel="noopener">${esc(f.name)}</a></b><span class="msg" style="margin:0 8px 0 0">${(f.size/1024).toFixed(0)} KB${used.includes(f.path)?' · in use':''}</span><button class="ib del" data-n="${esc(f.name)}" data-s="${f.sha}" aria-label="Delete ${esc(f.name)}">✕</button></div></div>`).join(''):'<p class="h">No files yet.</p>';
+  host.onclick=async e=>{const b=e.target.closest('button[data-n]');if(!b)return;const box=b.closest('.item');if(!confirmDel(box))return;
+   b.disabled=true;try{await gh('assets/'+encodeURIComponent(b.dataset.n),{method:'DELETE',body:JSON.stringify({message:'Remove '+b.dataset.n,sha:b.dataset.s,branch:BR})});
+    ['photo','cv'].forEach(k=>{if(D.profile[k]==='assets/'+b.dataset.n){D.profile[k]='';mark()}});listFiles()}catch(er){b.disabled=false;b.closest('.bar').querySelector('.msg').textContent='Could not delete: '+er.message}};
+ }catch(e){host.innerHTML=e.status===404?'<p class="h">No files yet.</p>':`<p class="msg err">Could not list files: ${esc(e.message)}</p>`}
+}
 async function upload(){
  const f=$('#fi').files[0],n=$('#fn').value.trim(),m=$('#umsg');m.className='msg';
  if(!f||!n){m.textContent='Choose a file and a name.';m.className='msg err';return}
@@ -317,6 +333,7 @@ async function upload(){
   m.innerHTML=`Uploaded. Path: <code>${esc(url)}</code> <button class="pb o" id="asPhoto">Use as photo</button> <button class="pb o" id="asCv">Use as CV</button>`;m.className='msg ok';
   $('#asPhoto').onclick=()=>{D.profile.photo=url;mark();m.append(' · Set as photo. Press Save.')};
   $('#asCv').onclick=()=>{D.profile.cv=url;mark();m.append(' · Set as CV. Press Save.')};
+  listFiles();
  }catch(e){m.textContent='Upload failed: '+e.message;m.className='msg err'}
 }
 
