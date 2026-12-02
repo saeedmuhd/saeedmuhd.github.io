@@ -481,7 +481,7 @@
     },
     "footer": "Morishita group, UEC Tokyo"
   },
-  "eventsUpdated": "2026-12-02",
+  "eventsUpdated": "2026-12-03",
   "events": [
     {
       "kind": "Conference",
@@ -490,9 +490,9 @@
       "end": "2027-07-16",
       "place": "Palisades Tahoe, California, USA",
       "url": "https://www.attoxi.com",
-      "deadline": "",
-      "deadlineText": "Abstract submission opened in autumn 2026, so check the site for the deadline",
-      "funding": "Past ATTO meetings offered support for students and early-career researchers",
+      "deadline": "2027-01-15",
+      "deadlineText": "Abstract deadline 15 Jan 2027, 23:59 Pacific. X-lites travel support: indicate support request in the abstract submission.",
+      "funding": "X-lites travel support for early-career researchers; indicate support request in abstract submission",
       "priority": 3,
       "note": "The leading attosecond conference, held every two years. Most strong-field theory groups attend."
     },
@@ -502,9 +502,9 @@
       "date": "2027-08-01",
       "end": "2027-08-06",
       "place": "Hamburg, Germany",
-      "url": "https://ucan.physics.utoronto.ca/conferences/",
+      "url": "https://icpeac.science/",
       "deadline": "",
-      "deadlineText": "Abstract deadline usually in spring; watch for the ISWAMP strong-field satellite the week before",
+      "deadlineText": "Abstract deadline usually in spring; watch for the ISWAMP strong-field satellite the week before. Dates confirmed 1-6 Aug 2027, University of Hamburg & DESY.",
       "funding": "",
       "priority": 3,
       "note": "Flagship biennial atomic-collisions conference with a strong-field (femto/attosecond) track."
@@ -514,11 +514,11 @@
       "title": "DAMOP 2027: APS Division of Atomic, Molecular and Optical Physics",
       "date": "2027-05-31",
       "end": "2027-06-04",
-      "place": "Chicago, USA",
+      "place": "Hilton Chicago, Chicago, USA",
       "url": "https://www.aps.org/events/2027/damop-2027",
       "deadline": "2027-01-29",
       "est": true,
-      "deadlineText": "Abstract window expected mid-December to late January (in 2026 it was 16 Dec – 30 Jan)",
+      "deadlineText": "Not yet published by APS as of 3 Dec 2026 — re-check APS page in mid-December. Abstract window expected mid-December to late January (in 2026 it was 16 Dec – 30 Jan).",
       "funding": "Student travel grants; career fair on site",
       "priority": 2,
       "note": "The largest AMO meeting in North America."
@@ -529,9 +529,9 @@
       "date": "2027-02-28",
       "end": "2027-03-05",
       "place": "Hannover, Germany",
-      "url": "https://www.uni-giessen.de/resolveuid/9f41d2c83773421caaa567b8ec9e0db5",
-      "deadline": "",
-      "deadlineText": "Check the DPG site for the abstract deadline",
+      "url": "https://hannover27.dpg-tagungen.de/deadlines",
+      "deadline": "2026-12-01",
+      "deadlineText": "Abstract submission closed 1 Dec 2026, 23:59 CET. Early registration closes 27 Jan 2027; programme published 22 Jan 2027.",
       "funding": "",
       "priority": 2,
       "note": "Main German AMO meeting. Hannover is home to Manfred Lein's strong-field theory group."
@@ -542,7 +542,7 @@
       "date": "2028-07-02",
       "end": "2028-07-07",
       "place": "Chicago, USA",
-      "url": "https://ucan.physics.utoronto.ca/conferences/",
+      "url": "https://ucan.physics.utoronto.ca/conferences/icap30/",
       "deadline": "",
       "deadlineText": "",
       "funding": "",
@@ -555,9 +555,9 @@
       "date": "2027-01-27",
       "end": "2027-01-29",
       "place": "Online",
-      "url": "https://mdpi.com/journal/jne/events",
-      "deadline": "",
-      "deadlineText": "",
+      "url": "https://sciforum.net/event/IOCAT2027",
+      "deadline": "2027-01-25",
+      "deadlineText": "Abstract deadline 27 Oct 2026 (closed); registration deadline 25 Jan 2027. Sessions include S2 Atomic collisions and strong field processes.",
       "funding": "Online, so no travel cost",
       "priority": 1,
       "note": "Includes atomic collisions and structure sessions. A low-cost way to give an extra talk."
@@ -568,9 +568,9 @@
       "date": "2027",
       "end": "",
       "place": "Dresden, Germany",
-      "url": "https://www.pks.mpg.de/speqed25",
+      "url": "https://www.pks.mpg.de/cupusl23/useful-information",
       "deadline": "",
-      "deadlineText": "Rolling; strong-field and attosecond topics appear regularly",
+      "deadlineText": "Rolling; strong-field and attosecond topics appear regularly. Relevant example: Control of Ultrafast (Attosecond and Strong Field) Processes Using Structured Light, MPIPKS Dresden.",
       "funding": "Accommodation and meals covered by the institute; limited travel support",
       "priority": 3,
       "note": "The institute also offers individual PhD and postdoc visitor fellowships, with applications accepted continuously."
@@ -583,7 +583,7 @@
       "place": "Cambridge, Massachusetts, USA",
       "url": "https://lweb.cfa.harvard.edu/itamp-visitors",
       "deadline": "",
-      "deadlineText": "Apply to the visiting-scientist organiser",
+      "deadlineText": "Apply to the visiting-scientist organiser; rolling. Short visits 1 week to 2 months, long visits 2–12 months. Note: this is the Visitor Program, not the ITAMP Postdoctoral Fellowship, whose 2027 deadline was 30 Oct 2026.",
       "funding": "Hosted visits for theoretical AMO physicists",
       "priority": 2,
       "note": "Short visits from one week to a few months, or longer stays of 2–12 months."
@@ -596,7 +596,7 @@
       "place": "Trieste, Italy",
       "url": "https://www.ictp.it/home/scientific-calendar",
       "deadline": "",
-      "deadlineText": "Each event has its own deadline; check the calendar",
+      "deadlineText": "Each event has its own deadline; check the calendar. No specific atomic / AMO school found for 2027 yet as of 3 Dec 2026 — watch for atomic, optical and computational-physics activities.",
       "funding": "No registration fee; grants for travel and lodging for selected participants",
       "priority": 2,
       "note": "Watch for atomic, optical and computational-physics activities."
@@ -607,9 +607,9 @@
       "date": "2028-06",
       "end": "",
       "place": "USA (held every two years)",
-      "url": "https://www.grc.org/multiphoton-processes-conference/default.aspx",
+      "url": "https://www.grc.org/multiphoton-processes-conference/",
       "deadline": "",
-      "deadlineText": "Applications usually open about six months before",
+      "deadlineText": "Last held 7–12 Jun 2026, Stonehill College. 2028 dates not yet published; applications usually open about six months before.",
       "funding": "",
       "priority": 3,
       "note": "An intimate, prestigious meeting on strong-field and attosecond physics. A student seminar (GRS) is held just before."
@@ -622,7 +622,7 @@
       "place": "Japan",
       "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html",
       "deadline": "2027-04-23",
-      "deadlineText": "Host institution submits to JSPS; internal deadline about one month earlier",
+      "deadlineText": "Host institution submits to JSPS by 23 Apr 2027, 5pm JST; internal host deadline about one month earlier (around March). Results early Aug 2027.",
       "funding": "Fully funded postdoc, starting 1 Sep – 30 Nov 2027",
       "priority": 3,
       "note": ""
@@ -635,7 +635,7 @@
       "place": "Germany",
       "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
       "deadline": "",
-      "deadlineText": "Rolling; selection committees meet in March, July and November",
+      "deadlineText": "Calls open 15 Mar, 15 Jul and 15 Nov; each closes once 800 applications are received. Current call opened 15 Nov 2026 (July 2027 selection, earliest start Sep 2027); next opens 15 Mar 2027.",
       "funding": "Fully funded postdoc, 6–24 months",
       "priority": 3,
       "note": ""
@@ -649,7 +649,7 @@
       "url": "https://www.riken.jp/en/careers/programs/spdr/index.html",
       "deadline": "2027-04-02",
       "est": true,
-      "deadlineText": "Expected early April (the FY2027 call closed on 2 April 2026)",
+      "deadlineText": "FY2028 call not yet published as of 3 Dec 2026. Expected early April (FY2027 pattern: registration to 2 Apr, documents to 9 Apr 2026).",
       "funding": "3-year independent position",
       "priority": 2,
       "note": ""
@@ -657,13 +657,12 @@
     {
       "kind": "Fellowship",
       "title": "MSCA Postdoctoral Fellowship, 2027 call",
-      "date": "2027-09-09",
+      "date": "2027-09-08",
       "end": "",
       "place": "Europe",
       "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
-      "deadline": "2027-09-09",
-      "est": true,
-      "deadlineText": "Expected early September (the 2026 call closed on 9 September 2026); PhD must be defended by the deadline",
+      "deadline": "2027-09-08",
+      "deadlineText": "Opens 7 Apr 2027; deadline 8 Sep 2027, 17:00 Brussels. PhD must be defended by the deadline.",
       "funding": "Fully funded 1–2 year European fellowship",
       "priority": 2,
       "note": ""
@@ -671,15 +670,16 @@
     {
       "kind": "Fellowship",
       "title": "Lindau Nobel Laureate Meeting, 2028 (physics)",
-      "date": "2028-06",
-      "end": "",
+      "date": "2028-06-25",
+      "end": "2028-06-30",
       "place": "Lindau, Germany",
       "url": "https://www.lindau-nobel.org/young-scientists/",
-      "deadline": "",
-      "deadlineText": "Applications usually open in autumn of the year before (autumn 2027); postdocs up to 5 years after the PhD are eligible",
+      "deadline": "2027-10-06",
+      "deadlineText": "77th meeting, Physics. Applications Sep–Oct 2027; open application expected to close early Oct 2027 (6 Oct in the 2026 cycle); postdocs up to 5 years after the PhD are eligible.",
       "funding": "Selected participants are typically supported by their nominating institution",
       "priority": 3,
-      "note": "About 600 young scientists meet Nobel laureates. The meetings rotate between physics, chemistry and medicine."
+      "note": "About 600 young scientists meet Nobel laureates. The meetings rotate between physics, chemistry and medicine.",
+      "est": true
     }
   ]
 }
