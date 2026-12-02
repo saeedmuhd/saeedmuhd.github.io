@@ -24,7 +24,12 @@ const themeIcon=()=>document.documentElement.dataset.theme==='dark'||(!document.
 /* colour themes: 'indigo' is the site default (its colours can be changed in admin) */
 const PALS=[['indigo','Indigo','#8c98ff'],['ocean','Ocean','#4fd1e8'],['forest','Forest','#6fdc8c'],['sunset','Sunset','#ffa26b'],['graphite','Graphite','#9ca3af']];
 let SITECOL=null,SITEPAL='indigo';
-const userPal=()=>{try{return localStorage.getItem('palette')||''}catch(e){return''}};
+/* Daily colour theme: no picker button. The palette changes automatically
+   once a day, cycling through the 5 palettes in order. Anchor: 2026-12-03
+   is the palette set as the default in data.json (indigo unless changed
+   in admin). Days are counted in the visitor's local time. */
+const DAILY_ANCHOR=new Date(2026,11,3);
+const dailyPal=()=>{const n=new Date();n.setHours(0,0,0,0);const days=Math.max(0,Math.round((n-DAILY_ANCHOR)/864e5));const start=Math.max(0,PALS.findIndex(x=>x[0]===SITEPAL));return PALS[(start+days)%PALS.length][0]};
 const curPal=()=>document.documentElement.dataset.palette||'indigo';
 const applyPal=p=>{const r=document.documentElement,st=r.style;
  if(p&&p!=='indigo')r.dataset.palette=p;else delete r.dataset.palette;
@@ -36,15 +41,13 @@ const nav=$('#nav');
 let NAVL={};
 const drawNav=name=>{if(!nav)return;
  nav.innerHTML=`<div class="in"><a class="brand" href="index.html"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="9.5" fill="none" stroke="#7fe6f7" stroke-width="1.4"/><circle cx="11" cy="11" r="5.5" fill="none" stroke="#8c98ff" stroke-width="1.4"/><circle cx="11" cy="11" r="2" fill="#fff"/></svg>${esc(name)}</a>
- <div class="pal"><button id="palBtn" aria-haspopup="true" aria-expanded="false" aria-label="Colour theme" title="Colour theme"><i></i></button><div class="palmenu" id="palMenu" role="menu" hidden><small>Colour theme</small>${PALS.map(p=>`<button role="menuitemradio" aria-checked="${curPal()===p[0]}" data-p="${p[0]}"><b style="background:${p[2]}"></b>${p[1]}</button>`).join('')}</div></div>
  <button class="tbtn" id="theme" aria-label="Switch light or dark theme" title="Light / dark">${themeIcon()?'☀':'☾'}</button>
  <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
  <div class="links">${PAGES.map(p=>`<a href="${p[0]}"${p[2]===page?' aria-current="page"':''}>${esc(NAVL[p[2]]||p[1])}</a>`).join('')}</div></div>`;
  const b=nav.querySelector('.burger');b.addEventListener('click',()=>{const o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o)});
- const pb=$('#palBtn'),pm=$('#palMenu');
- pb.addEventListener('click',e=>{e.stopPropagation();pm.hidden=!pm.hidden;pb.setAttribute('aria-expanded',!pm.hidden)});
- pm.addEventListener('click',e=>{const b=e.target.closest('button[data-p]');if(!b)return;try{localStorage.setItem('palette',b.dataset.p)}catch(_){}applyPal(b.dataset.p);pm.querySelectorAll('button[data-p]').forEach(x=>x.setAttribute('aria-checked',x===b));pm.hidden=true;pb.setAttribute('aria-expanded',false);redraw.forEach(f=>f())});
- document.addEventListener('click',e=>{if(!pm.hidden&&!e.target.closest('.pal')){pm.hidden=true;pb.setAttribute('aria-expanded',false)}});
+ /* No colour-theme picker: the palette is chosen automatically each day.
+    Any palette a visitor picked before is cleared so it cannot stick. */
+ try{localStorage.removeItem('palette')}catch(_){}
  const t=$('#theme');t.addEventListener('click',()=>{setTheme(themeIcon()?'light':'dark');t.textContent=themeIcon()?'☀':'☾';redraw.forEach(f=>f())});
 };
 drawNav('Saeed Muhammad');
@@ -82,7 +85,7 @@ const kindCls=k=>({Talk:' tk','Invited talk':' tk',Poster:' p',Milestone:' ms',A
 
 function applySite(S){
  if(!S)return;
- SITECOL=S.colors||{};SITEPAL=S.palette||'indigo';applyPal(userPal()||SITEPAL);
+ SITECOL=S.colors||{};SITEPAL=S.palette||'indigo';applyPal(dailyPal());
  if(S.header&&S.header!=='rotate'&&HV.includes(S.header))HSTYLE=S.header;
  NAVL=S.nav||{};
  const pg=(S.pages||{})[page];
