@@ -105,7 +105,9 @@ function render(D){
  drawNav(P.name||'Saeed Muhammad');
  const set=(id,v)=>{const e=document.getElementById(id);if(e)e.innerHTML=v};
  const foot=$('#foot');
- if(foot)foot.innerHTML=`<div class="wrap"><span>© ${new Date().getFullYear()} ${esc(P.name)} · ${esc((D.site&&D.site.footer)||P.group)}</span><span><a href="contact.html">Contact</a> · <a href="https://github.com/saeedmuhd/saeedmuhd.github.io">Source</a></span></div>`;
+ const fLk=(re,fb)=>(P.links||[]).find(l=>l.url&&re.test(l.url))?.url||fb;
+ const liUrl=fLk(/linkedin/i,'https://www.linkedin.com/in/saeed-muhammad-physics'),ghUrl=fLk(/github\.com\/saeedmuhd$/i,'https://github.com/saeedmuhd');
+ if(foot)foot.innerHTML=`<div class="wrap"><span>© ${new Date().getFullYear()} ${esc(P.name)} · ${esc((D.site&&D.site.footer)||P.group)}</span><span><a href="contact.html">Contact</a> · <a href="${esc(liUrl)}" target="_blank" rel="noopener">LinkedIn</a> · <a href="${esc(ghUrl)}" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/saeedmuhd/saeedmuhd.github.io">Source</a></span></div>`;
 
  /* home */
  if(page==='home'){
