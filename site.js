@@ -113,7 +113,7 @@ function render(D){
  if(page==='home'){
   set('hName',esc(P.name).replace(' ','<br>'));
   set('hRole',esc(P.role));
-  set('hAff',`${esc(P.position)} · <a href="${esc(P.groupUrl)}">${esc(P.group)}</a><br>${esc(P.university)}`);
+  set('hAff',`${esc(P.position)} · ${P.groupUrl?`<a href="${esc(P.groupUrl)}">${esc(P.group)}</a>`:esc(P.group)}<br>${esc(P.university)}`);
   const f=(P.focus||[]).length?P.focus:['physics'];
   set('rot',`${esc(P.intro)} Current focus: <b>${esc(f[0])}</b>`);
   const rb=$('#rot b');let i=0;
