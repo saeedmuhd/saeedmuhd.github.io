@@ -483,6 +483,30 @@
     "footer": "Morishita group, UEC Tokyo"
   },
   "eventsUpdated": "2026-12-03",
+  "guides": [
+    {
+      "title": "Collaborations",
+      "intro": "I am glad to discuss research collaborations in my areas: two-electron dynamics, doubly excited states and resonances, strong-field physics, and photoelectron momentum distributions — especially where two-electron TDSE calculations or weak-field asymptotic theory can be compared with experiment or other theory.",
+      "points": [
+        "In your first email, please include: who you are and where you work, the system or problem you have in mind, what you hope I can contribute, and any deadline.",
+        "A short abstract or a link to relevant work helps more than attachments — please don't send large files or unpublished manuscripts until we've agreed they're relevant.",
+        "I read every serious inquiry, but research and teaching come first, so replies can take some days."
+      ]
+    },
+    {
+      "title": "Scholarship questions",
+      "intro": "Students — many from Pakistan — often ask me about scholarships for studying in Japan. I'm happy to share my experience, with three honest limits: I can't review or edit applications, I can't write recommendation letters for people I haven't worked with, and I have no influence on any selection decision.",
+      "points": [
+        "The two official routes are MEXT Embassy Recommendation, through the Embassy of Japan in your country, and MEXT University Recommendation, through a Japanese university once a supervisor agrees to host you. Always follow the current official guidelines — they change every year.",
+        "For UEC, start from the official page linked below.",
+        "If you write to me, tell me your degree, university, GPA and the field you want to study, and ask a specific question — general 'please guide me' messages are hard to answer well."
+      ],
+      "link": {
+        "label": "Japanese government (MEXT) scholarship students — UEC Center for International Programs and Exchange",
+        "url": "https://www.fedu.uec.ac.jp/en/future_students/scholarship/japanese-government-mext-scholarship-students-1.html"
+      }
+    }
+  ],
   "events": [
     {
       "kind": "Conference",

@@ -195,6 +195,8 @@ function render(D){
  if(page==='contact'){
   set('clinks',`<a href="mailto:${esc(P.email)}">Email<span>${esc(P.email)}</span></a>`+(P.phone?`<a href="tel:${esc(P.phone.replace(/[\s-]/g,''))}">Phone<span>${esc(P.phone)}</span></a>`:'')+(P.links||[]).filter(l=>l.url).map(l=>`<a href="${esc(l.url)}">${esc(l.label)}<span>${esc(l.text||l.url)}</span></a>`).join(''));
   set('addr',`${esc(P.department)}<br>${esc(P.address)}`);
+  const G=D.guides||[];
+  if(G.length)set('guides',G.map(g=>`<div class="guide"><h2>${esc(g.title)}</h2><p>${esc(g.intro)}</p><ul>${(g.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${g.link?`<p><a href="${esc(g.link.url)}" target="_blank" rel="noopener">${esc(g.link.label)}</a></p>`:''}</div>`).join(''));
   const cb=$('#copyEmail');if(cb)cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(P.email);cb.textContent='Email copied'}catch(_){cb.textContent=P.email}setTimeout(()=>cb.textContent='Copy email',1800)});
  }
 
