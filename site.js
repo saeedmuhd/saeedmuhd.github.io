@@ -198,6 +198,21 @@ function render(D){
   const G=D.guides||[];
   if(G.length)set('guides',G.map(g=>`<div class="guide"><h2>${esc(g.title)}</h2><p>${esc(g.intro)}</p><ul>${(g.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${g.link?`<p><a href="${esc(g.link.url)}" target="_blank" rel="noopener">${esc(g.link.label)}</a></p>`:''}</div>`).join(''));
   const cb=$('#copyEmail');if(cb)cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(P.email);cb.textContent='Email copied'}catch(_){cb.textContent=P.email}setTimeout(()=>cb.textContent='Copy email',1800)});
+  const mf=$('#msgForm');
+  if(mf)mf.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const st=$('#msgStatus'),btn=mf.querySelector('button[type=submit]'),fd=new FormData(mf);
+    if(fd.get('_honey'))return;
+    btn.disabled=true;st.textContent='Sending…';
+    try{
+      const r=await fetch('https://formsubmit.co/ajax/'+P.email,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:fd.get('name'),email:fd.get('email'),message:fd.get('message'),_subject:'New message from saeedmuhd.github.io',_template:'table'})});
+      if(!r.ok)throw new Error('send failed');
+      mf.reset();st.textContent='Message sent — thank you. I will reply to the email you gave.';
+    }catch(_){
+      st.innerHTML='Sorry, sending failed. You can email me directly at <a href="mailto:'+esc(P.email)+'">'+esc(P.email)+'</a>.';
+    }
+    btn.disabled=false;
+  });
  }
 
  /* CV page */
