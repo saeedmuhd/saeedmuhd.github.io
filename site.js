@@ -193,7 +193,7 @@ function render(D){
 
  /* contact */
  if(page==='contact'){
-  set('clinks',`<a href="mailto:${esc(P.email)}">Email<span>${esc(P.email)}</span></a>`+(P.links||[]).filter(l=>l.url).map(l=>`<a href="${esc(l.url)}">${esc(l.label)}<span>${esc(l.text||l.url)}</span></a>`).join(''));
+  set('clinks',`<a href="mailto:${esc(P.email)}">Email<span>${esc(P.email)}</span></a>`+(P.phone?`<a href="tel:${esc(P.phone.replace(/[\s-]/g,''))}">Phone<span>${esc(P.phone)}</span></a>`:'')+(P.links||[]).filter(l=>l.url).map(l=>`<a href="${esc(l.url)}">${esc(l.label)}<span>${esc(l.text||l.url)}</span></a>`).join(''));
   set('addr',`${esc(P.department)}<br>${esc(P.address)}`);
   const cb=$('#copyEmail');if(cb)cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(P.email);cb.textContent='Email copied'}catch(_){cb.textContent=P.email}setTimeout(()=>cb.textContent='Copy email',1800)});
  }
@@ -203,7 +203,7 @@ function render(D){
   const per=(a,b)=>`${ym(a)} – ${b?ym(b):'present'}`;
   const lk=(re)=>(P.links||[]).find(l=>l.url&&re.test(l.url));const li=lk(/linkedin/i),gi=lk(/github\.com/i),oi=lk(/orcid/i),sc=lk(/scholar/i);
   const al=(u,t)=>`<a href="${esc(u)}">${esc(t)}</a>`;
-  set('cvHead',`<h1>${esc(P.name)}</h1><p>${esc(P.position)}, ${esc(P.group)}<br>${esc(P.department)}<br>${al('mailto:'+P.email,P.email)} · ${al('https://saeedmuhd.github.io','saeedmuhd.github.io')}${li?' · '+al(li.url,li.text||'LinkedIn'):''}${gi?' · '+al(gi.url,gi.text||'GitHub'):''}${oi?' · '+al(oi.url,'ORCID'):''}${sc?' · '+al(sc.url,'Google Scholar'):''}</p>`);
+  set('cvHead',`<h1>${esc(P.name)}</h1><p>${esc(P.position)}, ${esc(P.group)}<br>${esc(P.department)}<br>${al('mailto:'+P.email,P.email)}${P.phone?' · '+al('tel:'+P.phone.replace(/[\s-]/g,''),P.phone):''} · ${al('https://saeedmuhd.github.io','saeedmuhd.github.io')}${li?' · '+al(li.url,li.text||'LinkedIn'):''}${gi?' · '+al(gi.url,gi.text||'GitHub'):''}${oi?' · '+al(oi.url,'ORCID'):''}${sc?' · '+al(sc.url,'Google Scholar'):''}</p>`);
   if(P.cv)set('cvDl',`<a class="btn p" href="${esc(P.cv)}" download>Download PDF</a>`);
   const sec=(t,h)=>h?`<section class="cvs"><h2>${t}</h2>${h}</section>`:'';
   const row=(l,b,d)=>`<div class="cvr"><span class="cvl">${l}</span><div>${b}${d?`<p>${d}</p>`:''}</div></div>`;

@@ -199,7 +199,7 @@ const S={
   f:[['title','Title','text','wide'],['kind','Type','select',['Conference','Workshop','School','Visit','Fellowship']],['priority','Priority (1–3 stars)','select',['1','2','3']],['date','Start (YYYY-MM-DD, YYYY-MM, or YYYY for rolling)','text'],['end','End date (optional)','text'],['place','Place','text'],['url','Link','url'],['deadline','Deadline (YYYY-MM-DD, optional)','text'],['deadlineText','Deadline note','text','wide'],['funding','Funding / support','text','wide'],['note','Why it matters','textarea','wide']]},
  links:{label:'Links',title:t=>t.label,blank:()=>({label:'',url:'',text:''}),f:[['label','Label','text'],['url','URL','url'],['text','Shown text','text']]}
 };
-const PROF=[['name','Name'],['role','Role line'],['position','Position'],['group','Group'],['groupUrl','Group link'],['university','University'],['department','Department (contact page)'],['address','Address'],['email','Email'],['photo','Photo URL (upload in Files)'],['cv','CV URL (upload in Files)'],['intro','Intro sentence']];
+const PROF=[['name','Name'],['role','Role line'],['position','Position'],['group','Group'],['groupUrl','Group link'],['university','University'],['department','Department (contact page)'],['address','Address'],['email','Email'],['phone','Phone'],['photo','Photo URL (upload in Files)'],['cv','CV URL (upload in Files)'],['intro','Intro sentence']];
 const TABS=[['talks','Talks'],['events','Events'],['news','News'],['pubs','Publications'],['projects','Research'],['cv','CV'],['profile','Profile'],['site','Site settings'],['files','Files'],['security','Login'],['raw','Raw JSON']];
 
 function drawTabs(){$('#tabs').innerHTML=TABS.map(([k,l])=>`<button role="tab" aria-selected="${k===tab}" data-k="${k}">${l}</button>`).join('')}
