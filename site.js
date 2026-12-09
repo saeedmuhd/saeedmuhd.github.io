@@ -129,7 +129,7 @@ function render(D){
   const up=fut.find(t=>rank(t)===0)||fut.find(t=>rank(t)===1);
   const lname=k=>k==='Participant'||k==='Attended'?'workshop':k.toLowerCase();
   const ago=d=>{const n=Math.round((today-d)/864e5);return n<=0?'Today':n===1?'Yesterday':n<14?`${n} days ago`:n<60?`${Math.round(n/7)} weeks ago`:n<730?`${Math.round(n/30.4)} months ago`:`${Math.round(n/365)} years ago`};
-  const card=(lbl,big,t,link)=>`<span class="lbl">${lbl}</span>${big?`<span class="count">${big}</span>`:''}<h3>${esc(t.title)}</h3><p>${esc(t.event.split(' — ')[0])} · ${fmt(t.date,t.end)}<br>${esc(t.place)}</p>${link}`;
+  const card=(lbl,big,t,link)=>`<span class="lbl">${lbl}</span>${big?`<span class="count">${big}</span>`:''}${t.photo?`<a class="tphoto" href="${esc(t.photo)}"><img src="${esc(t.photoSmall||t.photo)}" alt="${esc(t.photoCaption||'Photo from the talk')}" loading="lazy"></a>`:''}<h3>${esc(t.title)}</h3><p>${esc(t.event.split(' — ')[0])} · ${fmt(t.date,t.end)}<br>${esc(t.place)}</p>${link}`;
   if(up){const start=pd(up.date),end=pd(up.end||up.date),days=Math.round((start-today)/864e5);
    const big=today>=start&&today<=end?(up.end&&up.end!==up.date?'Happening now':'Today'):days===1?'Tomorrow':`in ${days} days`;
    set('next',card(`Next ${esc(lname(up.kind))}`,big,up,up.url?`<a class="go" href="${esc(up.url)}">Event page →</a>`:`<a class="go" href="talks.html">All talks →</a>`));
@@ -151,7 +151,7 @@ function render(D){
   const kinds=['All',...new Set(T.map(t=>t.kind))];let cur='All';const fl=$('#filters');
   const draw=()=>{const r=T.filter(t=>cur==='All'||t.kind===cur);let lastY=null;
    set('talks',r.length?r.map((t,i)=>{const y=pd(t.date).getFullYear(),head=y!==lastY;lastY=y;
-    return `<li style="animation-delay:${i*35}ms"><span class="y">${head?y:''}</span><div><b>${t.url?`<a href="${esc(t.url)}">${esc(t.title)}</a>`:esc(t.title)}</b><span class="kind${kindCls(t.kind)}">${esc(t.kind)}</span>${upcoming(t)?'<span class="kind up">Upcoming</span>':''}<p>${esc(t.event)}<br>${esc(t.place)} · ${fmt(t.date,t.end)}</p></div></li>`}).join(''):'<li class="empty">Nothing here yet.</li>')};
+    return `<li style="animation-delay:${i*35}ms"><span class="y">${head?y:''}</span><div><b>${t.url?`<a href="${esc(t.url)}">${esc(t.title)}</a>`:esc(t.title)}</b><span class="kind${kindCls(t.kind)}">${esc(t.kind)}</span>${upcoming(t)?'<span class="kind up">Upcoming</span>':''}<p>${esc(t.event)}<br>${esc(t.place)} · ${fmt(t.date,t.end)}</p>${t.photo?`<figure class="tfig"><a href="${esc(t.photo)}"><img src="${esc(t.photoSmall||t.photo)}" alt="${esc(t.photoCaption||'Photo from the talk')}" loading="lazy"></a>${t.photoCaption?`<figcaption>${esc(t.photoCaption)}</figcaption>`:''}</figure>`:''}</div></li>`}).join(''):'<li class="empty">Nothing here yet.</li>')};
   fl.innerHTML=kinds.map(k=>`<button class="chip" aria-pressed="${k===cur}">${esc(k)}</button>`).join('');
   fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.textContent;fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
   draw();

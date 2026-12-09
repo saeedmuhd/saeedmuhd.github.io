@@ -181,7 +181,7 @@ boot();
 const KINDS=['Talk','Invited talk','Poster','Participant','Attended','Milestone'];
 const S={
  talks:{label:'Talks',title:t=>t.title,blank:()=>({date:new Date().toISOString().slice(0,10),end:'',kind:'Talk',title:'',event:'',place:'',url:''}),
-  f:[['date','Date','date'],['end','End date (optional)','date'],['kind','Type','select',KINDS],['title','Title','text','wide'],['event','Event','text','wide'],['place','Place and time','text'],['url','Link (optional)','url']]},
+  f:[['date','Date','date'],['end','End date (optional)','date'],['kind','Type','select',KINDS],['title','Title','text','wide'],['event','Event','text','wide'],['place','Place and time','text'],['url','Link (optional)','url'],['photo','Photo (e.g. assets/talks/name.jpg; upload it in Files first)','text','wide'],['photoCaption','Photo caption','text','wide']]},
  news:{label:'News',title:t=>t.text,blank:()=>({date:new Date().toISOString().slice(0,10),text:'',link:''}),
   f:[['date','Date','date'],['link','Link (optional)','text'],['text','Text','textarea','wide']]},
  pubs:{label:'Publications',title:t=>t.title,blank:()=>({year:new Date().getFullYear(),title:'',authors:'S. Muhammad, T. Morishita',journal:'',doi:'',url:'',status:''}),

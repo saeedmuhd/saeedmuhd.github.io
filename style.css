@@ -289,3 +289,5 @@ details.past{margin-top:26px}details.past summary{cursor:pointer;font-weight:600
 @media(max-width:640px){.ev{grid-template-columns:minmax(0,1fr);gap:4px}}
 .ph a{color:var(--hi)}
 @media(max-width:600px){nav .in{gap:8px}nav .brand{font-size:16.5px;gap:8px}.pal>button,.tbtn,.burger{width:40px;height:40px}}
+.tphoto{display:block;margin:10px 0 4px}.tphoto img,.tfig img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid var(--rule)}
+.tfig{margin:12px 0 0;max-width:440px}.tfig figcaption{font-size:13px;color:var(--mut);margin-top:6px}

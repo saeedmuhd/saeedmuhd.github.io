@@ -9,7 +9,7 @@
     "department": "Dept. of Engineering Science, The University of Electro-Communications",
     "address": "1-5-1 Chofugaoka, Chofu, Tokyo 182-8585, Japan",
     "email": "saeed159794@gmail.com",
-  "phone": "+81 80-5821-6022",
+    "phone": "+81 80-5821-6022",
     "photo": "",
     "cv": "assets/Saeed_Muhammad_CV.pdf",
     "intro": "I simulate two-electron atoms in strong fields.",
@@ -81,24 +81,24 @@
   },
   "news": [
     {
+      "date": "2026-12-09",
+      "text": "Presented my talk at IWTAQD 32 (UEC Tokyo) on channel-resolved photoelectron momentum distributions of doubly excited helium.",
+      "link": "talks.html"
+    },
+    {
       "date": "2026-12-02",
       "text": "New on the site: an Events & opportunities page with upcoming conferences, schools, visits and fellowship deadlines.",
       "link": "events.html"
     },
     {
-      "date": "2026-12-09",
-      "text": "Talk at IWTAQD 32 on channel-resolved photoelectron momentum distributions of doubly excited helium.",
-      "link": "talks.html"
+      "date": "2026-11-28",
+      "text": "Updated CV now available to download.",
+      "link": "cv.html"
     },
     {
       "date": "2026-11-12",
       "text": "Presented my work on channel-resolved tunneling ionization of doubly excited helium to Dr. Jer-Lai Kuo (Academia Sinica) and our group at the AMO / Attosecond Quantum Dynamics Seminar.",
       "link": "talks.html"
-    },
-    {
-      "date": "2026-11-28",
-      "text": "Updated CV now available to download.",
-      "link": "cv.html"
     },
     {
       "date": "2025-02-04",
@@ -111,13 +111,13 @@
       "link": ""
     },
     {
-      "date": "2022-10-01",
-      "text": "Joined the Morishita group at UEC Tokyo.",
+      "date": "2022-12-13",
+      "text": "Attended the 1st UEC–SAARC Symposium on Emerging Technologies at UEC.",
       "link": ""
     },
     {
-      "date": "2022-12-13",
-      "text": "Attended the 1st UEC–SAARC Symposium on Emerging Technologies at UEC.",
+      "date": "2022-10-01",
+      "text": "Joined the Morishita group at UEC Tokyo.",
       "link": ""
     }
   ],
@@ -187,7 +187,10 @@
       "title": "Channel-resolved photoelectron momentum distributions of the 2s2p ¹Pᵒ doubly excited state of helium",
       "event": "IWTAQD 32 — International Workshop on Theory for Attosecond Quantum Dynamics",
       "place": "UEC Tokyo, East-6 Rm 803 · 16:50–17:10",
-      "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd32.html"
+      "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd32.html",
+      "photo": "assets/talks/iwtaqd32-talk.jpg",
+      "photoSmall": "assets/talks/iwtaqd32-talk-sm.jpg",
+      "photoCaption": "Presenting at IWTAQD 32, UEC Tokyo, 9 Dec 2026"
     },
     {
       "date": "2025-10-25",
