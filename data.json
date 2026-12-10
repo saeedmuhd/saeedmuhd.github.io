@@ -485,7 +485,7 @@
     },
     "footer": "Morishita group, UEC Tokyo"
   },
-  "eventsUpdated": "2026-12-03",
+  "eventsUpdated": "2026-12-11",
   "guides": [
     {
       "title": "Collaborations",
@@ -519,7 +519,7 @@
       "place": "Palisades Tahoe, California, USA",
       "url": "https://www.attoxi.com",
       "deadline": "2027-01-15",
-      "deadlineText": "Abstract deadline 15 Jan 2027, 23:59 Pacific. X-lites travel support: indicate support request in the abstract submission.",
+      "deadlineText": "Abstract deadline 15 Jan 2027, 23:59 Pacific. Submission is open now. X-lites travel support: indicate support request in the abstract submission. Submission: abstract only (one-page abstract; published in the conference abstract book).",
       "funding": "X-lites travel support for early-career researchers; indicate support request in abstract submission",
       "priority": 3,
       "note": "The leading attosecond conference, held every two years. Most strong-field theory groups attend."
@@ -531,8 +531,8 @@
       "end": "2027-08-06",
       "place": "Hamburg, Germany",
       "url": "https://icpeac.science/",
-      "deadline": "",
-      "deadlineText": "Abstract deadline usually in spring; watch for the ISWAMP strong-field satellite the week before. Dates confirmed 1-6 Aug 2027, University of Hamburg & DESY.",
+      "deadline": "2027-03-19",
+      "deadlineText": "Abstract deadline 19 Mar 2027; call for abstracts and registration opens 11 Jan 2027; early registration deadline 31 May 2027. ISWAMP strong-field satellite 8–10 Aug 2027, Freiburg. Dates confirmed 1-6 Aug 2027, University of Hamburg & DESY. Submission: abstract only.",
       "funding": "",
       "priority": 3,
       "note": "Flagship biennial atomic-collisions conference with a strong-field (femto/attosecond) track."
@@ -546,7 +546,7 @@
       "url": "https://www.aps.org/events/2027/damop-2027",
       "deadline": "2027-01-29",
       "est": true,
-      "deadlineText": "Not yet published by APS as of 3 Dec 2026 — re-check APS page in mid-December. Abstract window expected mid-December to late January (in 2026 it was 16 Dec – 30 Jan).",
+      "deadlineText": "Not yet published by APS as of 11 Dec 2026 (re-checked; still no deadline on the APS page). Abstract window expected mid-December to late January (in 2026 it was 16 Dec – 30 Jan). Submission: abstract only (APS contributed abstracts, about 1,300 characters).",
       "funding": "Student travel grants; career fair on site",
       "priority": 2,
       "note": "The largest AMO meeting in North America."
@@ -559,7 +559,7 @@
       "place": "Hannover, Germany",
       "url": "https://hannover27.dpg-tagungen.de/deadlines",
       "deadline": "2026-12-01",
-      "deadlineText": "Abstract submission closed 1 Dec 2026, 23:59 CET. Early registration closes 27 Jan 2027; programme published 22 Jan 2027.",
+      "deadlineText": "Abstract submission closed 1 Dec 2026, 23:59 CET. Early registration closes 27 Jan 2027; regular registration closes 24 Feb 2027; programme published 22 Jan 2027. Submission: abstract only.",
       "funding": "",
       "priority": 2,
       "note": "Main German AMO meeting. Hannover is home to Manfred Lein's strong-field theory group."
@@ -575,7 +575,7 @@
       "deadlineText": "",
       "funding": "",
       "priority": 2,
-      "note": "The flagship atomic-physics conference, held every two years. A good first meeting as a postdoc."
+      "note": "The flagship atomic-physics conference, held every two years. A good first meeting as a postdoc. Submission: abstract only (contributed posters; call not yet open for 2028)."
     },
     {
       "kind": "Conference",
@@ -585,7 +585,7 @@
       "place": "Online",
       "url": "https://sciforum.net/event/IOCAT2027",
       "deadline": "2027-01-25",
-      "deadlineText": "Abstract deadline 27 Oct 2026 (closed); registration deadline 25 Jan 2027. Sessions include S2 Atomic collisions and strong field processes.",
+      "deadlineText": "Abstract deadline was extended to 30 Nov 2026 (closed); registration deadline 25 Jan 2027 (confirmed). Sessions include S2 Atomic collisions and strong field processes. Submission: abstract only.",
       "funding": "Online, so no travel cost",
       "priority": 1,
       "note": "Includes atomic collisions and structure sessions. A low-cost way to give an extra talk."
@@ -598,7 +598,7 @@
       "place": "Dresden, Germany",
       "url": "https://www.pks.mpg.de/cupusl23/useful-information",
       "deadline": "",
-      "deadlineText": "Rolling; strong-field and attosecond topics appear regularly. Relevant example: Control of Ultrafast (Attosecond and Strong Field) Processes Using Structured Light, MPIPKS Dresden.",
+      "deadlineText": "Rolling; strong-field and attosecond topics appear regularly. See also the separate entry for Atomic Physics 2027, 22–26 Nov 2027, Dresden. Submission: application + abstract for a contributed talk.",
       "funding": "Accommodation and meals covered by the institute; limited travel support",
       "priority": 3,
       "note": "The institute also offers individual PhD and postdoc visitor fellowships, with applications accepted continuously."
@@ -611,7 +611,7 @@
       "place": "Cambridge, Massachusetts, USA",
       "url": "https://lweb.cfa.harvard.edu/itamp-visitors",
       "deadline": "",
-      "deadlineText": "Apply to the visiting-scientist organiser; rolling. Short visits 1 week to 2 months, long visits 2–12 months. Note: this is the Visitor Program, not the ITAMP Postdoctoral Fellowship, whose 2027 deadline was 30 Oct 2026.",
+      "deadlineText": "Apply to the visiting-scientist organiser; rolling. Short visits 1 week to 2 months, long visits 2–12 months. Note: this is the Visitor Program, not the ITAMP Postdoctoral Fellowship, whose 2027 deadline was 30 Oct 2026. Submission: application, not a conference submission.",
       "funding": "Hosted visits for theoretical AMO physicists",
       "priority": 2,
       "note": "Short visits from one week to a few months, or longer stays of 2–12 months."
@@ -624,7 +624,7 @@
       "place": "Trieste, Italy",
       "url": "https://www.ictp.it/home/scientific-calendar",
       "deadline": "",
-      "deadlineText": "Each event has its own deadline; check the calendar. No specific atomic / AMO school found for 2027 yet as of 3 Dec 2026 — watch for atomic, optical and computational-physics activities.",
+      "deadlineText": "Each event has its own deadline; check the calendar. 2027 calendar published Jul 2026; no atomic / AMO school with an open 2027 deadline found as of 11 Dec 2026 — nearest relevant items already closed to applications. Submission: application, not a conference submission.",
       "funding": "No registration fee; grants for travel and lodging for selected participants",
       "priority": 2,
       "note": "Watch for atomic, optical and computational-physics activities."
@@ -637,7 +637,7 @@
       "place": "USA (held every two years)",
       "url": "https://www.grc.org/multiphoton-processes-conference/",
       "deadline": "",
-      "deadlineText": "Last held 7–12 Jun 2026, Stonehill College. 2028 dates not yet published; applications usually open about six months before.",
+      "deadlineText": "Last held 7–12 Jun 2026, Stonehill College. 2028 dates not yet published as of 11 Dec 2026 (re-checked); applications usually open about six months before. Submission: application + abstract (poster); no full paper.",
       "funding": "",
       "priority": 3,
       "note": "An intimate, prestigious meeting on strong-field and attosecond physics. A student seminar (GRS) is held just before."
@@ -650,7 +650,7 @@
       "place": "Japan",
       "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html",
       "deadline": "2027-04-23",
-      "deadlineText": "Host institution submits to JSPS by 23 Apr 2027, 5pm JST; internal host deadline about one month earlier (around March). Results early Aug 2027.",
+      "deadlineText": "Host institution submits to JSPS by 23 Apr 2027, 5pm JST; internal host deadline about one month earlier (around March). Results early Aug 2027. Submission: application, not a conference submission.",
       "funding": "Fully funded postdoc, starting 1 Sep – 30 Nov 2027",
       "priority": 3,
       "note": ""
@@ -663,7 +663,7 @@
       "place": "Germany",
       "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
       "deadline": "",
-      "deadlineText": "Calls open 15 Mar, 15 Jul and 15 Nov; each closes once 800 applications are received. Current call opened 15 Nov 2026 (July 2027 selection, earliest start Sep 2027); next opens 15 Mar 2027.",
+      "deadlineText": "Calls open 15 Mar, 15 Jul and 15 Nov; each closes once 800 applications are received. The 15 Nov 2026 call already hit the 800 cap and closed; next opens 15 Mar 2027 (November 2027 selection). Submission: application, not a conference submission.",
       "funding": "Fully funded postdoc, 6–24 months",
       "priority": 3,
       "note": ""
@@ -677,7 +677,7 @@
       "url": "https://www.riken.jp/en/careers/programs/spdr/index.html",
       "deadline": "2027-04-02",
       "est": true,
-      "deadlineText": "FY2028 call not yet published as of 3 Dec 2026. Expected early April (FY2027 pattern: registration to 2 Apr, documents to 9 Apr 2026).",
+      "deadlineText": "FY2028 call not yet published as of 11 Dec 2026 (re-checked). Expected early April (FY2027 pattern: registration to 2 Apr, documents to 9 Apr 2026). Submission: application, not a conference submission.",
       "funding": "3-year independent position",
       "priority": 2,
       "note": ""
@@ -690,7 +690,7 @@
       "place": "Europe",
       "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
       "deadline": "2027-09-08",
-      "deadlineText": "Opens 7 Apr 2027; deadline 8 Sep 2027, 17:00 Brussels. PhD must be defended by the deadline.",
+      "deadlineText": "Opens 7 Apr 2027; deadline 8 Sep 2027, 17:00 Brussels. PhD must be defended by the deadline. Submission: application, not a conference submission.",
       "funding": "Fully funded 1–2 year European fellowship",
       "priority": 2,
       "note": ""
@@ -703,11 +703,89 @@
       "place": "Lindau, Germany",
       "url": "https://www.lindau-nobel.org/young-scientists/",
       "deadline": "2027-10-06",
-      "deadlineText": "77th meeting, Physics. Applications Sep–Oct 2027; open application expected to close early Oct 2027 (6 Oct in the 2026 cycle); postdocs up to 5 years after the PhD are eligible.",
+      "deadlineText": "77th meeting, Physics. Applications Sep–Oct 2027; open application expected to close early Oct 2027 (6 Oct in the 2026 cycle — 2028 dates not yet published as of 11 Dec 2026); postdocs up to 5 years after the PhD are eligible. Submission: application, not a conference submission.",
       "funding": "Selected participants are typically supported by their nominating institution",
       "priority": 3,
       "note": "About 600 young scientists meet Nobel laureates. The meetings rotate between physics, chemistry and medicine.",
       "est": true
+    },
+    {
+      "kind": "Conference",
+      "title": "CLEO/Europe–EQEC 2027",
+      "date": "2027-06-21",
+      "end": "2027-06-25",
+      "place": "Munich, Germany",
+      "url": "https://cleoeurope.org/",
+      "deadline": "2027-01-25",
+      "deadlineText": "Abstract deadline 25 Jan 2027; submission opened 5 Oct 2026. Topic CG: High-Field Laser and Attosecond Science. Submission: abstract only (35-word abstract + 1-page summary).",
+      "funding": "",
+      "priority": 3,
+      "note": "European lasers/electro-optics meeting, co-located with LASER World of PHOTONICS. Strong-field/attosecond topic CG is a direct fit."
+    },
+    {
+      "kind": "Conference",
+      "title": "CLEO 2027: Conference on Lasers and Electro-Optics",
+      "date": "2027-05-02",
+      "end": "2027-05-07",
+      "place": "Long Beach, California, USA",
+      "url": "https://cleoconference.org/",
+      "deadline": "2026-11-30",
+      "deadlineText": "Abstract deadline closed 30 Nov 2026 (extended). Attend-only for 2027; contributed-talk decisions expected early Mar 2027. Topic FS 7: Ultrafast Science of Attosecond, X-Ray FEL and Ultra-Intense Light. Submission: 35-word abstract + 2-page summary (published in IEEE Xplore).",
+      "funding": "",
+      "priority": 2,
+      "note": "Very broad optics/photonics meeting with a large industry exhibition; the fit is via the FS 7 attosecond/strong-field topic."
+    },
+    {
+      "kind": "Conference",
+      "title": "ICOLS 2027: 27th International Conference on Laser Spectroscopy",
+      "date": "2027-07-12",
+      "end": "2027-07-16",
+      "place": "K'gari (Fraser Island), Queensland, Australia",
+      "url": "https://icols2027.com/",
+      "deadline": "",
+      "deadlineText": "Abstract submission and registration not yet announced as of 11 Dec 2026 — second circular awaited. Submission: abstract only.",
+      "funding": "",
+      "priority": 2,
+      "note": "Core AMO: precision measurement, quantum optics, ultracold atoms, atomic clocks. Strong-field/attosecond is adjacent rather than central."
+    },
+    {
+      "kind": "School",
+      "title": "Erice Attosecond School: The Frontiers of Attosecond and Ultrafast X-ray Science",
+      "date": "2027-04-30",
+      "end": "2027-05-06",
+      "place": "Erice, Sicily, Italy",
+      "url": "https://www.attosecond-school.it/",
+      "deadline": "",
+      "deadlineText": "Registration not yet open as of 11 Dec 2026; fellowship deadline to be announced. School itself is free; full-board accommodation €990. Submission: application, not a conference submission.",
+      "funding": "School free of charge; fellowships available (deadline TBA)",
+      "priority": 3,
+      "note": "Biennial school on attosecond pulse generation and electron dynamics in atoms, molecules and condensed phases. Best-fit school for this research."
+    },
+    {
+      "kind": "Conference",
+      "title": "LPHYS'27: 35th Annual International Laser Physics Conference",
+      "date": "2027-07-05",
+      "end": "2027-07-09",
+      "place": "Montecatini Terme, Italy",
+      "url": "https://www.lasphys.com/workshops/lasphys27/",
+      "deadline": "",
+      "deadlineText": "Abstract deadline not yet published as of 11 Dec 2026; pre-registration open. Submission: abstract only; full papers invited afterwards for the J. Phys.: Conf. Ser. proceedings.",
+      "funding": "",
+      "priority": 2,
+      "note": "Seminar 2 is explicitly Strong Field & Attosecond Physics; theory contributions welcome. Proceedings in Journal of Physics: Conference Series."
+    },
+    {
+      "kind": "Workshop",
+      "title": "Atomic Physics 2027 (MPIPKS Dresden)",
+      "date": "2027-11-22",
+      "end": "2027-11-26",
+      "place": "Dresden, Germany",
+      "url": "https://www.pks.mpg.de/events/workshops-seminars",
+      "deadline": "",
+      "deadlineText": "Application status not yet verified as of 11 Dec 2026 — re-check the MPIPKS workshops page. Submission: application + abstract for a contributed talk.",
+      "funding": "Accommodation and meals covered by the institute; limited travel support",
+      "priority": 3,
+      "note": "MPIPKS workshop on atomic physics. Replaces the 2023 'Control of Ultrafast…' example previously listed under the rolling MPIPKS entry."
     }
   ]
 }
