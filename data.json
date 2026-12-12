@@ -81,6 +81,11 @@
   },
   "news": [
     {
+      "date": "2026-12-12",
+      "text": "New on the site: a Future Possibilities page with short-term research directions in attosecond and atomic physics.",
+      "link": "future.html"
+    },
+    {
       "date": "2026-12-09",
       "text": "Presented my talk at IWTAQD 32 (UEC Tokyo) on channel-resolved photoelectron momentum distributions of doubly excited helium.",
       "link": "talks.html"
@@ -440,6 +445,7 @@
     "nav": {
       "home": "Home",
       "research": "Research",
+      "future": "Future",
       "talks": "Talks",
       "publications": "Publications",
       "cv": "CV",
@@ -455,6 +461,10 @@
       "research": {
         "title": "Research",
         "subtitle": "How few-body quantum systems respond when strong or time-dependent fields push them out of equilibrium."
+      },
+      "future": {
+        "title": "Future possibilities",
+        "subtitle": "Short-term directions in attosecond and atomic physics, judged against the work I do now — what could be a one-month project, and what is a longer road."
       },
       "talks": {
         "title": "Talks and workshops",
@@ -787,5 +797,72 @@
       "priority": 3,
       "note": ""
     }
-  ]
+  ],
+  "future": [
+    {
+      "title": "Laser-dressed Fano resonances and weak transitions in helium",
+      "closeness": "Close",
+      "text": "Attosecond transient absorption of helium doubly excited states, where an intense laser couples a weakly populated state to a strongly populated one and boosts a nearly invisible transition by about an order of magnitude. The 2025 experiment used a few-level model — a full TDSE calculation of the same observables is missing.",
+      "project": "Compute ATAS spectra for the laser-dressed 2s2p state and its neighbours with a delayed IR coupling field, and predict the enhancement of a weak transition (e.g. to sp2,4−) versus IR intensity and delay.",
+      "paper": "He et al., Nat. Commun. 16, 5322 (2025)",
+      "url": "https://doi.org/10.1038/s41467-025-60701-9"
+    },
+    {
+      "title": "Strong-field photoelectron holography with near-single-cycle pulses",
+      "closeness": "Close",
+      "text": "Photoelectron momentum distributions from tunnelling ionisation carry holographic “spider-leg” and “fishbone” fringes. CEP-stable sub-4-fs Yb lasers now make them quantitative, and theory is the bottleneck for interpreting each new dataset.",
+      "project": "Compute channel-resolved PMDs for helium driven by a near-single-cycle pulse with the existing TDSE, and extract the holographic fringes and scattering phase versus CEP — including a resonant-channel signature from the 2s2p state.",
+      "paper": "Hasan et al., Phys. Rev. Lett. 135, 263001 (2025)",
+      "url": "https://arxiv.org/abs/2509.01866"
+    },
+    {
+      "title": "Photoemission time delays near correlation minima",
+      "closeness": "Close",
+      "text": "Attosecond interferometry now measures photoemission delays precisely enough to expose electron correlation, most sharply near cross-section minima where theories disagree by hundreds of attoseconds.",
+      "project": "Compute the Wigner delay for photoemission from helium across the 2s2p Fano resonance, channel-resolved, from the scattering phases already in the existing TDSE — a natural companion to the helium paper.",
+      "paper": "Li et al., arXiv:2505.04837 (2025)",
+      "url": "https://arxiv.org/abs/2505.04837"
+    },
+    {
+      "title": "Weak-field asymptotic theory: first-order corrections",
+      "closeness": "Close–Medium",
+      "text": "WFAT took two practical steps in 2025: an all-electron formulation for standard quantum-chemistry basis sets, and first-order corrections showing that orbital distortion can reverse qualitative predictions.",
+      "project": "Benchmark first-order WFAT against the existing helium TDSE for a clean atomic case, testing where it succeeds and where two-electron correlation breaks it.",
+      "paper": "Wahyutama et al., Phys. Rev. A 111, 013117 (2025)",
+      "url": "https://doi.org/10.1103/PhysRevA.111.013117"
+    },
+    {
+      "title": "Circular-dichroic ATAS: attosecond optical orientation",
+      "closeness": "Medium",
+      "text": "Circularly polarised XUV and NIR pulses pick out different pathways by selection rules, orienting angular momentum on attosecond timescales — circular dichroism in an isotropic gas, without any chiral sample.",
+      "project": "Extend the helium TDSE to circularly polarised XUV + IR fields and compute the circular-dichroic ATAS of the 2s2p resonance: co- versus counter-rotating signals versus delay.",
+      "paper": "Drescher et al., Phys. Rev. Lett. 135, 163201 (2025)",
+      "url": "https://arxiv.org/abs/2502.03116"
+    },
+    {
+      "title": "All-attosecond transient absorption (XUV-pump / XUV-probe)",
+      "closeness": "Medium",
+      "text": "Conventional ATAS uses an XUV pulse plus a femtosecond NIR pulse; the NIR perturbs the measurement and hides 1–5 fs dynamics. All-attosecond transient absorption uses attosecond XUV pulses for both pump and probe.",
+      "project": "Simulate XUV-pump/XUV-probe ATAS for helium with the existing TDSE — replace the IR probe with a second attosecond XUV pulse and compute the transient absorption of the 2s2p resonance.",
+      "paper": "Volkov et al., Nat. Commun. 17, 7572 (2026)",
+      "url": "https://www.nature.com/articles/s41467-026-76019-z"
+    },
+    {
+      "title": "Attosecond charge migration and ion–photoelectron entanglement",
+      "closeness": "Medium–Far",
+      "text": "In 2026, ion–photoelectron entanglement moved from a theoretical worry to something measured and controlled: in H₂, pulse delays control the electronic coherence of the dissociating ion.",
+      "project": "A scoping study only: with the existing two-electron TDSE, compute how coherence between two ionic channels in helium depends on the photoelectron's energy and angular momentum — the helium analogue of the H₂ result.",
+      "paper": "Koll et al., Nature 652, 82–88 (2026)",
+      "url": "https://doi.org/10.1038/s41586-026-10230-2"
+    },
+    {
+      "title": "Liquid-phase attosecond electron dynamics",
+      "closeness": "Far",
+      "text": "For the first time, electron motion in liquids has been timed with attosecond precision: 124 attoseconds per eV in water, matching quantum simulations at 125 as/eV. A headline result — but it needs liquid scattering theory, large-scale simulations, and a liquid microjet experiment the group does not have.",
+      "project": "Not a one-month project. Realistic routes are a postdoc in a liquid attosecond group, or a collaboration contributing helium TDSE expertise to a liquid-phase project.",
+      "paper": "Mondal et al., Nature (2026)",
+      "url": "https://doi.org/10.1038/s41586-026-11387-6"
+    }
+  ],
+  "futureUpdated": "2026-12-12"
 }

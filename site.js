@@ -6,7 +6,7 @@ const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const page=document.body.dataset.page;
-const PAGES=[['index.html','Home','home'],['research.html','Research','research'],['talks.html','Talks','talks'],['events.html','Events','events'],['publications.html','Publications','publications'],['cv.html','CV','cv'],['contact.html','Contact','contact']];
+const PAGES=[['index.html','Home','home'],['research.html','Research','research'],['future.html','Future','future'],['talks.html','Talks','talks'],['events.html','Events','events'],['publications.html','Publications','publications'],['cv.html','CV','cv'],['contact.html','Contact','contact']];
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const pd=s=>{const [y,m,d]=String(s||'').split('-').map(Number);return new Date(y||1970,(m||1)-1,d||1)};
 const ym=s=>{const [y,m]=String(s||'').split('-');return m?`${MON[+m-1]} ${y}`:(y||'')};
@@ -146,6 +146,11 @@ function render(D){
  /* research */
  if(page==='research')set('cards',(D.projects||[]).map(c=>`<article class="card">${IC[c.icon]||IC.at}<h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><div class="tags">${(c.tags||[]).map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`).join(''));
 
+ /* future possibilities */
+ if(page==='future'){
+  set('future',(D.future||[]).map(f=>`<article class="card"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p>${f.project?`<p><b>One-month project:</b> ${esc(f.project)}</p>`:''}${f.paper?`<p>${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.paper)}</a>`:esc(f.paper)}</p>`:''}<div class="tags">${f.closeness?`<span>${esc(f.closeness)}</span>`:''}</div></article>`).join(''));
+  if(D.futureUpdated)set('futUpd',`List prepared on ${fmt(D.futureUpdated)}. Directions are judged against my current work; always confirm details on the linked paper.`);
+ }
  /* talks */
  if(page==='talks'){
   const kinds=['All',...new Set(T.map(t=>t.kind))];let cur='All';const fl=$('#filters');
