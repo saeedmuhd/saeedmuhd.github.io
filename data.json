@@ -802,7 +802,7 @@
     {
       "title": "Laser-dressed Fano resonances and weak transitions in helium",
       "closeness": "Close",
-      "text": "Attosecond transient absorption of helium doubly excited states, where an intense laser couples a weakly populated state to a strongly populated one and boosts a nearly invisible transition by about an order of magnitude. The 2025 experiment used a few-level model — a full TDSE calculation of the same observables is missing.",
+      "text": "Attosecond transient absorption of helium doubly excited states, where an intense laser couples a weakly populated state to a strongly populated one and boosts a nearly invisible transition by about an order of magnitude. The 2025 experiment used a few-level model — a full TDSE calculation of the same observables is missing. The same group has since shown laser-dressed dark states matter in strong-field HHG as well (He et al., arXiv:2611.07764, Nov 2026).",
       "project": "Compute ATAS spectra for the laser-dressed 2s2p state and its neighbours with a delayed IR coupling field, and predict the enhancement of a weak transition (e.g. to sp2,4−) versus IR intensity and delay.",
       "paper": "He et al., Nat. Commun. 16, 5322 (2025)",
       "url": "https://doi.org/10.1038/s41467-025-60701-9"
@@ -819,9 +819,17 @@
       "title": "Photoemission time delays near correlation minima",
       "closeness": "Close",
       "text": "Attosecond interferometry now measures photoemission delays precisely enough to expose electron correlation, most sharply near cross-section minima where theories disagree by hundreds of attoseconds.",
-      "project": "Compute the Wigner delay for photoemission from helium across the 2s2p Fano resonance, channel-resolved, from the scattering phases already in the existing TDSE — a natural companion to the helium paper.",
+      "project": "Compute the Wigner delay for photoemission from helium across the 2s2p Fano resonance, channel-resolved, from the scattering phases already in the existing TDSE — a natural companion to the helium paper. A sharper variant uses the frequency-separated continuum–continuum amplitude formalism (Liao & Lindroth, arXiv:2612.05788, Dec 2026) to isolate the continuum–continuum part of the delay and benchmark it against the full TDSE.",
       "paper": "Li et al., arXiv:2505.04837 (2025)",
       "url": "https://arxiv.org/abs/2505.04837"
+    },
+    {
+      "title": "Inversion-odd filtering of helium streaking PMDs",
+      "closeness": "Close",
+      "text": "In attosecond streaking, the photoelectron angular distribution contains an inversion-odd part that is usually discarded. Filtering it out isolates a P1/P3 pattern that yields an effective s/d two-photon amplitude ratio — a clean observable that survives electron correlation, with resonant signatures predicted near threshold in helium.",
+      "project": "Apply the inversion-odd P1/P3 filter to the existing channel-resolved 2s2p TDSE streaking PMDs: extract the s/d amplitude ratio across the resonance and look for the predicted resonant phase signatures.",
+      "paper": "Gao et al., arXiv:2610.24891 (2026)",
+      "url": "https://arxiv.org/abs/2610.24891"
     },
     {
       "title": "Weak-field asymptotic theory: first-order corrections",
