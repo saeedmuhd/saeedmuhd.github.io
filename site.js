@@ -147,8 +147,9 @@ function render(D){
  if(page==='research')set('cards',(D.projects||[]).map(c=>`<article class="card">${IC[c.icon]||IC.at}<h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><div class="tags">${(c.tags||[]).map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`).join(''));
 
  /* future possibilities */
+ const closeLabel=c=>({'Close':'Closeness to my work: very close','Close–Medium':'Closeness to my work: close to medium','Medium':'Closeness to my work: medium','Medium–Far':'Closeness to my work: medium to far','Far':'Closeness to my work: far'}[c]||('Closeness to my work: '+String(c).toLowerCase()));
  if(page==='future'){
-  set('future',(D.future||[]).map(f=>`<article class="card"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p>${f.project?`<p><b>One-month project:</b> ${esc(f.project)}</p>`:''}${f.discussion?`<p><a href="${esc(f.discussion)}">Read my detailed discussion of this paper →</a></p>`:''}${f.paper?`<p>${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.paper)}</a>`:esc(f.paper)}</p>`:''}<div class="tags">${f.closeness?`<span>${esc(f.closeness)}</span>`:''}</div></article>`).join(''));
+  set('future',(D.future||[]).map(f=>`<article class="card"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p>${f.project?`<p><b>One-month project:</b> ${esc(f.project)}</p>`:''}${f.discussion?`<p><a href="${esc(f.discussion)}">Read my detailed discussion of this paper →</a></p>`:''}${f.paper?`<p>${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.paper)}</a>`:esc(f.paper)}</p>`:''}<div class="tags">${f.closeness?`<span>${esc(closeLabel(f.closeness))}</span>`:''}</div></article>`).join(''));
   if(D.futureUpdated)set('futUpd',`List prepared on ${fmt(D.futureUpdated)}. Directions are judged against my current work; always confirm details on the linked paper.`);
  }
  /* talks */
