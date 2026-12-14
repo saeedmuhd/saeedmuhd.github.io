@@ -1,889 +1,895 @@
 {
-  "profile": {
-    "name": "Saeed Muhammad",
-    "role": "Theoretical & computational atomic physics",
-    "position": "Doctoral student (Doctor of Science)",
-    "group": "Morishita group",
-    "groupUrl": "",
-    "university": "The University of Electro-Communications, Tokyo",
-    "department": "Dept. of Engineering Science, The University of Electro-Communications",
-    "address": "1-5-1 Chofugaoka, Chofu, Tokyo 182-8585, Japan",
-    "email": "saeed159794@gmail.com",
-    "phone": "+81 80-5821-6022",
-    "photo": "",
-    "cv": "assets/Saeed_Muhammad_CV.pdf",
-    "intro": "I simulate two-electron atoms in strong fields.",
-    "focus": [
-      "doubly excited helium",
-      "tunnelling ionization",
-      "resonances in static fields",
-      "photoelectron momentum maps",
-      "weak-field asymptotic theory"
-    ],
-    "about": [
-      "I work on few-body quantum systems driven by external fields. Most of my research is on helium, where electron correlation creates doubly excited states that one-electron pictures cannot explain.",
-      "I write and validate my own codes, mainly in Fortran and Python, and develop and validate analytic and semi-classical theories against full numerical solutions of the Schrödinger equation.",
-      "I came to Japan in 2022 as a MEXT (Japanese Government) Scholarship student. Before that I taught physics for four years in Pakistan and did my MPhil on laser-assisted nuclear processes at GC University Lahore."
-    ],
-    "facts": [
-      {
-        "k": "Program",
-        "v": "Doctor of Science, doctoral course (AiQuSci), since Oct 2022"
-      },
-      {
-        "k": "Supervisor",
-        "v": "Prof. Toru Morishita, UEC Tokyo"
-      },
-      {
-        "k": "Doctoral project",
-        "v": "Tunneling ionization of many-electron atoms"
-      },
-      {
-        "k": "Scholarship",
-        "v": "MEXT Japanese Government Scholarship"
-      },
-      {
-        "k": "Methods",
-        "v": "TDSE, complex scaling, perturbation theory, Fano theory, WFAT"
-      },
-      {
-        "k": "Code",
-        "v": "Fortran 90, Python, Mathematica, LaTeX"
-      }
-    ],
-    "links": [
-      {
-        "label": "Research group",
-        "url": "",
-        "text": ""
-      },
-      {
-        "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/saeed-muhammad-physics",
-        "text": "linkedin.com/in/saeed-muhammad-physics"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/saeedmuhd",
-        "text": "github.com/saeedmuhd"
-      },
-      {
-        "label": "ORCID",
-        "url": "",
-        "text": ""
-      },
-      {
-        "label": "Google Scholar",
-        "url": "",
-        "text": ""
-      }
-    ]
+ "profile": {
+  "name": "Saeed Muhammad",
+  "role": "Theoretical & computational atomic physics",
+  "position": "Doctoral student (Doctor of Science)",
+  "group": "Morishita group",
+  "groupUrl": "",
+  "university": "The University of Electro-Communications, Tokyo",
+  "department": "Dept. of Engineering Science, The University of Electro-Communications",
+  "address": "1-5-1 Chofugaoka, Chofu, Tokyo 182-8585, Japan",
+  "email": "saeed159794@gmail.com",
+  "phone": "+81 80-5821-6022",
+  "photo": "",
+  "cv": "assets/Saeed_Muhammad_CV.pdf",
+  "intro": "I simulate two-electron atoms in strong fields.",
+  "focus": [
+   "doubly excited helium",
+   "tunnelling ionization",
+   "resonances in static fields",
+   "photoelectron momentum maps",
+   "weak-field asymptotic theory"
+  ],
+  "about": [
+   "I work on few-body quantum systems driven by external fields. Most of my research is on helium, where electron correlation creates doubly excited states that one-electron pictures cannot explain.",
+   "I write and validate my own codes, mainly in Fortran and Python, and develop and validate analytic and semi-classical theories against full numerical solutions of the Schrödinger equation.",
+   "I came to Japan in 2022 as a MEXT (Japanese Government) Scholarship student. Before that I taught physics for four years in Pakistan and did my MPhil on laser-assisted nuclear processes at GC University Lahore."
+  ],
+  "facts": [
+   {
+    "k": "Program",
+    "v": "Doctor of Science, doctoral course (AiQuSci), since Oct 2022"
+   },
+   {
+    "k": "Supervisor",
+    "v": "Prof. Toru Morishita, UEC Tokyo"
+   },
+   {
+    "k": "Doctoral project",
+    "v": "Tunneling ionization of many-electron atoms"
+   },
+   {
+    "k": "Scholarship",
+    "v": "MEXT Japanese Government Scholarship"
+   },
+   {
+    "k": "Methods",
+    "v": "TDSE, complex scaling, perturbation theory, Fano theory, WFAT"
+   },
+   {
+    "k": "Code",
+    "v": "Fortran 90, Python, Mathematica, LaTeX"
+   }
+  ],
+  "links": [
+   {
+    "label": "Research group",
+    "url": "",
+    "text": ""
+   },
+   {
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/in/saeed-muhammad-physics",
+    "text": "linkedin.com/in/saeed-muhammad-physics"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/saeedmuhd",
+    "text": "github.com/saeedmuhd"
+   },
+   {
+    "label": "ORCID",
+    "url": "",
+    "text": ""
+   },
+   {
+    "label": "Google Scholar",
+    "url": "",
+    "text": ""
+   }
+  ]
+ },
+ "news": [
+  {
+   "date": "2026-12-14",
+   "text": "New discussion note: what Gao, Hasan et al. really isolate in attosecond streaking — the inversion-odd P1/P3 signal and the s/d ratio, and what it could mean for doubly excited helium.",
+   "link": "gao-hasan-streaking.html"
   },
-  "news": [
-    {
-      "date": "2026-12-12",
-      "text": "New on the site: a Future Possibilities page with short-term research directions in attosecond and atomic physics.",
-      "link": "future.html"
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Presented my talk at IWTAQD 32 (UEC Tokyo) on channel-resolved photoelectron momentum distributions of doubly excited helium.",
-      "link": "talks.html"
-    },
-    {
-      "date": "2026-12-02",
-      "text": "New on the site: an Events & opportunities page with upcoming conferences, schools, visits and fellowship deadlines.",
-      "link": "events.html"
-    },
-    {
-      "date": "2026-11-28",
-      "text": "Updated CV now available to download.",
-      "link": "cv.html"
-    },
-    {
-      "date": "2026-11-12",
-      "text": "Presented my work on channel-resolved tunneling ionization of doubly excited helium to Dr. Jer-Lai Kuo (Academia Sinica) and our group at the AMO / Attosecond Quantum Dynamics Seminar.",
-      "link": "talks.html"
-    },
-    {
-      "date": "2025-02-04",
-      "text": "Poster at IWTAQD 29, University of Toyama: tunneling ionization of doubly excited states of helium.",
-      "link": "talks.html"
-    },
-    {
-      "date": "2024-09-10",
-      "text": "Doctoral interim poster presentation at UEC.",
-      "link": ""
-    },
-    {
-      "date": "2022-12-13",
-      "text": "Attended the 1st UEC–SAARC Symposium on Emerging Technologies at UEC.",
-      "link": ""
-    },
-    {
-      "date": "2022-10-01",
-      "text": "Joined the Morishita group at UEC Tokyo.",
-      "link": ""
-    }
-  ],
-  "projects": [
-    {
-      "icon": "pe",
-      "title": "Strong-field ionization of doubly excited helium",
-      "text": "Channel-resolved photoelectron momentum maps from He 2s2p ¹Pᵒ into He⁺(n = 2): TDSE versus tunnelling and trajectory models.",
-      "tags": [
-        "TDSE",
-        "Momentum maps",
-        "Siegert states"
-      ]
-    },
-    {
-      "icon": "wf",
-      "title": "Tunneling ionization of many-electron atoms",
-      "text": "Weak-field asymptotic theory (WFAT) for two-electron systems, with diagnostics for the asymptotic tails of Dyson orbitals.",
-      "tags": [
-        "WFAT",
-        "Dyson orbitals"
-      ]
-    },
-    {
-      "icon": "cs",
-      "title": "Resonances in static fields",
-      "text": "Complex-scaled Fourier-grid code for resonance energies and widths of a two-electron atom in an electric field.",
-      "tags": [
-        "Complex scaling",
-        "Fortran 90",
-        "ARPACK"
-      ]
-    },
-    {
-      "icon": "fa",
-      "title": "Pump–probe and Fano resonances",
-      "text": "Exciting and probing doubly excited helium with pulse pairs, using TDSE, perturbation theory and Fano theory.",
-      "tags": [
-        "TDPT",
-        "Fano profiles"
-      ]
-    },
-    {
-      "icon": "al",
-      "title": "Laser-assisted α decay",
-      "text": "Gamow tunnelling in an intense laser field: the decay probability and its dependence on laser frequency.",
-      "tags": [
-        "WKB",
-        "Tunnelling"
-      ]
-    },
-    {
-      "icon": "al",
-      "title": "Laser-assisted capture of proton halo (MPhil)",
-      "text": "Excitation and formation of halo nuclei by an oscillating proton or a hydrogen-like atom in an intense laser field. Theoretical group of Dr. Atif Shahbaz, GC University Lahore, 2017–2019.",
-      "tags": [
-        "Nuclear physics",
-        "Laser fields"
-      ]
-    }
-  ],
-  "talks": [
-    {
-      "date": "2026-12-09",
-      "end": "",
-      "kind": "Talk",
-      "title": "Channel-resolved photoelectron momentum distributions of the 2s2p ¹Pᵒ doubly excited state of helium",
-      "event": "IWTAQD 32 — International Workshop on Theory for Attosecond Quantum Dynamics",
-      "place": "UEC Tokyo, East-6 Rm 803 · 16:50–17:10",
-      "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd32.html",
-      "photo": "assets/talks/iwtaqd32-talk.jpg",
-      "photoSmall": "assets/talks/iwtaqd32-talk-sm.jpg",
-      "photoCaption": "Presenting at IWTAQD 32, UEC Tokyo, 9 Dec 2026"
-    },
-    {
-      "date": "2025-10-25",
-      "end": "2025-11-11",
-      "kind": "Participant",
-      "title": "IWTAQD 30",
-      "event": "International Workshop on Theory for Attosecond Quantum Dynamics",
-      "place": "UEC Tokyo · topic: helium dynamics theory",
-      "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd30.html"
-    },
-    {
-      "date": "2025-02-04",
-      "end": "",
-      "kind": "Poster",
-      "title": "Tunneling ionization of doubly excited states of helium",
-      "event": "IWTAQD 29",
-      "place": "University of Toyama",
-      "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd29.html"
-    },
-    {
-      "date": "2024-09-10",
-      "end": "",
-      "kind": "Poster",
-      "title": "Doctoral interim presentation",
-      "event": "Interim review",
-      "place": "UEC Tokyo",
-      "url": ""
-    },
-    {
-      "date": "2024-01-23",
-      "end": "2024-01-31",
-      "kind": "Participant",
-      "title": "IWTAQD 28",
-      "event": "International Workshop on Theory for Attosecond Quantum Dynamics",
-      "place": "UEC Tokyo · topic: many-electron systems",
-      "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd28.html"
-    },
-    {
-      "date": "2023-04-19",
-      "end": "2023-04-20",
-      "kind": "Participant",
-      "title": "IWTAQD 27",
-      "event": "International Workshop on Theory for Attosecond Quantum Dynamics",
-      "place": "UEC Tokyo",
-      "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd27.html"
-    },
-    {
-      "date": "2023-03-28",
-      "end": "2023-03-29",
-      "kind": "Participant",
-      "title": "IWTAQD 26",
-      "event": "International Workshop on Theory for Attosecond Quantum Dynamics",
-      "place": "UEC Tokyo",
-      "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd26.html"
-    },
-    {
-      "date": "2022-10-01",
-      "end": "",
-      "kind": "Milestone",
-      "title": "Joined the Morishita group",
-      "event": "Started doctoral study as a MEXT scholar",
-      "place": "UEC Tokyo",
-      "url": ""
-    },
-    {
-      "date": "2022-12-13",
-      "end": "2022-12-14",
-      "kind": "Attended",
-      "title": "1st UEC–SAARC Symposium on Emerging Technologies (USSET)",
-      "event": "International symposium",
-      "place": "UEC Tokyo",
-      "url": ""
-    },
-    {
-      "date": "2019-01-29",
-      "end": "2019-01-31",
-      "kind": "Poster",
-      "title": "Excitation of halo nucleus via oscillating proton in laser field; Formation of halo nucleus using hydrogen-like atom in laser field",
-      "event": "16th National Symposium on Frontiers in Physics",
-      "place": "GC University Lahore, Pakistan",
-      "url": ""
-    },
-    {
-      "date": "2018-10-29",
-      "end": "",
-      "kind": "Attended",
-      "title": "International Conference on Recent Advances in Materials Science and Nanotechnology",
-      "event": "Department of Physics, The University of Lahore",
-      "place": "Lahore, Pakistan",
-      "url": ""
-    },
-    {
-      "date": "2017-04-09",
-      "end": "",
-      "kind": "Attended",
-      "title": "International Conference on Computational Physics",
-      "event": "Department of Physics, The University of Lahore",
-      "place": "Lahore, Pakistan",
-      "url": ""
-    },
-    {
-      "date": "2016-09-25",
-      "end": "",
-      "kind": "Attended",
-      "title": "International Conference on Nanotechnology and Materials Science",
-      "event": "Department of Physics, The University of Lahore",
-      "place": "Lahore, Pakistan",
-      "url": ""
-    },
-    {
-      "date": "2015",
-      "end": "",
-      "kind": "Attended",
-      "title": "Conference on the Theory of Relativity (centenary)",
-      "event": "Imperial University",
-      "place": "Lahore, Pakistan",
-      "url": ""
-    },
-    {
-      "date": "2026-11-12",
-      "end": "",
-      "kind": "Talk",
-      "title": "Channel-resolved tunneling ionization of the 2s2p ¹Pᵒ doubly excited state of helium",
-      "event": "Research presentation to Dr. Jer-Lai Kuo (Institute of Atomic and Molecular Sciences, Academia Sinica, Taiwan) and the Morishita group, during the AMO / Attosecond Quantum Dynamics Seminar",
-      "place": "UEC Tokyo, Bldg. E6-803",
-      "url": "https://power1.pc.uec.ac.jp/~toru/amoseminar/2026-1.html"
-    }
-  ],
-  "pubs": [],
-  "education": [
-    {
-      "from": "2022-10",
-      "to": "",
-      "degree": "Doctor of Science (in progress)",
-      "field": "Physics: atoms and molecules in laser fields",
-      "place": "The University of Electro-Communications, Tokyo, Japan",
-      "detail": "Morishita group. MEXT Japanese Government Scholarship."
-    },
-    {
-      "from": "2017-11",
-      "to": "2019-11",
-      "degree": "MPhil Physics",
-      "field": "Intense laser–atom interaction",
-      "place": "GC University Lahore, Pakistan",
-      "detail": "Thesis: Laser-assisted capture of proton halo. Theoretical group of Dr. Atif Shahbaz (PhD, Max Planck Institute for Nuclear Physics, Heidelberg)."
-    },
-    {
-      "from": "2015-09",
-      "to": "2017-06",
-      "degree": "MSc Physics",
-      "field": "Physics",
-      "place": "The University of Lahore, Pakistan",
-      "detail": "Research project: Computational study of ZnCr₂Se₄ within density functional theory (WIEN2k)."
-    },
-    {
-      "from": "2012-09",
-      "to": "2015-08",
-      "degree": "BSc",
-      "field": "Physics and Mathematics",
-      "place": "University of Gujrat, Pakistan",
-      "detail": ""
-    }
-  ],
-  "experience": [
-    {
-      "from": "2022-10",
-      "to": "",
-      "role": "Doctoral researcher",
-      "org": "Morishita group, The University of Electro-Communications, Tokyo",
-      "detail": "Theory and simulation of atoms in intense laser fields."
-    },
-    {
-      "from": "2021-11",
-      "to": "2022-09",
-      "role": "Visiting Lecturer of Physics",
-      "org": "University of Gujrat, Hafiz Hayat Campus, Pakistan",
-      "detail": "Atomic and Molecular Physics, Modern Physics, Mathematical Methods I and II (BS Physics)."
-    },
-    {
-      "from": "2018-09",
-      "to": "2022-07",
-      "role": "Lecturer of Physics",
-      "org": "Punjab Colleges, Jalalpur Jattan, Gujrat, Pakistan",
-      "detail": "Mechanics, waves and oscillations, electricity and magnetism (BS Mathematics); intermediate physics."
-    },
-    {
-      "from": "2017-11",
-      "to": "2019-11",
-      "role": "MPhil researcher",
-      "org": "Theoretical group of Dr. Atif Shahbaz, GC University Lahore",
-      "detail": "Laser-assisted nuclear physics: excitation and formation of halo nuclei in intense laser fields."
-    }
-  ],
-  "honors": [
-    {
-      "year": "2022",
-      "text": "MEXT (Monbukagakusho) Japanese Government Scholarship for doctoral study at UEC Tokyo"
-    },
-    {
-      "year": "2018",
-      "text": "Merit-based Prime Minister's Laptop Scheme award, MSc Physics"
-    },
-    {
-      "year": "2012–15",
-      "text": "First position, district-level inter-college debate competition"
-    },
-    {
-      "year": "2012–15",
-      "text": "General Secretary, Ghalib Urdu Society; editor of the Urdu section of the college magazine"
-    }
-  ],
-  "languages": [
-    {
-      "k": "Urdu",
-      "v": "Native"
-    },
-    {
-      "k": "Punjabi",
-      "v": "Native"
-    },
-    {
-      "k": "English",
-      "v": "Fluent"
-    },
-    {
-      "k": "Japanese",
-      "v": "Beginner"
-    }
-  ],
-  "skills": [
+  {
+   "date": "2026-12-12",
+   "text": "New on the site: a Future Possibilities page with short-term research directions in attosecond and atomic physics.",
+   "link": "future.html"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Presented my talk at IWTAQD 32 (UEC Tokyo) on channel-resolved photoelectron momentum distributions of doubly excited helium.",
+   "link": "talks.html"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "New on the site: an Events & opportunities page with upcoming conferences, schools, visits and fellowship deadlines.",
+   "link": "events.html"
+  },
+  {
+   "date": "2026-11-28",
+   "text": "Updated CV now available to download.",
+   "link": "cv.html"
+  },
+  {
+   "date": "2026-11-12",
+   "text": "Presented my work on channel-resolved tunneling ionization of doubly excited helium to Dr. Jer-Lai Kuo (Academia Sinica) and our group at the AMO / Attosecond Quantum Dynamics Seminar.",
+   "link": "talks.html"
+  },
+  {
+   "date": "2025-02-04",
+   "text": "Poster at IWTAQD 29, University of Toyama: tunneling ionization of doubly excited states of helium.",
+   "link": "talks.html"
+  },
+  {
+   "date": "2024-09-10",
+   "text": "Doctoral interim poster presentation at UEC.",
+   "link": ""
+  },
+  {
+   "date": "2022-12-13",
+   "text": "Attended the 1st UEC–SAARC Symposium on Emerging Technologies at UEC.",
+   "link": ""
+  },
+  {
+   "date": "2022-10-01",
+   "text": "Joined the Morishita group at UEC Tokyo.",
+   "link": ""
+  }
+ ],
+ "projects": [
+  {
+   "icon": "pe",
+   "title": "Strong-field ionization of doubly excited helium",
+   "text": "Channel-resolved photoelectron momentum maps from He 2s2p ¹Pᵒ into He⁺(n = 2): TDSE versus tunnelling and trajectory models.",
+   "tags": [
+    "TDSE",
+    "Momentum maps",
+    "Siegert states"
+   ]
+  },
+  {
+   "icon": "wf",
+   "title": "Tunneling ionization of many-electron atoms",
+   "text": "Weak-field asymptotic theory (WFAT) for two-electron systems, with diagnostics for the asymptotic tails of Dyson orbitals.",
+   "tags": [
+    "WFAT",
+    "Dyson orbitals"
+   ]
+  },
+  {
+   "icon": "cs",
+   "title": "Resonances in static fields",
+   "text": "Complex-scaled Fourier-grid code for resonance energies and widths of a two-electron atom in an electric field.",
+   "tags": [
+    "Complex scaling",
     "Fortran 90",
-    "Python (NumPy, SciPy)",
-    "Wolfram Mathematica",
-    "LaTeX / Beamer",
-    "LAPACK, ARPACK",
-    "gnuplot",
-    "WIEN2k (DFT)"
-  ],
-  "site": {
-    "description": "Saeed Muhammad, doctoral student in theoretical and computational atomic physics, Morishita group, The University of Electro-Communications, Tokyo.",
-    "colors": {
-      "accent": "#2236e8",
-      "accentDark": "#8c98ff",
-      "highlight": "#c2185b",
-      "header": "#0a0f33"
-    },
-    "nav": {
-      "home": "Home",
-      "research": "Research",
-      "future": "Future",
-      "talks": "Talks",
-      "publications": "Publications",
-      "cv": "CV",
-      "contact": "Contact",
-      "events": "Events"
-    },
-    "hero": {
-      "button1": "See my research",
-      "button2": "Get in touch",
-      "caption": "Illustrative photoelectron momentum map"
-    },
-    "pages": {
-      "research": {
-        "title": "Research",
-        "subtitle": "How few-body quantum systems respond when strong or time-dependent fields push them out of equilibrium."
-      },
-      "future": {
-        "title": "Future possibilities",
-        "subtitle": "Short-term directions in attosecond and atomic physics, judged against the work I do now — what could be a one-month project, and what is a longer road."
-      },
-      "talks": {
-        "title": "Talks and workshops",
-        "subtitle": "Talks, posters, workshops and milestones, most recent first."
-      },
-      "publications": {
-        "title": "Publications",
-        "subtitle": "Papers and preprints."
-      },
-      "cv": {
-        "title": "Curriculum vitae",
-        "subtitle": ""
-      },
-      "contact": {
-        "title": "Contact",
-        "subtitle": "Questions about two-electron dynamics, resonances or strong-field physics, and collaborations, are welcome."
-      },
-      "events": {
-        "title": "Events & opportunities",
-        "subtitle": "Conferences, schools, research visits and fellowship deadlines in strong-field and AMO physics. Past items hide automatically."
-      }
-    },
-    "show": {
-      "countdown": true,
-      "news": true,
-      "demos": true,
-      "heroMap": true
-    },
-    "footer": "Morishita group, UEC Tokyo"
+    "ARPACK"
+   ]
   },
-  "eventsUpdated": "2026-12-13",
-  "guides": [
-    {
-      "title": "Collaborations",
-      "intro": "I am glad to discuss research collaborations in my areas: two-electron dynamics, doubly excited states and resonances, strong-field physics, and photoelectron momentum distributions — especially where two-electron TDSE calculations or weak-field asymptotic theory can be compared with experiment or other theory.",
-      "points": [
-        "In your first email, please include: who you are and where you work, the system or problem you have in mind, what you hope I can contribute, and any deadline.",
-        "A short abstract or a link to relevant work helps more than attachments — please don't send large files or unpublished manuscripts until we've agreed they're relevant.",
-        "I read every serious inquiry, but research and teaching come first, so replies can take some days."
-      ]
-    },
-    {
-      "title": "Scholarship questions",
-      "intro": "Students — many from Pakistan — often ask me about scholarships for studying in Japan. I'm happy to share my experience, with three honest limits: I can't review or edit applications, I can't write recommendation letters for people I haven't worked with, and I have no influence on any selection decision.",
-      "points": [
-        "The two official routes are MEXT Embassy Recommendation, through the Embassy of Japan in your country, and MEXT University Recommendation, through a Japanese university once a supervisor agrees to host you. Always follow the current official guidelines — they change every year.",
-        "For UEC, start from the official page linked below.",
-        "If you write to me, tell me your degree, university, GPA and the field you want to study, and ask a specific question — general 'please guide me' messages are hard to answer well."
-      ],
-      "link": {
-        "label": "Japanese government (MEXT) scholarship students — UEC Center for International Programs and Exchange",
-        "url": "https://www.fedu.uec.ac.jp/en/future_students/scholarship/japanese-government-mext-scholarship-students-1.html"
-      }
-    }
-  ],
-  "events": [
-    {
-      "kind": "Conference",
-      "title": "IOCAT 2027: International Online Conference on Atoms",
-      "date": "2027-01-27",
-      "end": "2027-01-29",
-      "place": "Online",
-      "url": "https://sciforum.net/event/IOCAT2027",
-      "deadline": "2027-01-25",
-      "deadlineText": "Abstract deadline was extended to 30 Nov 2026 (closed); registration deadline 25 Jan 2027 (confirmed). Sessions include S2 Atomic collisions and strong field processes. Submission: abstract only.",
-      "funding": "Online, so no travel cost",
-      "priority": 1,
-      "note": "Includes atomic collisions and structure sessions. A low-cost way to give an extra talk."
-    },
-    {
-      "kind": "Conference",
-      "title": "DPG Spring Meeting (SAMOP)",
-      "date": "2027-02-28",
-      "end": "2027-03-05",
-      "place": "Hannover, Germany",
-      "url": "https://hannover27.dpg-tagungen.de/deadlines",
-      "deadline": "2026-12-01",
-      "deadlineText": "Abstract submission closed 1 Dec 2026, 23:59 CET. Early registration closes 27 Jan 2027; regular registration closes 24 Feb 2027; programme published 22 Jan 2027. Submission: abstract only.",
-      "funding": "",
-      "priority": 2,
-      "note": "Main German AMO meeting. Hannover is home to Manfred Lein's strong-field theory group."
-    },
-    {
-      "kind": "School",
-      "title": "Erice Attosecond School: The Frontiers of Attosecond and Ultrafast X-ray Science",
-      "date": "2027-04-30",
-      "end": "2027-05-06",
-      "place": "Erice, Sicily, Italy",
-      "url": "https://www.attosecond-school.it/",
-      "deadline": "",
-      "deadlineText": "Registration not yet open as of 13 Dec 2026; fellowship deadline to be announced. School itself is free; full-board accommodation €990. Submission: application, not a conference submission.",
-      "funding": "School free of charge; fellowships available (deadline TBA)",
-      "priority": 3,
-      "note": "Biennial school on attosecond pulse generation and electron dynamics in atoms, molecules and condensed phases. Best-fit school for this research."
-    },
-    {
-      "kind": "Conference",
-      "title": "CLEO 2027: Conference on Lasers and Electro-Optics",
-      "date": "2027-05-02",
-      "end": "2027-05-07",
-      "place": "Long Beach, California, USA",
-      "url": "https://cleoconference.org/",
-      "deadline": "2026-11-30",
-      "deadlineText": "Abstract deadline closed 30 Nov 2026 (extended). Attend-only for 2027; contributed-talk decisions expected early Mar 2027. Topic FS 7: Ultrafast Science of Attosecond, X-Ray FEL and Ultra-Intense Light. Submission: 35-word abstract + 2-page summary (published in IEEE Xplore).",
-      "funding": "",
-      "priority": 2,
-      "note": "Very broad optics/photonics meeting with a large industry exhibition; the fit is via the FS 7 attosecond/strong-field topic."
-    },
-    {
-      "kind": "Conference",
-      "title": "DAMOP 2027: APS Division of Atomic, Molecular and Optical Physics",
-      "date": "2027-05-31",
-      "end": "2027-06-04",
-      "place": "Hilton Chicago, Chicago, USA",
-      "url": "https://www.aps.org/events/2027/damop-2027",
-      "deadline": "2027-01-29",
-      "est": true,
-      "deadlineText": "Not yet published by APS as of 13 Dec 2026 (re-checked; still no deadline on the APS page). Abstract window expected mid-December to late January (in 2026 it was 16 Dec – 30 Jan). Submission: abstract only (APS contributed abstracts, about 1,300 characters).",
-      "funding": "Student travel grants; career fair on site",
-      "priority": 2,
-      "note": "The largest AMO meeting in North America."
-    },
-    {
-      "kind": "Conference",
-      "title": "Summer CAMP: Summer Conference on Atomic & Molecular Physics",
-      "date": "2027-06-13",
-      "end": "2027-06-18",
-      "place": "Chaminade Resort, Santa Cruz, California, USA",
-      "url": "https://amosummercamp.org/",
-      "deadline": "",
-      "deadlineText": "Applications to attend are open now (an approved application is required to register); no abstract deadline published yet as of 13 Dec 2026. About 30 invited talks plus poster sessions in open afternoons. Submission: application + abstract/poster; no full paper.",
-      "funding": "",
-      "priority": 2,
-      "note": "Inaugural ~200-person all-AMO meeting, theory and experiment, emphasis on new/unpublished work. Invited speakers so far lean cold atoms/quantum, but the poster sessions fit helium/TDSE work."
-    },
-    {
-      "kind": "Conference",
-      "title": "CLEO/Europe–EQEC 2027",
-      "date": "2027-06-21",
-      "end": "2027-06-25",
-      "place": "Munich, Germany",
-      "url": "https://cleoeurope.org/",
-      "deadline": "2027-01-25",
-      "deadlineText": "Abstract deadline 25 Jan 2027; submission opened 16 Oct 2026. Topic CG: High-Field Laser and Attosecond Science. Submission: abstract only (35-word abstract + 1-page summary).",
-      "funding": "",
-      "priority": 3,
-      "note": "European lasers/electro-optics meeting, co-located with LASER World of PHOTONICS. Strong-field/attosecond topic CG is a direct fit."
-    },
-    {
-      "kind": "Conference",
-      "title": "LPHYS'27: 35th Annual International Laser Physics Conference",
-      "date": "2027-07-05",
-      "end": "2027-07-09",
-      "place": "Montecatini Terme, Italy",
-      "url": "https://www.lasphys.com/workshops/lasphys27/",
-      "deadline": "",
-      "deadlineText": "Abstract deadline not yet published as of 13 Dec 2026; pre-registration open. Submission: abstract only; full papers invited afterwards for the J. Phys.: Conf. Ser. proceedings.",
-      "funding": "",
-      "priority": 2,
-      "note": "Seminar 2 is explicitly Strong Field & Attosecond Physics; theory contributions welcome. Proceedings in Journal of Physics: Conference Series."
-    },
-    {
-      "kind": "Conference",
-      "title": "ATTO XI: International Conference on Attosecond Science and Technology",
-      "date": "2027-07-11",
-      "end": "2027-07-16",
-      "place": "Palisades Tahoe, California, USA",
-      "url": "https://www.attoxi.com",
-      "deadline": "2027-01-15",
-      "deadlineText": "Abstract deadline 15 Jan 2027, 23:59 Pacific. Submission is open now. X-lites travel support: indicate support request in the abstract submission. Submission: abstract only (one-page abstract; published in the conference abstract book).",
-      "funding": "X-lites travel support for early-career researchers; indicate support request in abstract submission",
-      "priority": 3,
-      "note": "The leading attosecond conference, held every two years. Most strong-field theory groups attend."
-    },
-    {
-      "kind": "Conference",
-      "title": "ICOLS 2027: 27th International Conference on Laser Spectroscopy",
-      "date": "2027-07-12",
-      "end": "2027-07-16",
-      "place": "K'gari (Fraser Island), Queensland, Australia",
-      "url": "https://icols2027.com/",
-      "deadline": "",
-      "deadlineText": "Abstract submission and registration not yet announced as of 13 Dec 2026 — second circular awaited. Submission: abstract only.",
-      "funding": "",
-      "priority": 2,
-      "note": "Core AMO: precision measurement, quantum optics, ultracold atoms, atomic clocks. Strong-field/attosecond is adjacent rather than central."
-    },
-    {
-      "kind": "Conference",
-      "title": "ICPEAC XXXV: Photonic, Electronic and Atomic Collisions",
-      "date": "2027-08-01",
-      "end": "2027-08-06",
-      "place": "Hamburg, Germany",
-      "url": "https://icpeac.science/",
-      "deadline": "2027-03-19",
-      "deadlineText": "Abstract deadline 19 Mar 2027; call for abstracts and registration opens 11 Jan 2027; early registration deadline 31 May 2027; abstract confirmations 15 Apr 2027. ISWAMP strong-field satellite 8–10 Aug 2027, Freiburg. Dates confirmed 1-6 Aug 2027, University of Hamburg & DESY. Submission: abstract only.",
-      "funding": "",
-      "priority": 3,
-      "note": "Flagship biennial atomic-collisions conference with a strong-field (femto/attosecond) track."
-    },
-    {
-      "kind": "Workshop",
-      "title": "Atomic Physics 2027 (MPIPKS Dresden)",
-      "date": "2027-11-22",
-      "end": "2027-11-26",
-      "place": "Dresden, Germany",
-      "url": "https://www.pks.mpg.de/events/workshops-seminars",
-      "deadline": "",
-      "deadlineText": "Application status not yet verified as of 13 Dec 2026 — re-check the MPIPKS workshops page. Submission: application + abstract for a contributed talk.",
-      "funding": "Accommodation and meals covered by the institute; limited travel support",
-      "priority": 3,
-      "note": "MPIPKS workshop on atomic physics. Replaces the 2023 'Control of Ultrafast…' example previously listed under the rolling MPIPKS entry."
-    },
-    {
-      "kind": "Conference",
-      "title": "Gordon Research Conference: Multiphoton Processes",
-      "date": "2028-06",
-      "end": "",
-      "place": "USA (held every two years)",
-      "url": "https://www.grc.org/multiphoton-processes-conference/",
-      "deadline": "",
-      "deadlineText": "Last held 7–12 Jun 2026, Stonehill College. 2028 dates not yet published as of 13 Dec 2026 (re-checked); applications usually open about six months before. Submission: application + abstract (poster); no full paper.",
-      "funding": "",
-      "priority": 3,
-      "note": "An intimate, prestigious meeting on strong-field and attosecond physics. A student seminar (GRS) is held just before."
-    },
-    {
-      "kind": "Fellowship",
-      "title": "Lindau Nobel Laureate Meeting, 2028 (physics)",
-      "date": "2028-06-25",
-      "end": "2028-06-30",
-      "place": "Lindau, Germany",
-      "url": "https://www.lindau-nobel.org/young-scientists/",
-      "deadline": "2027-10-06",
-      "deadlineText": "77th meeting, Physics. Applications Sep–Oct 2027; open application expected to close early Oct 2027 (6 Oct in the 2026 cycle — 2028 dates not yet published as of 13 Dec 2026); postdocs up to 5 years after the PhD are eligible. Submission: application, not a conference submission.",
-      "funding": "Selected participants are typically supported by their nominating institution",
-      "priority": 3,
-      "note": "About 600 young scientists meet Nobel laureates. The meetings rotate between physics, chemistry and medicine.",
-      "est": true
-    },
-    {
-      "kind": "Conference",
-      "title": "ICAP 2028: 30th International Conference on Atomic Physics",
-      "date": "2028-07-02",
-      "end": "2028-07-07",
-      "place": "Chicago, USA",
-      "url": "https://ucan.physics.utoronto.ca/conferences/icap30/",
-      "deadline": "",
-      "deadlineText": "",
-      "funding": "",
-      "priority": 2,
-      "note": "The flagship atomic-physics conference, held every two years. A good first meeting as a postdoc. Submission: abstract only (contributed posters; call not yet open for 2028)."
-    },
-    {
-      "kind": "Workshop",
-      "title": "MPIPKS Dresden international workshops and seminars",
-      "date": "2027",
-      "end": "",
-      "place": "Dresden, Germany",
-      "url": "https://www.pks.mpg.de/cupusl23/useful-information",
-      "deadline": "",
-      "deadlineText": "Rolling; strong-field and attosecond topics appear regularly. See also the separate entry for Atomic Physics 2027, 22–26 Nov 2027, Dresden. Submission: application + abstract for a contributed talk.",
-      "funding": "Accommodation and meals covered by the institute; limited travel support",
-      "priority": 3,
-      "note": "The institute also offers individual PhD and postdoc visitor fellowships, with applications accepted continuously. MPIPKS Visitors Program: next deadline for postdoc/guest-scientist positions is 29 Jan 2027."
-    },
-    {
-      "kind": "Visit",
-      "title": "ITAMP Visitor Program (Harvard & Smithsonian)",
-      "date": "2027",
-      "end": "",
-      "place": "Cambridge, Massachusetts, USA",
-      "url": "https://lweb.cfa.harvard.edu/itamp-visitors",
-      "deadline": "",
-      "deadlineText": "Apply to the visiting-scientist organiser; rolling. Short visits 1 week to 2 months, long visits 2–12 months. Note: this is the Visitor Program, not the ITAMP Postdoctoral Fellowship, whose 2027 deadline was 30 Oct 2026. Submission: application, not a conference submission.",
-      "funding": "Hosted visits for theoretical AMO physicists",
-      "priority": 2,
-      "note": "Short visits from one week to a few months, or longer stays of 2–12 months."
-    },
-    {
-      "kind": "School",
-      "title": "ICTP schools and workshops (Trieste)",
-      "date": "2027",
-      "end": "",
-      "place": "Trieste, Italy",
-      "url": "https://www.ictp.it/home/scientific-calendar",
-      "deadline": "",
-      "deadlineText": "Each event has its own deadline; check the calendar. 2027 calendar published Jul 2026; no atomic / AMO school with an open 2027 deadline found as of 13 Dec 2026 — nearest relevant items already closed to applications. Submission: application, not a conference submission.",
-      "funding": "No registration fee; grants for travel and lodging for selected participants",
-      "priority": 2,
-      "note": "Watch for atomic, optical and computational-physics activities."
-    },
-    {
-      "kind": "Fellowship",
-      "title": "RIKEN Special Postdoctoral Researcher (SPDR), FY2028 call",
-      "date": "2027-04-02",
-      "end": "",
-      "place": "RIKEN, Japan",
-      "url": "https://www.riken.jp/en/careers/programs/spdr/index.html",
-      "deadline": "2027-04-02",
-      "est": true,
-      "deadlineText": "FY2028 call not yet published as of 13 Dec 2026 (re-checked). Expected early April (FY2027 pattern: registration to 2 Apr, documents to 9 Apr 2026). Submission: application, not a conference submission.",
-      "funding": "3-year independent position",
-      "priority": 2,
-      "note": ""
-    },
-    {
-      "kind": "Fellowship",
-      "title": "JSPS Postdoctoral Fellowship for Research in Japan (Standard), 2nd round",
-      "date": "2027-04-23",
-      "end": "",
-      "place": "Japan",
-      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html",
-      "deadline": "2027-04-23",
-      "deadlineText": "Host institution submits to JSPS by 23 Apr 2027, 5pm JST; internal host deadline about one month earlier (around March). Results early Aug 2027. Submission: application, not a conference submission.",
-      "funding": "Fully funded postdoc, starting 1 Sep – 30 Nov 2027",
-      "priority": 3,
-      "note": ""
-    },
-    {
-      "kind": "Fellowship",
-      "title": "MSCA Postdoctoral Fellowship, 2027 call",
-      "date": "2027-09-08",
-      "end": "",
-      "place": "Europe",
-      "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
-      "deadline": "2027-09-08",
-      "deadlineText": "Opens 7 Apr 2027; deadline 8 Sep 2027, 17:00 Brussels. PhD must be defended by the deadline. Submission: application, not a conference submission.",
-      "funding": "Fully funded 1–2 year European fellowship",
-      "priority": 2,
-      "note": ""
-    },
-    {
-      "kind": "Fellowship",
-      "title": "Humboldt Research Fellowship",
-      "date": "2027",
-      "end": "",
-      "place": "Germany",
-      "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
-      "deadline": "",
-      "deadlineText": "Calls open 15 Mar, 15 Jul and 15 Nov; each closes once 800 applications are received. The 15 Nov 2026 call already hit the 800 cap and closed; next opens 15 Mar 2027 (November 2027 selection). Submission: application, not a conference submission.",
-      "funding": "Fully funded postdoc, 6–24 months",
-      "priority": 3,
-      "note": ""
-    }
-  ],
-  "future": [
-    {
-      "title": "Laser-dressed Fano resonances and weak transitions in helium",
-      "closeness": "Close",
-      "text": "Attosecond transient absorption of helium doubly excited states, where an intense laser couples a weakly populated state to a strongly populated one and boosts a nearly invisible transition by about an order of magnitude. The 2025 experiment used a few-level model — a full TDSE calculation of the same observables is missing. The same group has since shown laser-dressed dark states matter in strong-field HHG as well (He et al., arXiv:2611.07764, Nov 2026).",
-      "project": "Compute ATAS spectra for the laser-dressed 2s2p state and its neighbours with a delayed IR coupling field, and predict the enhancement of a weak transition (e.g. to sp2,4−) versus IR intensity and delay.",
-      "paper": "He et al., Nat. Commun. 16, 5322 (2025)",
-      "url": "https://doi.org/10.1038/s41467-025-60701-9"
-    },
-    {
-      "title": "Strong-field photoelectron holography with near-single-cycle pulses",
-      "closeness": "Close",
-      "text": "Photoelectron momentum distributions from tunnelling ionisation carry holographic “spider-leg” and “fishbone” fringes. CEP-stable sub-4-fs Yb lasers now make them quantitative, and theory is the bottleneck for interpreting each new dataset.",
-      "project": "Compute channel-resolved PMDs for helium driven by a near-single-cycle pulse with the existing TDSE, and extract the holographic fringes and scattering phase versus CEP — including a resonant-channel signature from the 2s2p state.",
-      "paper": "Hasan et al., Phys. Rev. Lett. 135, 263001 (2025)",
-      "url": "https://arxiv.org/abs/2509.01866"
-    },
-    {
-      "title": "Photoemission time delays near correlation minima",
-      "closeness": "Close",
-      "text": "Attosecond interferometry now measures photoemission delays precisely enough to expose electron correlation, most sharply near cross-section minima where theories disagree by hundreds of attoseconds.",
-      "project": "Compute the Wigner delay for photoemission from helium across the 2s2p Fano resonance, channel-resolved, from the scattering phases already in the existing TDSE — a natural companion to the helium paper. A sharper variant uses the frequency-separated continuum–continuum amplitude formalism (Liao & Lindroth, arXiv:2612.05788, Dec 2026) to isolate the continuum–continuum part of the delay and benchmark it against the full TDSE.",
-      "paper": "Li et al., arXiv:2505.04837 (2025)",
-      "url": "https://arxiv.org/abs/2505.04837"
-    },
-    {
-      "title": "Inversion-odd filtering of helium streaking PMDs",
-      "closeness": "Close",
-      "text": "In attosecond streaking, the photoelectron angular distribution contains an inversion-odd part that is usually discarded. Filtering it out isolates a P1/P3 pattern that yields an effective s/d two-photon amplitude ratio — a clean observable that survives electron correlation, with resonant signatures predicted near threshold in helium.",
-      "project": "Apply the inversion-odd P1/P3 filter to the existing channel-resolved 2s2p TDSE streaking PMDs: extract the s/d amplitude ratio across the resonance and look for the predicted resonant phase signatures.",
-      "paper": "Gao et al., arXiv:2610.24891 (2026)",
-      "url": "https://arxiv.org/abs/2610.24891"
-    },
-    {
-      "title": "Weak-field asymptotic theory: first-order corrections",
-      "closeness": "Close–Medium",
-      "text": "WFAT took two practical steps in 2025: an all-electron formulation for standard quantum-chemistry basis sets, and first-order corrections showing that orbital distortion can reverse qualitative predictions.",
-      "project": "Benchmark first-order WFAT against the existing helium TDSE for a clean atomic case, testing where it succeeds and where two-electron correlation breaks it.",
-      "paper": "Wahyutama et al., Phys. Rev. A 111, 013117 (2025)",
-      "url": "https://doi.org/10.1103/PhysRevA.111.013117"
-    },
-    {
-      "title": "Circular-dichroic ATAS: attosecond optical orientation",
-      "closeness": "Medium",
-      "text": "Circularly polarised XUV and NIR pulses pick out different pathways by selection rules, orienting angular momentum on attosecond timescales — circular dichroism in an isotropic gas, without any chiral sample.",
-      "project": "Extend the helium TDSE to circularly polarised XUV + IR fields and compute the circular-dichroic ATAS of the 2s2p resonance: co- versus counter-rotating signals versus delay.",
-      "paper": "Drescher et al., Phys. Rev. Lett. 135, 163201 (2025)",
-      "url": "https://arxiv.org/abs/2502.03116"
-    },
-    {
-      "title": "All-attosecond transient absorption (XUV-pump / XUV-probe)",
-      "closeness": "Medium",
-      "text": "Conventional ATAS uses an XUV pulse plus a femtosecond NIR pulse; the NIR perturbs the measurement and hides 1–5 fs dynamics. All-attosecond transient absorption uses attosecond XUV pulses for both pump and probe.",
-      "project": "Simulate XUV-pump/XUV-probe ATAS for helium with the existing TDSE — replace the IR probe with a second attosecond XUV pulse and compute the transient absorption of the 2s2p resonance.",
-      "paper": "Volkov et al., Nat. Commun. 17, 7572 (2026)",
-      "url": "https://www.nature.com/articles/s41467-026-76019-z"
-    },
-    {
-      "title": "Attosecond charge migration and ion–photoelectron entanglement",
-      "closeness": "Medium–Far",
-      "text": "In 2026, ion–photoelectron entanglement moved from a theoretical worry to something measured and controlled: in H₂, pulse delays control the electronic coherence of the dissociating ion.",
-      "project": "A scoping study only: with the existing two-electron TDSE, compute how coherence between two ionic channels in helium depends on the photoelectron's energy and angular momentum — the helium analogue of the H₂ result.",
-      "paper": "Koll et al., Nature 652, 82–88 (2026)",
-      "url": "https://doi.org/10.1038/s41586-026-10230-2"
-    },
-    {
-      "title": "Liquid-phase attosecond electron dynamics",
-      "closeness": "Far",
-      "text": "For the first time, electron motion in liquids has been timed with attosecond precision: 124 attoseconds per eV in water, matching quantum simulations at 125 as/eV. A headline result — but it needs liquid scattering theory, large-scale simulations, and a liquid microjet experiment the group does not have.",
-      "project": "Not a one-month project. Realistic routes are a postdoc in a liquid attosecond group, or a collaboration contributing helium TDSE expertise to a liquid-phase project.",
-      "paper": "Mondal et al., Nature (2026)",
-      "url": "https://doi.org/10.1038/s41586-026-11387-6"
-    }
-  ],
-  "futureUpdated": "2026-12-12"
+  {
+   "icon": "fa",
+   "title": "Pump–probe and Fano resonances",
+   "text": "Exciting and probing doubly excited helium with pulse pairs, using TDSE, perturbation theory and Fano theory.",
+   "tags": [
+    "TDPT",
+    "Fano profiles"
+   ]
+  },
+  {
+   "icon": "al",
+   "title": "Laser-assisted α decay",
+   "text": "Gamow tunnelling in an intense laser field: the decay probability and its dependence on laser frequency.",
+   "tags": [
+    "WKB",
+    "Tunnelling"
+   ]
+  },
+  {
+   "icon": "al",
+   "title": "Laser-assisted capture of proton halo (MPhil)",
+   "text": "Excitation and formation of halo nuclei by an oscillating proton or a hydrogen-like atom in an intense laser field. Theoretical group of Dr. Atif Shahbaz, GC University Lahore, 2017–2019.",
+   "tags": [
+    "Nuclear physics",
+    "Laser fields"
+   ]
+  }
+ ],
+ "talks": [
+  {
+   "date": "2026-12-09",
+   "end": "",
+   "kind": "Talk",
+   "title": "Channel-resolved photoelectron momentum distributions of the 2s2p ¹Pᵒ doubly excited state of helium",
+   "event": "IWTAQD 32 — International Workshop on Theory for Attosecond Quantum Dynamics",
+   "place": "UEC Tokyo, East-6 Rm 803 · 16:50–17:10",
+   "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd32.html",
+   "photo": "assets/talks/iwtaqd32-talk.jpg",
+   "photoSmall": "assets/talks/iwtaqd32-talk-sm.jpg",
+   "photoCaption": "Presenting at IWTAQD 32, UEC Tokyo, 9 Dec 2026"
+  },
+  {
+   "date": "2025-10-25",
+   "end": "2025-11-11",
+   "kind": "Participant",
+   "title": "IWTAQD 30",
+   "event": "International Workshop on Theory for Attosecond Quantum Dynamics",
+   "place": "UEC Tokyo · topic: helium dynamics theory",
+   "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd30.html"
+  },
+  {
+   "date": "2025-02-04",
+   "end": "",
+   "kind": "Poster",
+   "title": "Tunneling ionization of doubly excited states of helium",
+   "event": "IWTAQD 29",
+   "place": "University of Toyama",
+   "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd29.html"
+  },
+  {
+   "date": "2024-09-10",
+   "end": "",
+   "kind": "Poster",
+   "title": "Doctoral interim presentation",
+   "event": "Interim review",
+   "place": "UEC Tokyo",
+   "url": ""
+  },
+  {
+   "date": "2024-01-23",
+   "end": "2024-01-31",
+   "kind": "Participant",
+   "title": "IWTAQD 28",
+   "event": "International Workshop on Theory for Attosecond Quantum Dynamics",
+   "place": "UEC Tokyo · topic: many-electron systems",
+   "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd28.html"
+  },
+  {
+   "date": "2023-04-19",
+   "end": "2023-04-20",
+   "kind": "Participant",
+   "title": "IWTAQD 27",
+   "event": "International Workshop on Theory for Attosecond Quantum Dynamics",
+   "place": "UEC Tokyo",
+   "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd27.html"
+  },
+  {
+   "date": "2023-03-28",
+   "end": "2023-03-29",
+   "kind": "Participant",
+   "title": "IWTAQD 26",
+   "event": "International Workshop on Theory for Attosecond Quantum Dynamics",
+   "place": "UEC Tokyo",
+   "url": "https://power1.pc.uec.ac.jp/~toru/iwtaqd/iwtaqd26.html"
+  },
+  {
+   "date": "2022-10-01",
+   "end": "",
+   "kind": "Milestone",
+   "title": "Joined the Morishita group",
+   "event": "Started doctoral study as a MEXT scholar",
+   "place": "UEC Tokyo",
+   "url": ""
+  },
+  {
+   "date": "2022-12-13",
+   "end": "2022-12-14",
+   "kind": "Attended",
+   "title": "1st UEC–SAARC Symposium on Emerging Technologies (USSET)",
+   "event": "International symposium",
+   "place": "UEC Tokyo",
+   "url": ""
+  },
+  {
+   "date": "2019-01-29",
+   "end": "2019-01-31",
+   "kind": "Poster",
+   "title": "Excitation of halo nucleus via oscillating proton in laser field; Formation of halo nucleus using hydrogen-like atom in laser field",
+   "event": "16th National Symposium on Frontiers in Physics",
+   "place": "GC University Lahore, Pakistan",
+   "url": ""
+  },
+  {
+   "date": "2018-10-29",
+   "end": "",
+   "kind": "Attended",
+   "title": "International Conference on Recent Advances in Materials Science and Nanotechnology",
+   "event": "Department of Physics, The University of Lahore",
+   "place": "Lahore, Pakistan",
+   "url": ""
+  },
+  {
+   "date": "2017-04-09",
+   "end": "",
+   "kind": "Attended",
+   "title": "International Conference on Computational Physics",
+   "event": "Department of Physics, The University of Lahore",
+   "place": "Lahore, Pakistan",
+   "url": ""
+  },
+  {
+   "date": "2016-09-25",
+   "end": "",
+   "kind": "Attended",
+   "title": "International Conference on Nanotechnology and Materials Science",
+   "event": "Department of Physics, The University of Lahore",
+   "place": "Lahore, Pakistan",
+   "url": ""
+  },
+  {
+   "date": "2015",
+   "end": "",
+   "kind": "Attended",
+   "title": "Conference on the Theory of Relativity (centenary)",
+   "event": "Imperial University",
+   "place": "Lahore, Pakistan",
+   "url": ""
+  },
+  {
+   "date": "2026-11-12",
+   "end": "",
+   "kind": "Talk",
+   "title": "Channel-resolved tunneling ionization of the 2s2p ¹Pᵒ doubly excited state of helium",
+   "event": "Research presentation to Dr. Jer-Lai Kuo (Institute of Atomic and Molecular Sciences, Academia Sinica, Taiwan) and the Morishita group, during the AMO / Attosecond Quantum Dynamics Seminar",
+   "place": "UEC Tokyo, Bldg. E6-803",
+   "url": "https://power1.pc.uec.ac.jp/~toru/amoseminar/2026-1.html"
+  }
+ ],
+ "pubs": [],
+ "education": [
+  {
+   "from": "2022-10",
+   "to": "",
+   "degree": "Doctor of Science (in progress)",
+   "field": "Physics: atoms and molecules in laser fields",
+   "place": "The University of Electro-Communications, Tokyo, Japan",
+   "detail": "Morishita group. MEXT Japanese Government Scholarship."
+  },
+  {
+   "from": "2017-11",
+   "to": "2019-11",
+   "degree": "MPhil Physics",
+   "field": "Intense laser–atom interaction",
+   "place": "GC University Lahore, Pakistan",
+   "detail": "Thesis: Laser-assisted capture of proton halo. Theoretical group of Dr. Atif Shahbaz (PhD, Max Planck Institute for Nuclear Physics, Heidelberg)."
+  },
+  {
+   "from": "2015-09",
+   "to": "2017-06",
+   "degree": "MSc Physics",
+   "field": "Physics",
+   "place": "The University of Lahore, Pakistan",
+   "detail": "Research project: Computational study of ZnCr₂Se₄ within density functional theory (WIEN2k)."
+  },
+  {
+   "from": "2012-09",
+   "to": "2015-08",
+   "degree": "BSc",
+   "field": "Physics and Mathematics",
+   "place": "University of Gujrat, Pakistan",
+   "detail": ""
+  }
+ ],
+ "experience": [
+  {
+   "from": "2022-10",
+   "to": "",
+   "role": "Doctoral researcher",
+   "org": "Morishita group, The University of Electro-Communications, Tokyo",
+   "detail": "Theory and simulation of atoms in intense laser fields."
+  },
+  {
+   "from": "2021-11",
+   "to": "2022-09",
+   "role": "Visiting Lecturer of Physics",
+   "org": "University of Gujrat, Hafiz Hayat Campus, Pakistan",
+   "detail": "Atomic and Molecular Physics, Modern Physics, Mathematical Methods I and II (BS Physics)."
+  },
+  {
+   "from": "2018-09",
+   "to": "2022-07",
+   "role": "Lecturer of Physics",
+   "org": "Punjab Colleges, Jalalpur Jattan, Gujrat, Pakistan",
+   "detail": "Mechanics, waves and oscillations, electricity and magnetism (BS Mathematics); intermediate physics."
+  },
+  {
+   "from": "2017-11",
+   "to": "2019-11",
+   "role": "MPhil researcher",
+   "org": "Theoretical group of Dr. Atif Shahbaz, GC University Lahore",
+   "detail": "Laser-assisted nuclear physics: excitation and formation of halo nuclei in intense laser fields."
+  }
+ ],
+ "honors": [
+  {
+   "year": "2022",
+   "text": "MEXT (Monbukagakusho) Japanese Government Scholarship for doctoral study at UEC Tokyo"
+  },
+  {
+   "year": "2018",
+   "text": "Merit-based Prime Minister's Laptop Scheme award, MSc Physics"
+  },
+  {
+   "year": "2012–15",
+   "text": "First position, district-level inter-college debate competition"
+  },
+  {
+   "year": "2012–15",
+   "text": "General Secretary, Ghalib Urdu Society; editor of the Urdu section of the college magazine"
+  }
+ ],
+ "languages": [
+  {
+   "k": "Urdu",
+   "v": "Native"
+  },
+  {
+   "k": "Punjabi",
+   "v": "Native"
+  },
+  {
+   "k": "English",
+   "v": "Fluent"
+  },
+  {
+   "k": "Japanese",
+   "v": "Beginner"
+  }
+ ],
+ "skills": [
+  "Fortran 90",
+  "Python (NumPy, SciPy)",
+  "Wolfram Mathematica",
+  "LaTeX / Beamer",
+  "LAPACK, ARPACK",
+  "gnuplot",
+  "WIEN2k (DFT)"
+ ],
+ "site": {
+  "description": "Saeed Muhammad, doctoral student in theoretical and computational atomic physics, Morishita group, The University of Electro-Communications, Tokyo.",
+  "colors": {
+   "accent": "#2236e8",
+   "accentDark": "#8c98ff",
+   "highlight": "#c2185b",
+   "header": "#0a0f33"
+  },
+  "nav": {
+   "home": "Home",
+   "research": "Research",
+   "future": "Future",
+   "talks": "Talks",
+   "publications": "Publications",
+   "cv": "CV",
+   "contact": "Contact",
+   "events": "Events"
+  },
+  "hero": {
+   "button1": "See my research",
+   "button2": "Get in touch",
+   "caption": "Illustrative photoelectron momentum map"
+  },
+  "pages": {
+   "research": {
+    "title": "Research",
+    "subtitle": "How few-body quantum systems respond when strong or time-dependent fields push them out of equilibrium."
+   },
+   "future": {
+    "title": "Future possibilities",
+    "subtitle": "Short-term directions in attosecond and atomic physics, judged against the work I do now — what could be a one-month project, and what is a longer road."
+   },
+   "talks": {
+    "title": "Talks and workshops",
+    "subtitle": "Talks, posters, workshops and milestones, most recent first."
+   },
+   "publications": {
+    "title": "Publications",
+    "subtitle": "Papers and preprints."
+   },
+   "cv": {
+    "title": "Curriculum vitae",
+    "subtitle": ""
+   },
+   "contact": {
+    "title": "Contact",
+    "subtitle": "Questions about two-electron dynamics, resonances or strong-field physics, and collaborations, are welcome."
+   },
+   "events": {
+    "title": "Events & opportunities",
+    "subtitle": "Conferences, schools, research visits and fellowship deadlines in strong-field and AMO physics. Past items hide automatically."
+   }
+  },
+  "show": {
+   "countdown": true,
+   "news": true,
+   "demos": true,
+   "heroMap": true
+  },
+  "footer": "Morishita group, UEC Tokyo"
+ },
+ "eventsUpdated": "2026-12-13",
+ "guides": [
+  {
+   "title": "Collaborations",
+   "intro": "I am glad to discuss research collaborations in my areas: two-electron dynamics, doubly excited states and resonances, strong-field physics, and photoelectron momentum distributions — especially where two-electron TDSE calculations or weak-field asymptotic theory can be compared with experiment or other theory.",
+   "points": [
+    "In your first email, please include: who you are and where you work, the system or problem you have in mind, what you hope I can contribute, and any deadline.",
+    "A short abstract or a link to relevant work helps more than attachments — please don't send large files or unpublished manuscripts until we've agreed they're relevant.",
+    "I read every serious inquiry, but research and teaching come first, so replies can take some days."
+   ]
+  },
+  {
+   "title": "Scholarship questions",
+   "intro": "Students — many from Pakistan — often ask me about scholarships for studying in Japan. I'm happy to share my experience, with three honest limits: I can't review or edit applications, I can't write recommendation letters for people I haven't worked with, and I have no influence on any selection decision.",
+   "points": [
+    "The two official routes are MEXT Embassy Recommendation, through the Embassy of Japan in your country, and MEXT University Recommendation, through a Japanese university once a supervisor agrees to host you. Always follow the current official guidelines — they change every year.",
+    "For UEC, start from the official page linked below.",
+    "If you write to me, tell me your degree, university, GPA and the field you want to study, and ask a specific question — general 'please guide me' messages are hard to answer well."
+   ],
+   "link": {
+    "label": "Japanese government (MEXT) scholarship students — UEC Center for International Programs and Exchange",
+    "url": "https://www.fedu.uec.ac.jp/en/future_students/scholarship/japanese-government-mext-scholarship-students-1.html"
+   }
+  }
+ ],
+ "events": [
+  {
+   "kind": "Conference",
+   "title": "IOCAT 2027: International Online Conference on Atoms",
+   "date": "2027-01-27",
+   "end": "2027-01-29",
+   "place": "Online",
+   "url": "https://sciforum.net/event/IOCAT2027",
+   "deadline": "2027-01-25",
+   "deadlineText": "Abstract deadline was extended to 30 Nov 2026 (closed); registration deadline 25 Jan 2027 (confirmed). Sessions include S2 Atomic collisions and strong field processes. Submission: abstract only.",
+   "funding": "Online, so no travel cost",
+   "priority": 1,
+   "note": "Includes atomic collisions and structure sessions. A low-cost way to give an extra talk."
+  },
+  {
+   "kind": "Conference",
+   "title": "DPG Spring Meeting (SAMOP)",
+   "date": "2027-02-28",
+   "end": "2027-03-05",
+   "place": "Hannover, Germany",
+   "url": "https://hannover27.dpg-tagungen.de/deadlines",
+   "deadline": "2026-12-01",
+   "deadlineText": "Abstract submission closed 1 Dec 2026, 23:59 CET. Early registration closes 27 Jan 2027; regular registration closes 24 Feb 2027; programme published 22 Jan 2027. Submission: abstract only.",
+   "funding": "",
+   "priority": 2,
+   "note": "Main German AMO meeting. Hannover is home to Manfred Lein's strong-field theory group."
+  },
+  {
+   "kind": "School",
+   "title": "Erice Attosecond School: The Frontiers of Attosecond and Ultrafast X-ray Science",
+   "date": "2027-04-30",
+   "end": "2027-05-06",
+   "place": "Erice, Sicily, Italy",
+   "url": "https://www.attosecond-school.it/",
+   "deadline": "",
+   "deadlineText": "Registration not yet open as of 13 Dec 2026; fellowship deadline to be announced. School itself is free; full-board accommodation €990. Submission: application, not a conference submission.",
+   "funding": "School free of charge; fellowships available (deadline TBA)",
+   "priority": 3,
+   "note": "Biennial school on attosecond pulse generation and electron dynamics in atoms, molecules and condensed phases. Best-fit school for this research."
+  },
+  {
+   "kind": "Conference",
+   "title": "CLEO 2027: Conference on Lasers and Electro-Optics",
+   "date": "2027-05-02",
+   "end": "2027-05-07",
+   "place": "Long Beach, California, USA",
+   "url": "https://cleoconference.org/",
+   "deadline": "2026-11-30",
+   "deadlineText": "Abstract deadline closed 30 Nov 2026 (extended). Attend-only for 2027; contributed-talk decisions expected early Mar 2027. Topic FS 7: Ultrafast Science of Attosecond, X-Ray FEL and Ultra-Intense Light. Submission: 35-word abstract + 2-page summary (published in IEEE Xplore).",
+   "funding": "",
+   "priority": 2,
+   "note": "Very broad optics/photonics meeting with a large industry exhibition; the fit is via the FS 7 attosecond/strong-field topic."
+  },
+  {
+   "kind": "Conference",
+   "title": "DAMOP 2027: APS Division of Atomic, Molecular and Optical Physics",
+   "date": "2027-05-31",
+   "end": "2027-06-04",
+   "place": "Hilton Chicago, Chicago, USA",
+   "url": "https://www.aps.org/events/2027/damop-2027",
+   "deadline": "2027-01-29",
+   "est": true,
+   "deadlineText": "Not yet published by APS as of 13 Dec 2026 (re-checked; still no deadline on the APS page). Abstract window expected mid-December to late January (in 2026 it was 16 Dec – 30 Jan). Submission: abstract only (APS contributed abstracts, about 1,300 characters).",
+   "funding": "Student travel grants; career fair on site",
+   "priority": 2,
+   "note": "The largest AMO meeting in North America."
+  },
+  {
+   "kind": "Conference",
+   "title": "Summer CAMP: Summer Conference on Atomic & Molecular Physics",
+   "date": "2027-06-13",
+   "end": "2027-06-18",
+   "place": "Chaminade Resort, Santa Cruz, California, USA",
+   "url": "https://amosummercamp.org/",
+   "deadline": "",
+   "deadlineText": "Applications to attend are open now (an approved application is required to register); no abstract deadline published yet as of 13 Dec 2026. About 30 invited talks plus poster sessions in open afternoons. Submission: application + abstract/poster; no full paper.",
+   "funding": "",
+   "priority": 2,
+   "note": "Inaugural ~200-person all-AMO meeting, theory and experiment, emphasis on new/unpublished work. Invited speakers so far lean cold atoms/quantum, but the poster sessions fit helium/TDSE work."
+  },
+  {
+   "kind": "Conference",
+   "title": "CLEO/Europe–EQEC 2027",
+   "date": "2027-06-21",
+   "end": "2027-06-25",
+   "place": "Munich, Germany",
+   "url": "https://cleoeurope.org/",
+   "deadline": "2027-01-25",
+   "deadlineText": "Abstract deadline 25 Jan 2027; submission opened 16 Oct 2026. Topic CG: High-Field Laser and Attosecond Science. Submission: abstract only (35-word abstract + 1-page summary).",
+   "funding": "",
+   "priority": 3,
+   "note": "European lasers/electro-optics meeting, co-located with LASER World of PHOTONICS. Strong-field/attosecond topic CG is a direct fit."
+  },
+  {
+   "kind": "Conference",
+   "title": "LPHYS'27: 35th Annual International Laser Physics Conference",
+   "date": "2027-07-05",
+   "end": "2027-07-09",
+   "place": "Montecatini Terme, Italy",
+   "url": "https://www.lasphys.com/workshops/lasphys27/",
+   "deadline": "",
+   "deadlineText": "Abstract deadline not yet published as of 13 Dec 2026; pre-registration open. Submission: abstract only; full papers invited afterwards for the J. Phys.: Conf. Ser. proceedings.",
+   "funding": "",
+   "priority": 2,
+   "note": "Seminar 2 is explicitly Strong Field & Attosecond Physics; theory contributions welcome. Proceedings in Journal of Physics: Conference Series."
+  },
+  {
+   "kind": "Conference",
+   "title": "ATTO XI: International Conference on Attosecond Science and Technology",
+   "date": "2027-07-11",
+   "end": "2027-07-16",
+   "place": "Palisades Tahoe, California, USA",
+   "url": "https://www.attoxi.com",
+   "deadline": "2027-01-15",
+   "deadlineText": "Abstract deadline 15 Jan 2027, 23:59 Pacific. Submission is open now. X-lites travel support: indicate support request in the abstract submission. Submission: abstract only (one-page abstract; published in the conference abstract book).",
+   "funding": "X-lites travel support for early-career researchers; indicate support request in abstract submission",
+   "priority": 3,
+   "note": "The leading attosecond conference, held every two years. Most strong-field theory groups attend."
+  },
+  {
+   "kind": "Conference",
+   "title": "ICOLS 2027: 27th International Conference on Laser Spectroscopy",
+   "date": "2027-07-12",
+   "end": "2027-07-16",
+   "place": "K'gari (Fraser Island), Queensland, Australia",
+   "url": "https://icols2027.com/",
+   "deadline": "",
+   "deadlineText": "Abstract submission and registration not yet announced as of 13 Dec 2026 — second circular awaited. Submission: abstract only.",
+   "funding": "",
+   "priority": 2,
+   "note": "Core AMO: precision measurement, quantum optics, ultracold atoms, atomic clocks. Strong-field/attosecond is adjacent rather than central."
+  },
+  {
+   "kind": "Conference",
+   "title": "ICPEAC XXXV: Photonic, Electronic and Atomic Collisions",
+   "date": "2027-08-01",
+   "end": "2027-08-06",
+   "place": "Hamburg, Germany",
+   "url": "https://icpeac.science/",
+   "deadline": "2027-03-19",
+   "deadlineText": "Abstract deadline 19 Mar 2027; call for abstracts and registration opens 11 Jan 2027; early registration deadline 31 May 2027; abstract confirmations 15 Apr 2027. ISWAMP strong-field satellite 8–10 Aug 2027, Freiburg. Dates confirmed 1-6 Aug 2027, University of Hamburg & DESY. Submission: abstract only.",
+   "funding": "",
+   "priority": 3,
+   "note": "Flagship biennial atomic-collisions conference with a strong-field (femto/attosecond) track."
+  },
+  {
+   "kind": "Workshop",
+   "title": "Atomic Physics 2027 (MPIPKS Dresden)",
+   "date": "2027-11-22",
+   "end": "2027-11-26",
+   "place": "Dresden, Germany",
+   "url": "https://www.pks.mpg.de/events/workshops-seminars",
+   "deadline": "",
+   "deadlineText": "Application status not yet verified as of 13 Dec 2026 — re-check the MPIPKS workshops page. Submission: application + abstract for a contributed talk.",
+   "funding": "Accommodation and meals covered by the institute; limited travel support",
+   "priority": 3,
+   "note": "MPIPKS workshop on atomic physics. Replaces the 2023 'Control of Ultrafast…' example previously listed under the rolling MPIPKS entry."
+  },
+  {
+   "kind": "Conference",
+   "title": "Gordon Research Conference: Multiphoton Processes",
+   "date": "2028-06",
+   "end": "",
+   "place": "USA (held every two years)",
+   "url": "https://www.grc.org/multiphoton-processes-conference/",
+   "deadline": "",
+   "deadlineText": "Last held 7–12 Jun 2026, Stonehill College. 2028 dates not yet published as of 13 Dec 2026 (re-checked); applications usually open about six months before. Submission: application + abstract (poster); no full paper.",
+   "funding": "",
+   "priority": 3,
+   "note": "An intimate, prestigious meeting on strong-field and attosecond physics. A student seminar (GRS) is held just before."
+  },
+  {
+   "kind": "Fellowship",
+   "title": "Lindau Nobel Laureate Meeting, 2028 (physics)",
+   "date": "2028-06-25",
+   "end": "2028-06-30",
+   "place": "Lindau, Germany",
+   "url": "https://www.lindau-nobel.org/young-scientists/",
+   "deadline": "2027-10-06",
+   "deadlineText": "77th meeting, Physics. Applications Sep–Oct 2027; open application expected to close early Oct 2027 (6 Oct in the 2026 cycle — 2028 dates not yet published as of 13 Dec 2026); postdocs up to 5 years after the PhD are eligible. Submission: application, not a conference submission.",
+   "funding": "Selected participants are typically supported by their nominating institution",
+   "priority": 3,
+   "note": "About 600 young scientists meet Nobel laureates. The meetings rotate between physics, chemistry and medicine.",
+   "est": true
+  },
+  {
+   "kind": "Conference",
+   "title": "ICAP 2028: 30th International Conference on Atomic Physics",
+   "date": "2028-07-02",
+   "end": "2028-07-07",
+   "place": "Chicago, USA",
+   "url": "https://ucan.physics.utoronto.ca/conferences/icap30/",
+   "deadline": "",
+   "deadlineText": "",
+   "funding": "",
+   "priority": 2,
+   "note": "The flagship atomic-physics conference, held every two years. A good first meeting as a postdoc. Submission: abstract only (contributed posters; call not yet open for 2028)."
+  },
+  {
+   "kind": "Workshop",
+   "title": "MPIPKS Dresden international workshops and seminars",
+   "date": "2027",
+   "end": "",
+   "place": "Dresden, Germany",
+   "url": "https://www.pks.mpg.de/cupusl23/useful-information",
+   "deadline": "",
+   "deadlineText": "Rolling; strong-field and attosecond topics appear regularly. See also the separate entry for Atomic Physics 2027, 22–26 Nov 2027, Dresden. Submission: application + abstract for a contributed talk.",
+   "funding": "Accommodation and meals covered by the institute; limited travel support",
+   "priority": 3,
+   "note": "The institute also offers individual PhD and postdoc visitor fellowships, with applications accepted continuously. MPIPKS Visitors Program: next deadline for postdoc/guest-scientist positions is 29 Jan 2027."
+  },
+  {
+   "kind": "Visit",
+   "title": "ITAMP Visitor Program (Harvard & Smithsonian)",
+   "date": "2027",
+   "end": "",
+   "place": "Cambridge, Massachusetts, USA",
+   "url": "https://lweb.cfa.harvard.edu/itamp-visitors",
+   "deadline": "",
+   "deadlineText": "Apply to the visiting-scientist organiser; rolling. Short visits 1 week to 2 months, long visits 2–12 months. Note: this is the Visitor Program, not the ITAMP Postdoctoral Fellowship, whose 2027 deadline was 30 Oct 2026. Submission: application, not a conference submission.",
+   "funding": "Hosted visits for theoretical AMO physicists",
+   "priority": 2,
+   "note": "Short visits from one week to a few months, or longer stays of 2–12 months."
+  },
+  {
+   "kind": "School",
+   "title": "ICTP schools and workshops (Trieste)",
+   "date": "2027",
+   "end": "",
+   "place": "Trieste, Italy",
+   "url": "https://www.ictp.it/home/scientific-calendar",
+   "deadline": "",
+   "deadlineText": "Each event has its own deadline; check the calendar. 2027 calendar published Jul 2026; no atomic / AMO school with an open 2027 deadline found as of 13 Dec 2026 — nearest relevant items already closed to applications. Submission: application, not a conference submission.",
+   "funding": "No registration fee; grants for travel and lodging for selected participants",
+   "priority": 2,
+   "note": "Watch for atomic, optical and computational-physics activities."
+  },
+  {
+   "kind": "Fellowship",
+   "title": "RIKEN Special Postdoctoral Researcher (SPDR), FY2028 call",
+   "date": "2027-04-02",
+   "end": "",
+   "place": "RIKEN, Japan",
+   "url": "https://www.riken.jp/en/careers/programs/spdr/index.html",
+   "deadline": "2027-04-02",
+   "est": true,
+   "deadlineText": "FY2028 call not yet published as of 13 Dec 2026 (re-checked). Expected early April (FY2027 pattern: registration to 2 Apr, documents to 9 Apr 2026). Submission: application, not a conference submission.",
+   "funding": "3-year independent position",
+   "priority": 2,
+   "note": ""
+  },
+  {
+   "kind": "Fellowship",
+   "title": "JSPS Postdoctoral Fellowship for Research in Japan (Standard), 2nd round",
+   "date": "2027-04-23",
+   "end": "",
+   "place": "Japan",
+   "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html",
+   "deadline": "2027-04-23",
+   "deadlineText": "Host institution submits to JSPS by 23 Apr 2027, 5pm JST; internal host deadline about one month earlier (around March). Results early Aug 2027. Submission: application, not a conference submission.",
+   "funding": "Fully funded postdoc, starting 1 Sep – 30 Nov 2027",
+   "priority": 3,
+   "note": ""
+  },
+  {
+   "kind": "Fellowship",
+   "title": "MSCA Postdoctoral Fellowship, 2027 call",
+   "date": "2027-09-08",
+   "end": "",
+   "place": "Europe",
+   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
+   "deadline": "2027-09-08",
+   "deadlineText": "Opens 7 Apr 2027; deadline 8 Sep 2027, 17:00 Brussels. PhD must be defended by the deadline. Submission: application, not a conference submission.",
+   "funding": "Fully funded 1–2 year European fellowship",
+   "priority": 2,
+   "note": ""
+  },
+  {
+   "kind": "Fellowship",
+   "title": "Humboldt Research Fellowship",
+   "date": "2027",
+   "end": "",
+   "place": "Germany",
+   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+   "deadline": "",
+   "deadlineText": "Calls open 15 Mar, 15 Jul and 15 Nov; each closes once 800 applications are received. The 15 Nov 2026 call already hit the 800 cap and closed; next opens 15 Mar 2027 (November 2027 selection). Submission: application, not a conference submission.",
+   "funding": "Fully funded postdoc, 6–24 months",
+   "priority": 3,
+   "note": ""
+  }
+ ],
+ "future": [
+  {
+   "title": "Laser-dressed Fano resonances and weak transitions in helium",
+   "closeness": "Close",
+   "text": "Attosecond transient absorption of helium doubly excited states, where an intense laser couples a weakly populated state to a strongly populated one and boosts a nearly invisible transition by about an order of magnitude. The 2025 experiment used a few-level model — a full TDSE calculation of the same observables is missing. The same group has since shown laser-dressed dark states matter in strong-field HHG as well (He et al., arXiv:2611.07764, Nov 2026).",
+   "project": "Compute ATAS spectra for the laser-dressed 2s2p state and its neighbours with a delayed IR coupling field, and predict the enhancement of a weak transition (e.g. to sp2,4−) versus IR intensity and delay.",
+   "paper": "He et al., Nat. Commun. 16, 5322 (2025)",
+   "url": "https://doi.org/10.1038/s41467-025-60701-9"
+  },
+  {
+   "title": "Strong-field photoelectron holography with near-single-cycle pulses",
+   "closeness": "Close",
+   "text": "Photoelectron momentum distributions from tunnelling ionisation carry holographic “spider-leg” and “fishbone” fringes. CEP-stable sub-4-fs Yb lasers now make them quantitative, and theory is the bottleneck for interpreting each new dataset.",
+   "project": "Compute channel-resolved PMDs for helium driven by a near-single-cycle pulse with the existing TDSE, and extract the holographic fringes and scattering phase versus CEP — including a resonant-channel signature from the 2s2p state.",
+   "paper": "Hasan et al., Phys. Rev. Lett. 135, 263001 (2025)",
+   "url": "https://arxiv.org/abs/2509.01866"
+  },
+  {
+   "title": "Photoemission time delays near correlation minima",
+   "closeness": "Close",
+   "text": "Attosecond interferometry now measures photoemission delays precisely enough to expose electron correlation, most sharply near cross-section minima where theories disagree by hundreds of attoseconds.",
+   "project": "Compute the Wigner delay for photoemission from helium across the 2s2p Fano resonance, channel-resolved, from the scattering phases already in the existing TDSE — a natural companion to the helium paper. A sharper variant uses the frequency-separated continuum–continuum amplitude formalism (Liao & Lindroth, arXiv:2612.05788, Dec 2026) to isolate the continuum–continuum part of the delay and benchmark it against the full TDSE.",
+   "paper": "Li et al., arXiv:2505.04837 (2025)",
+   "url": "https://arxiv.org/abs/2505.04837"
+  },
+  {
+   "title": "Inversion-odd filtering of helium streaking PMDs",
+   "closeness": "Close",
+   "text": "In attosecond streaking, the photoelectron angular distribution contains an inversion-odd part that is usually discarded. Filtering it out isolates a P1/P3 pattern that yields an effective s/d two-photon amplitude ratio — a clean observable that survives electron correlation, with resonant signatures predicted near threshold in helium.",
+   "project": "Apply the inversion-odd P1/P3 filter to the existing channel-resolved 2s2p TDSE streaking PMDs: extract the s/d amplitude ratio across the resonance and look for the predicted resonant phase signatures.",
+   "paper": "Gao et al., arXiv:2610.24891 (2026)",
+   "url": "https://arxiv.org/abs/2610.24891",
+   "discussion": "gao-hasan-streaking.html"
+  },
+  {
+   "title": "Weak-field asymptotic theory: first-order corrections",
+   "closeness": "Close–Medium",
+   "text": "WFAT took two practical steps in 2025: an all-electron formulation for standard quantum-chemistry basis sets, and first-order corrections showing that orbital distortion can reverse qualitative predictions.",
+   "project": "Benchmark first-order WFAT against the existing helium TDSE for a clean atomic case, testing where it succeeds and where two-electron correlation breaks it.",
+   "paper": "Wahyutama et al., Phys. Rev. A 111, 013117 (2025)",
+   "url": "https://doi.org/10.1103/PhysRevA.111.013117"
+  },
+  {
+   "title": "Circular-dichroic ATAS: attosecond optical orientation",
+   "closeness": "Medium",
+   "text": "Circularly polarised XUV and NIR pulses pick out different pathways by selection rules, orienting angular momentum on attosecond timescales — circular dichroism in an isotropic gas, without any chiral sample.",
+   "project": "Extend the helium TDSE to circularly polarised XUV + IR fields and compute the circular-dichroic ATAS of the 2s2p resonance: co- versus counter-rotating signals versus delay.",
+   "paper": "Drescher et al., Phys. Rev. Lett. 135, 163201 (2025)",
+   "url": "https://arxiv.org/abs/2502.03116"
+  },
+  {
+   "title": "All-attosecond transient absorption (XUV-pump / XUV-probe)",
+   "closeness": "Medium",
+   "text": "Conventional ATAS uses an XUV pulse plus a femtosecond NIR pulse; the NIR perturbs the measurement and hides 1–5 fs dynamics. All-attosecond transient absorption uses attosecond XUV pulses for both pump and probe.",
+   "project": "Simulate XUV-pump/XUV-probe ATAS for helium with the existing TDSE — replace the IR probe with a second attosecond XUV pulse and compute the transient absorption of the 2s2p resonance.",
+   "paper": "Volkov et al., Nat. Commun. 17, 7572 (2026)",
+   "url": "https://www.nature.com/articles/s41467-026-76019-z"
+  },
+  {
+   "title": "Attosecond charge migration and ion–photoelectron entanglement",
+   "closeness": "Medium–Far",
+   "text": "In 2026, ion–photoelectron entanglement moved from a theoretical worry to something measured and controlled: in H₂, pulse delays control the electronic coherence of the dissociating ion.",
+   "project": "A scoping study only: with the existing two-electron TDSE, compute how coherence between two ionic channels in helium depends on the photoelectron's energy and angular momentum — the helium analogue of the H₂ result.",
+   "paper": "Koll et al., Nature 652, 82–88 (2026)",
+   "url": "https://doi.org/10.1038/s41586-026-10230-2"
+  },
+  {
+   "title": "Liquid-phase attosecond electron dynamics",
+   "closeness": "Far",
+   "text": "For the first time, electron motion in liquids has been timed with attosecond precision: 124 attoseconds per eV in water, matching quantum simulations at 125 as/eV. A headline result — but it needs liquid scattering theory, large-scale simulations, and a liquid microjet experiment the group does not have.",
+   "project": "Not a one-month project. Realistic routes are a postdoc in a liquid attosecond group, or a collaboration contributing helium TDSE expertise to a liquid-phase project.",
+   "paper": "Mondal et al., Nature (2026)",
+   "url": "https://doi.org/10.1038/s41586-026-11387-6"
+  }
+ ],
+ "futureUpdated": "2026-12-12"
 }

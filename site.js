@@ -43,7 +43,7 @@ const drawNav=name=>{if(!nav)return;
  nav.innerHTML=`<div class="in"><a class="brand" href="index.html"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="9.5" fill="none" stroke="#7fe6f7" stroke-width="1.4"/><circle cx="11" cy="11" r="5.5" fill="none" stroke="#8c98ff" stroke-width="1.4"/><circle cx="11" cy="11" r="2" fill="#fff"/></svg>${esc(name)}</a>
  <button class="tbtn" id="theme" aria-label="Switch light or dark theme" title="Light / dark">${themeIcon()?'☀':'☾'}</button>
  <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
- <div class="links">${PAGES.map(p=>`<a href="${p[0]}"${p[2]===page?' aria-current="page"':''}>${esc(NAVL[p[2]]||p[1])}</a>`).join('')}</div></div>`;
+ <div class="links">${PAGES.map(p=>`<a href="${p[0]}"${(p[2]===page||(page==='notes'&&p[2]==='future'))?' aria-current="page"':''}>${esc(NAVL[p[2]]||p[1])}</a>`).join('')}</div></div>`;
  const b=nav.querySelector('.burger');b.addEventListener('click',()=>{const o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o)});
  /* No colour-theme picker: the palette is chosen automatically each day.
     Any palette a visitor picked before is cleared so it cannot stick. */
@@ -148,7 +148,7 @@ function render(D){
 
  /* future possibilities */
  if(page==='future'){
-  set('future',(D.future||[]).map(f=>`<article class="card"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p>${f.project?`<p><b>One-month project:</b> ${esc(f.project)}</p>`:''}${f.paper?`<p>${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.paper)}</a>`:esc(f.paper)}</p>`:''}<div class="tags">${f.closeness?`<span>${esc(f.closeness)}</span>`:''}</div></article>`).join(''));
+  set('future',(D.future||[]).map(f=>`<article class="card"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p>${f.project?`<p><b>One-month project:</b> ${esc(f.project)}</p>`:''}${f.discussion?`<p><a href="${esc(f.discussion)}">Read my detailed discussion of this paper →</a></p>`:''}${f.paper?`<p>${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.paper)}</a>`:esc(f.paper)}</p>`:''}<div class="tags">${f.closeness?`<span>${esc(f.closeness)}</span>`:''}</div></article>`).join(''));
   if(D.futureUpdated)set('futUpd',`List prepared on ${fmt(D.futureUpdated)}. Directions are judged against my current work; always confirm details on the linked paper.`);
  }
  /* talks */

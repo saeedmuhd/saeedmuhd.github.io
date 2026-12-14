@@ -291,3 +291,18 @@ details.past{margin-top:26px}details.past summary{cursor:pointer;font-weight:600
 @media(max-width:600px){nav .in{gap:8px}nav .brand{font-size:16.5px;gap:8px}.pal>button,.tbtn,.burger{width:40px;height:40px}}
 .tphoto{display:block;margin:10px 0 4px}.tphoto img,.tfig img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid var(--rule)}
 .tfig{margin:12px 0 0;max-width:440px}.tfig figcaption{font-size:13px;color:var(--mut);margin-top:6px}
+
+/* discussion / notes pages */
+.article{max-width:78ch}
+.article h2{margin:2.2em 0 .5em;font-size:clamp(22px,3vw,30px)}
+.article h3{margin:1.6em 0 .4em}
+.article p,.article li{color:var(--mut);font-size:16.5px;line-height:1.75}
+.article strong{color:var(--ink)}
+.toc{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 22px;margin:0 0 28px}
+.toc ol{margin:0;padding-left:1.3em}
+.toc li{margin:.3em 0}
+.eq{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 18px;margin:16px 0;font-size:17px;overflow-x:auto;white-space:nowrap}
+.callout{border-left:4px solid var(--acc);background:var(--card);border-radius:0 12px 12px 0;padding:14px 18px;margin:18px 0}
+.fig{margin:24px 0}
+.fig img,.fig svg{width:100%;height:auto;border:1px solid var(--rule);border-radius:14px;background:#fff}
+.fig figcaption{font-size:13.5px;color:var(--mut);margin-top:10px;line-height:1.6}
