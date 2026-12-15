@@ -587,7 +587,7 @@
    "url": "https://www.aps.org/events/2027/damop-2027",
    "deadline": "2027-01-29",
    "est": true,
-   "deadlineText": "Not yet published by APS as of 15 Dec 2026 (re-checked; still no deadline on the APS page). Abstract window expected mid-December to late January (in 2026 it was 16 Dec – 30 Jan). Submission: abstract only (APS contributed abstracts, about 1,300 characters).",
+   "deadlineText": "Not yet published by APS as of 15 Dec 2026 (re-checked APS and DAMOP pages). Abstract window expected mid-December to late January (in 2026 it was 16 Dec – 30 Jan). Submission: abstract only (APS contributed abstracts, about 1,300 characters).",
    "funding": "Student travel grants; career fair on site",
    "priority": 2,
    "note": "The largest AMO meeting in North America."
@@ -669,6 +669,19 @@
    "funding": "",
    "priority": 3,
    "note": "Flagship biennial atomic-collisions conference with a strong-field (femto/attosecond) track."
+  },
+  {
+   "kind": "Conference",
+   "title": "JPS 2027 Annual Meeting (Physical Society of Japan)",
+   "date": "2027-09-15",
+   "end": "2027-09-18",
+   "place": "Nagoya University (Higashiyama Campus), Japan",
+   "url": "https://jps.or.jp/english/meetings-and-awards/meetings/futures.html",
+   "deadline": "",
+   "deadlineText": "Abstract and registration deadlines not yet published as of 15 Dec 2026. The 2027 Spring Meeting (16-19 Mar 2027) is online. Submission: abstract only.",
+   "funding": "",
+   "priority": 1,
+   "note": "Main onsite meeting of Japan's physics society; a low-cost domestic talk before the postdoc search."
   },
   {
    "kind": "Workshop",
