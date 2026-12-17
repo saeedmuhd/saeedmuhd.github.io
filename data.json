@@ -689,12 +689,12 @@
    "date": "2027-11-22",
    "end": "2027-11-26",
    "place": "Dresden, Germany",
-   "url": "https://www.pks.mpg.de/events/workshops-seminars",
+   "url": "https://www.pks.mpg.de/atom26",
    "deadline": "",
-   "deadlineText": "Application status not yet verified as of 17 Dec 2026 — re-check the MPIPKS workshops page. Submission: application + abstract for a contributed talk.",
+   "deadlineText": "Listed on the MPIPKS workshops page as 22–26 Nov 2027 (scientific coordinator Jan Michael Rost); no application deadline published as of 17 Dec 2026. Submission: application + abstract for a contributed talk.",
    "funding": "Accommodation and meals covered by the institute; limited travel support",
    "priority": 3,
-   "note": "MPIPKS workshop on atomic physics. Replaces the 2023 'Control of Ultrafast…' example previously listed under the rolling MPIPKS entry."
+   "note": "MPIPKS's recurring atomic-physics workshop, coordinated by Jan Michael Rost; a strong venue to meet European theory groups before the postdoc search."
   },
   {
    "kind": "Conference",
