@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Spectral:ital@1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261214b">
-<style>.article h2{scroll-margin-top:90px}.fig svg{width:100%;height:auto;display:block}</style>
+<style>.article h2{scroll-margin-top:90px}.fig svg{width:100%;height:auto;display:block}.article table{border-collapse:collapse;width:100%;margin:1em 0;font-size:.95em}.article th,.article td{border:1px solid currentColor;padding:.45em .6em;text-align:left;vertical-align:top}</style>
 </head>
 <body data-page="notes">
 <a class="skip" href="#main">Skip to content</a>
@@ -30,13 +30,14 @@
 <header class="band ph"><canvas class="map" aria-hidden="true"></canvas><div class="wrap"><h1>When the gas rewrites the spectrum</h1><p>A review of Fu, Xu, Lin and Jin (Phys. Rev. A 114, 063105, 2026) — propagation-enhanced side peaks near helium 2s2p, what is new, and why it matters for doubly excited helium.</p></div></header>
 <section class="band"><div class="wrap article">
   <p class="lead">Review note, 21 December 2026. The paper is Yong Fu, Feier Xu, C. D. Lin and Cheng Jin, “Enhancement of peak structures near the 2s2p resonance by macroscopic propagation in helium attosecond transient absorption spectra”, <a href="https://doi.org/10.1103/kmdl-gsxz" target="_blank" rel="noopener">Phys. Rev. A 114, 063105</a> (4 December 2026). It is also discussed on my <a href="future.html">Future possibilities</a> page.</p>
-  <p class="note">A note on sources: this review is based on the published abstract and the authors’ earlier open-access work on the same system. No arXiv preprint was found, so numerical parameters that are not in the abstract — densities, propagation lengths, pulse values — are not quoted here. No figures from the paper are reproduced; the schematic below is my own.</p>
+  <p class="note">A note on sources: updated 21 December 2026 after checking the full text. Key parameters: XUV pulse 200 as, centred at 60.15 eV, peak intensity 10<sup>10</sup> W/cm<sup>2</sup>; helium gas at 250 Torr; XUV–IR delays 20–50 fs (pulses essentially non-overlapping); at 40 fs delay the apparent peak shift is about 0.2 eV by 1.32 mm propagation. No figures from the paper are reproduced; the schematic below is my own.</p>
   <nav class="toc" aria-label="Contents"><ol>
     <li><a href="#summary">In one paragraph</a></li>
     <li><a href="#chain">The physical chain, step by step</a></li>
     <li><a href="#model">The model — what it is and is not</a></li>
     <li><a href="#new">What is new, and what is not</a></li>
     <li><a href="#mine">Why it matters for my work</a></li>
+    <li><a href="#tunnelling">Overlap with my work, and the tunnelling question</a></li>
     <li><a href="#questions">Open questions</a></li>
     <li><a href="#refs">References</a></li>
   </ol></nav>
@@ -116,7 +117,27 @@
     <li><strong>Caveats, honestly:</strong> this is a side project after the helium paper is finished, not before. The TDSE response must be computed over the needed delay/intensity grid, propagation coupling must be validated against the three-level limit first, and 1D propagation remains an idealization of any real target geometry.</li>
   </ul>
 
-  <h2 id="questions">6. Open questions</h2>
+  <h2 id="tunnelling">6. Overlap with my work, and the tunnelling question</h2>
+  <p>After publishing this review I discussed one point in detail: how much does this paper overlap with my own work, and does it do anything with tunnelling? The short answer: real overlap in the system, none in the tunnelling dynamics.</p>
+  <p><strong>Overlap.</strong> Same state — helium 2s2p, a doubly excited autoionizing resonance. Same core physics — the IR pulse truncates and modifies the autoionization decay, and the weak side structures beside the main peak carry that dynamics. Same warning — a single-atom result is not automatically what a measurement shows if propagation matters.</p>
+  <p><strong>Difference.</strong> Fu et al. compute attosecond transient absorption after macroscopic propagation, with a three-level atom. My work is single-atom <em>ab initio</em> TDSE with channel-resolved photoelectron momentum distributions (PMDs) under the IR probe. Different observable, different level of atomic theory, no propagation in mine — yet.</p>
+  <p><strong>Is PPT tunnelling?</strong> Yes. PPT (Perelomov–Popov–Terent’ev) <em>is</em> tunnelling-ionization theory; ADK is its quasi-static limit. But Fu et al. use PPT only for a <em>total rate</em>: how fast population leaves each level. In their equations the rate enters as an imaginary energy, −i<i>w<sub>i</sub></i>(<i>t</i>)/2 for state <i>i</i> (ground, 2s2p, dark state), so population decays as d<i>P<sub>i</sub></i>/d<i>t</i> = −<i>w<sub>i</sub></i>(<i>t</i>)<i>P<sub>i</sub></i>. The rate <i>w<sub>i</sub></i>(<i>t</i>) is a function of the instantaneous IR field strength through the pulse envelope, plus state parameters (ionization potential, effective charge) taken from their Ref. [48]. It is not a function of delay, propagation distance, or the XUV pulse. There is no tunnelling electron wave packet, no momentum or angular distribution, no phase, and no channel structure — no final He<sup>+</sup> state is specified. Tunnelling rate, yes; tunnelling dynamics, no. That PMD/channel space is exactly where my work sits, untouched by this paper.</p>
+  <p><strong>The numbers.</strong> The paper gives no <i>w</i>(<i>E</i>) curves — only peak rates at peak IR intensity, quoted as ħ<i>w</i> in eV so they can be compared directly with autoionization widths:</p>
+  <table>
+    <thead><tr><th>IR peak intensity, photon energy</th><th>State</th><th>PPT rate ħ<i>w</i> (eV)</th><th>Autoionization width (eV)</th></tr></thead>
+    <tbody>
+      <tr><td>5×10<sup>12</sup> W/cm<sup>2</sup>, 1.6 eV (strong-field ionization)</td><td>2s2p</td><td>0.33</td><td>0.037</td></tr>
+      <tr><td>5×10<sup>12</sup> W/cm<sup>2</sup>, 1.6 eV</td><td>2p<sup>2</sup></td><td>28</td><td>0.0059</td></tr>
+      <tr><td>10<sup>12</sup> W/cm<sup>2</sup>, 2.3 eV (Rabi, resonant 2s2p–2s<sup>2</sup>)</td><td>2s2p</td><td>0.009</td><td>0.037</td></tr>
+      <tr><td>10<sup>12</sup> W/cm<sup>2</sup>, 2.3 eV</td><td>2s<sup>2</sup></td><td>1.76×10<sup>−6</sup></td><td>0.125</td></tr>
+      <tr><td>10<sup>12</sup> W/cm<sup>2</sup>, 2.5 eV (off-resonant)</td><td>2s2p</td><td>0.005</td><td>0.037</td></tr>
+      <tr><td>10<sup>12</sup> W/cm<sup>2</sup>, 2.5 eV</td><td>2s<sup>2</sup></td><td>9.8×10<sup>−7</sup></td><td>0.125</td></tr>
+    </tbody>
+  </table>
+  <p>Reading the table: in the strong-field case IR ionization dominates autoionization by about an order of magnitude for 2s2p (0.33 vs 0.037 eV) and by orders of magnitude for 2p<sup>2</sup> — both populations are rapidly depleted. In the Rabi and off-resonant cases the PPT rates are well below the widths, so ionization is negligible and the dynamics is coherent coupling / Stark shift. To convert: <i>w</i> = (value in eV)/0.658 fs<sup>−1</sup>, so 0.33 eV corresponds to <i>w</i> ≈ 0.50 fs<sup>−1</sup>, a lifetime of about 2 fs at peak field.</p>
+  <p>So the entry point for my calculations is clear and does not compete with my PhD paper: replace the three-level response (with its PPT population loss) by the TDSE response in the propagation, and test whether the π jump and sequential side-peak enhancement survive full correlation, neighbouring resonances and real channel coupling — and, in reverse, whether propagation could distort PMD-inferred amplitudes or delays in a dense target.</p>
+
+  <h2 id="questions">7. Open questions</h2>
   <ol>
     <li>At what density×length (optical depth) does the first side-peak takeover occur, and is that reachable in existing ATA gas targets without other distortions dominating?</li>
     <li>How sensitive is the sequence to the IR intensity/delay — can delay scanning separate propagation enhancement from genuine dressing dynamics?</li>
@@ -124,7 +145,7 @@
     <li>With full correlation, do neighbouring doubly excited states get sequentially enhanced too — and could that mimic resonance assignments in dense-target spectra?</li>
   </ol>
 
-  <h2 id="refs">7. References</h2>
+  <h2 id="refs">8. References</h2>
   <ul>
     <li>Y. Fu, F. Xu, C. D. Lin and C. Jin, “Enhancement of peak structures near the 2s2p resonance by macroscopic propagation in helium attosecond transient absorption spectra”, <em>Physical Review A</em> 114, 063105 (2026). <a href="https://doi.org/10.1103/kmdl-gsxz" target="_blank" rel="noopener">DOI: 10.1103/kmdl-gsxz</a>.</li>
     <li>Y. Fu et al., “Controlling laser-dressed resonance line shape using attosecond extreme-ultraviolet pulse with a spectral minimum”, <em>Proceedings of the National Academy of Sciences USA</em> 121, e2307836121 (2024) — the same group’s three-level + propagation treatment of 2s2p, open access.</li>
