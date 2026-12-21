@@ -81,6 +81,11 @@
  },
  "news": [
   {
+   "date": "2026-12-21",
+   "text": "New review note: when the gas rewrites the spectrum — propagation-enhanced side peaks near helium 2s2p (Fu et al., Phys. Rev. A 2026), and what an ab initio TDSE test could add.",
+   "link": "fu-etal-propagation.html"
+  },
+  {
    "date": "2026-12-14",
    "text": "New discussion note: what Gao, Hasan et al. really isolate in attosecond streaking — the inversion-odd P1/P3 signal and the s/d ratio, and what it could mean for doubly excited helium.",
    "link": "gao-hasan-streaking.html"
@@ -836,7 +841,8 @@
    "text": "Attosecond transient absorption of helium doubly excited states, where an intense laser couples a weakly populated state to a strongly populated one and boosts a nearly invisible transition by about an order of magnitude. The 2025 experiment used a few-level model — a full TDSE calculation of the same observables is missing. The same group has since shown laser-dressed dark states matter in strong-field HHG as well (He et al., arXiv:2611.07764, Nov 2026). A December 2026 calculation (Fu et al., Phys. Rev. A 114, 063105) adds a macroscopic dimension: with a three-level atom coupled to one-dimensional Maxwell propagation, propagation through the gas sequentially enhances weak side peaks near the 2s2p resonance, driven by a π phase jump in the XUV spectral phase — so a single-atom spectrum alone may not match what an optically dense ATAS measurement shows.",
    "project": "Compute ATAS spectra for the laser-dressed 2s2p state and its neighbours with a delayed IR coupling field, and predict the enhancement of a weak transition (e.g. to sp2,4−) versus IR intensity and delay. A sharper variant: replace the three-level atom in the propagation model of Fu et al. (2026) with the ab initio TDSE response and test whether the propagation-enhanced side peaks and π phase jump survive electron correlation and the neighbouring doubly excited states.",
    "paper": "He et al., Nat. Commun. 16, 5322 (2025)",
-   "url": "https://doi.org/10.1038/s41467-025-60701-9"
+   "url": "https://doi.org/10.1038/s41467-025-60701-9",
+   "discussion": "fu-etal-propagation.html"
   },
   {
    "title": "Strong-field photoelectron holography with near-single-cycle pulses",

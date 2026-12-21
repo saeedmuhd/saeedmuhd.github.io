@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review: propagation-enhanced side peaks near helium 2s2p — Saeed Muhammad</title>
+<meta name="description" content="A review and discussion of Fu, Xu, Lin and Jin, Phys. Rev. A 114, 063105 (2026): macroscopic propagation sequentially enhances weak side peaks near the helium 2s2p resonance, driven by a pi phase jump — and what an ab initio TDSE test could add.">
+<link rel="canonical" href="https://saeedmuhd.github.io/fu-etal-propagation.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Review: propagation-enhanced side peaks near helium 2s2p — Saeed Muhammad">
+<meta property="og:description" content="When the gas rewrites the spectrum: propagation, a pi spectral-phase jump, and weak side peaks near helium 2s2p — what Fu et al. show, what is new, and the missing TDSE test.">
+<meta property="og:url" content="https://saeedmuhd.github.io/fu-etal-propagation.html">
+<meta property="og:image" content="https://saeedmuhd.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://saeedmuhd.github.io/assets/og-image.png">
+<meta name="theme-color" content="#0a0f33">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;localStorage.removeItem('palette');const P=['indigo','ocean','forest','sunset','graphite'],a=new Date(2026,11,3),n=new Date();n.setHours(0,0,0,0);const d=P[Math.max(0,Math.round((n-a)/864e5))%P.length];if(d!=='indigo')document.documentElement.dataset.palette=d}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Spectral:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261214b">
+<style>.article h2{scroll-margin-top:90px}.fig svg{width:100%;height:auto;display:block}</style>
+</head>
+<body data-page="notes">
+<a class="skip" href="#main">Skip to content</a>
+<nav id="nav" aria-label="Main"></nav>
+<main id="main">
+<header class="band ph"><canvas class="map" aria-hidden="true"></canvas><div class="wrap"><h1>When the gas rewrites the spectrum</h1><p>A review of Fu, Xu, Lin and Jin (Phys. Rev. A 114, 063105, 2026) — propagation-enhanced side peaks near helium 2s2p, what is new, and why it matters for doubly excited helium.</p></div></header>
+<section class="band"><div class="wrap article">
+  <p class="lead">Review note, 21 December 2026. The paper is Yong Fu, Feier Xu, C. D. Lin and Cheng Jin, “Enhancement of peak structures near the 2s2p resonance by macroscopic propagation in helium attosecond transient absorption spectra”, <a href="https://doi.org/10.1103/kmdl-gsxz" target="_blank" rel="noopener">Phys. Rev. A 114, 063105</a> (4 December 2026). It is also discussed on my <a href="future.html">Future possibilities</a> page.</p>
+  <p class="note">A note on sources: this review is based on the published abstract and the authors’ earlier open-access work on the same system. No arXiv preprint was found, so numerical parameters that are not in the abstract — densities, propagation lengths, pulse values — are not quoted here. No figures from the paper are reproduced; the schematic below is my own.</p>
+  <nav class="toc" aria-label="Contents"><ol>
+    <li><a href="#summary">In one paragraph</a></li>
+    <li><a href="#chain">The physical chain, step by step</a></li>
+    <li><a href="#model">The model — what it is and is not</a></li>
+    <li><a href="#new">What is new, and what is not</a></li>
+    <li><a href="#mine">Why it matters for my work</a></li>
+    <li><a href="#questions">Open questions</a></li>
+    <li><a href="#refs">References</a></li>
+  </ol></nav>
+
+  <h2 id="summary">1. In one paragraph</h2>
+  <p>In attosecond transient absorption (ATA), an XUV attosecond pulse excites helium near the 2s2p doubly excited (autoionizing) state, and a delayed femtosecond IR pulse dresses it. The measured absorption spectrum is usually read as a single-atom spectrum. Fu et al. show this reading can fail in a specific, interesting way: the single atom gives one main absorption peak plus weak side structures, but as the XUV pulse propagates through an optically dense gas, the weak side peaks are enhanced one after another, and a side peak can become the dominant feature. The switch is not caused by a sudden change in the atom. It is caused by an approximately π jump in the spectral phase of the propagating XUV pulse. So gas density and propagation length become control knobs for spectral features away from the main resonance — and also a warning: a strong side peak in a dense-target ATA spectrum need not mean a strong single-atom feature.</p>
+
+  <figure class="fig">
+    <svg viewBox="0 0 720 300" role="img" aria-label="Schematic: an XUV pulse enters a helium gas, propagation creates an out-of-phase subpulse, the spectral phase jumps by pi, and a weak side peak becomes dominant" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+      <g fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M20 150 L95 150" marker-end="url(#arr)"/>
+        <path d="M30 150 q10 -55 20 0 q10 55 20 0" stroke-width="2.5"/>
+        <rect x="110" y="70" width="250" height="160" rx="10" stroke-dasharray="6 5"/>
+        <circle cx="150" cy="110" r="5"/><circle cx="205" cy="165" r="5"/><circle cx="260" cy="105" r="5"/><circle cx="315" cy="170" r="5"/><circle cx="180" cy="200" r="5"/><circle cx="290" cy="205" r="5"/>
+        <path d="M125 150 q18 -60 36 0 q18 60 36 0 q18 -45 36 0 q18 45 36 0 q18 -30 36 0" opacity="0.85"/>
+        <path d="M375 150 L450 150" marker-end="url(#arr)"/>
+        <path d="M390 150 q10 -35 20 0 q10 35 20 0" opacity="0.6"/>
+        <path d="M395 185 q10 35 20 0 q10 -35 20 0" stroke-dasharray="4 4"/>
+        <path d="M470 250 L700 250" marker-end="url(#arr)"/>
+        <path d="M470 250 L700 60" opacity="0.35"/>
+        <path d="M500 250 q12 -35 24 0 M548 250 q14 -120 28 0 M600 250 q12 -55 24 0 M645 250 q10 -25 20 0" stroke-width="2.5"/>
+      </g>
+      <g fill="currentColor" font-family="Inter, sans-serif" font-size="15">
+        <text x="18" y="105">XUV in</text>
+        <text x="150" y="52">helium gas — layer after layer</text>
+        <text x="382" y="105">out-of-phase</text>
+        <text x="382" y="228">subpulse</text>
+        <text x="505" y="40">side peak now dominant</text>
+        <text x="520" y="282">photon energy</text>
+        <text x="150" y="282">π spectral-phase jump hands over dominance</text>
+      </g>
+    </svg>
+    <figcaption><strong>My schematic.</strong> Left: the XUV pulse enters the gas with one main peak and weak side structures. Middle: propagation builds a subpulse out of phase with the main pulse; when it overtakes it in amplitude, the spectral phase jumps by about π. Right: a formerly weak side peak becomes the dominant absorption feature. Original diagram for this page, not data from the paper.</figcaption>
+  </figure>
+
+  <h2 id="chain">2. The physical chain, step by step</h2>
+  <p><strong>Step 1 — single atom first.</strong> The femtosecond IR pulse modulates the 2s2p resonance (depending on regime: strong-field ionization of the dressed state, Rabi oscillations between coupled states, or off-resonant AC Stark shifts). This modulation puts a principal absorption peak in the spectrum, with a series of weak side structures beside it. At this stage the side peaks are small — easy to ignore.</p>
+  <p><strong>Step 2 — then the pulse travels.</strong> In a real gas target the XUV pulse does not meet one atom; it meets layer after layer. Each layer absorbs and re-emits, so the pulse that reaches the next layer is already reshaped. This is macroscopic propagation, modelled here with one-dimensional Maxwell wave propagation coupled to the atomic response.</p>
+  <p><strong>Step 3 — first effect: the main peak grows.</strong> Initially propagation narrows and strengthens the principal peak — the familiar optically-dense reshaping of the main resonance.</p>
+  <p><strong>Step 4 — then the local response flips.</strong> As propagation continues, the response of a single layer evolves from absorption toward emission at the main-peak energy. The main feature stops being simply enhanced.</p>
+  <p><strong>Step 5 — a side peak takes over.</strong> An adjacent side structure emerges as the dominant absorption feature. Read naively, one might think the atom changed. It did not — the light did.</p>
+  <p><strong>Step 6 — the mechanism: a π phase jump.</strong> Propagation generates subpulses that evolve out of phase with the main XUV pulse. When a subpulse exceeds the main pulse in spectral amplitude at some energy, the spectral phase there jumps by about π. That sign flip converts what was adding up as absorption into the opposite, and hands dominance to the neighbouring peak.</p>
+  <p><strong>Step 7 — it repeats.</strong> The same process then enhances the next structure, and so on — different peaks are sequentially enhanced as density or length increases.</p>
+  <p><strong>Step 8 — it is not regime-specific.</strong> The behaviour persists in all three interaction regimes studied (strong-field ionization, Rabi oscillations, off-resonant coupling). That robustness is the paper’s strongest claim: this is a propagation effect, not a quirk of one dressing mechanism.</p>
+
+  <h2 id="model">3. The model — what it is and is not</h2>
+  <ul>
+    <li><strong>Atom:</strong> a three-level model of helium (ground state, the bright 2s2p autoionizing state, and a dark coupled state, with autoionization width) — the same family of model this group used in their 2024 PNAS work on shaped-XUV control of the 2s2p line shape.</li>
+    <li><strong>Light:</strong> one-dimensional Maxwell propagation of the XUV pulse through the medium; attosecond XUV pump, femtosecond IR probe/dressing.</li>
+    <li><strong>What this captures well:</strong> the coherent build-up, phase evolution and subpulse formation that cause the effect. For a phase-jump mechanism, a reduced atomic model coupled to real propagation is a reasonable and interpretable choice.</li>
+    <li><strong>What it leaves out:</strong> full two-electron correlation, neighbouring doubly excited states (for example other sp resonances and Rydberg series converging to He<sup>+</sup>(n=2)), the full continuum structure and channel coupling, transverse (3D) propagation and focusing geometry, and any experimental imperfections. Whether the sequential enhancement survives those is exactly the open question below.</li>
+  </ul>
+
+  <h2 id="new">4. What is new, and what is not</h2>
+  <p><strong>Not new:</strong></p>
+  <ul>
+    <li>ATA spectroscopy of helium 2s2p and IR dressing of its Fano line shape — established for over a decade.</li>
+    <li>Macroscopic propagation strongly reshaping the <em>principal</em> resonance in optically dense media — known, and stated as known by the authors.</li>
+    <li>Three-level models of 2s2p and 1D Maxwell propagation as tools — standard in this literature, including the authors’ own earlier work.</li>
+    <li>Spectral phase jumps and subpulse formation in propagation — known ingredients.</li>
+  </ul>
+  <p><strong>New — the actual claim:</strong></p>
+  <ul>
+    <li>The focus shifts from the main peak to the <em>weak side structures</em>: propagation does not just distort the main feature, it sequentially enhances side peaks until one dominates.</li>
+    <li>The mechanism is pinned down: an approximately π spectral-phase jump when an out-of-phase propagation subpulse overtakes the main pulse in amplitude — not an abrupt change in electronic dynamics.</li>
+    <li>The effect is shown across three distinct dressing regimes, making density and propagation length general control parameters for off-resonance spectral features.</li>
+  </ul>
+  <p>That is a clean, physical result. It is a theory paper; no new experiment is reported, and the abstract does not claim experimental confirmation of the side-peak takeover.</p>
+
+  <h2 id="mine">5. Why it matters for my work</h2>
+  <p>My PhD work is single-atom TDSE of helium 2s2p with channel-resolved photoelectron momentum distributions under XUV+IR fields. This paper is the complementary half of the same physics:</p>
+  <ul>
+    <li><strong>Interpretation warning:</strong> if a future ATA measurement (or a collaborator’s spectrum) shows a strong side feature near 2s2p, density/length dependence must be checked before assigning it to single-atom dynamics, a neighbouring resonance, or correlation effects.</li>
+    <li><strong>The missing calculation:</strong> the propagation result rests on a three-level atom. Nobody has yet put the <em>ab initio</em> two-electron TDSE response — with real correlation, neighbouring doubly excited states and channel coupling — into the propagation. That is precisely the response my codes compute.</li>
+    <li><strong>A concrete one-month test:</strong> take the TDSE dipole response for the same XUV+IR scheme, feed it as the single-layer response into 1D Maxwell propagation, and ask three questions: (1) Do the side peaks still enhance sequentially? (2) Does the π phase jump survive at the same density×length? (3) Do neighbouring resonances add their own side structures that propagation then amplifies — that is, can propagation <em>create</em> a false “new resonance” signature? Even a negative answer (correlation washes the effect out) is publishable knowledge.</li>
+    <li><strong>Caveats, honestly:</strong> this is a side project after the helium paper is finished, not before. The TDSE response must be computed over the needed delay/intensity grid, propagation coupling must be validated against the three-level limit first, and 1D propagation remains an idealization of any real target geometry.</li>
+  </ul>
+
+  <h2 id="questions">6. Open questions</h2>
+  <ol>
+    <li>At what density×length (optical depth) does the first side-peak takeover occur, and is that reachable in existing ATA gas targets without other distortions dominating?</li>
+    <li>How sensitive is the sequence to the IR intensity/delay — can delay scanning separate propagation enhancement from genuine dressing dynamics?</li>
+    <li>Does the π jump leave a signature in the transmitted pulse’s time-domain subpulse structure that could be measured directly?</li>
+    <li>With full correlation, do neighbouring doubly excited states get sequentially enhanced too — and could that mimic resonance assignments in dense-target spectra?</li>
+  </ol>
+
+  <h2 id="refs">7. References</h2>
+  <ul>
+    <li>Y. Fu, F. Xu, C. D. Lin and C. Jin, “Enhancement of peak structures near the 2s2p resonance by macroscopic propagation in helium attosecond transient absorption spectra”, <em>Physical Review A</em> 114, 063105 (2026). <a href="https://doi.org/10.1103/kmdl-gsxz" target="_blank" rel="noopener">DOI: 10.1103/kmdl-gsxz</a>.</li>
+    <li>Y. Fu et al., “Controlling laser-dressed resonance line shape using attosecond extreme-ultraviolet pulse with a spectral minimum”, <em>Proceedings of the National Academy of Sciences USA</em> 121, e2307836121 (2024) — the same group’s three-level + propagation treatment of 2s2p, open access.</li>
+    <li>My <a href="future.html">Future possibilities</a> page, where this direction is listed under laser-dressed Fano resonances and weak transitions in helium; and my companion <a href="gao-hasan-streaking.html">discussion of Gao, Hasan et al.</a> on the streaking side of the same resonance physics.</li>
+  </ul>
+  <p class="note">Written 21 December 2026. All interpretation and assessment are mine. I have no publications yet — this note is a review of other authors’ work and a proposed test on my own calculations, not a publication.</p>
+</div></section>
+</main>
+<footer id="foot"></footer>
+<script src="site.js?v=20261214b"></script>
+</body>
+</html>
