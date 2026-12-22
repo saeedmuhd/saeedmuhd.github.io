@@ -836,16 +836,32 @@
  ],
  "future": [
   {
-   "title": "Laser-dressed Fano resonances and weak transitions in helium",
+   "title": "Paper: He et al. (2025) — laser-dressed Fano resonances in helium",
    "closeness": "Close",
-   "text": "Attosecond transient absorption of helium doubly excited states, where an intense laser couples a weakly populated state to a strongly populated one and boosts a nearly invisible transition by about an order of magnitude. The 2025 experiment used a few-level model — a full TDSE calculation of the same observables is missing. The same group has since shown laser-dressed dark states matter in strong-field HHG as well (He et al., arXiv:2611.07764, Nov 2026). A December 2026 calculation (Fu et al., Phys. Rev. A 114, 063105) adds a macroscopic dimension: with a three-level atom coupled to one-dimensional Maxwell propagation, propagation through the gas sequentially enhances weak side peaks near the 2s2p resonance, driven by a π phase jump in the XUV spectral phase — so a single-atom spectrum alone may not match what an optically dense ATAS measurement shows.",
-   "project": "Compute ATAS spectra for the laser-dressed 2s2p state and its neighbours with a delayed IR coupling field, and predict the enhancement of a weak transition (e.g. to sp2,4−) versus IR intensity and delay. A sharper variant: replace the three-level atom in the propagation model of Fu et al. (2026) with the ab initio TDSE response and test whether the propagation-enhanced side peaks and π phase jump survive electron correlation and the neighbouring doubly excited states.",
+   "text": "Attosecond transient absorption of helium doubly excited states, where an intense laser couples a weakly populated state to a strongly populated one and boosts a nearly invisible transition by about an order of magnitude. The 2025 experiment used a few-level model — a full TDSE calculation of the same observables is missing.",
+   "project": "Compute ATAS spectra for the laser-dressed 2s2p state and its neighbours with a delayed IR coupling field, and predict the enhancement of a weak transition (e.g. to sp2,4−) versus IR intensity and delay.",
    "paper": "He et al., Nat. Commun. 16, 5322 (2025)",
-   "url": "https://doi.org/10.1038/s41467-025-60701-9",
+   "url": "https://doi.org/10.1038/s41467-025-60701-9"
+  },
+  {
+   "title": "Paper: Fu et al. (2026) — propagation-enhanced side peaks near helium 2s2p",
+   "closeness": "Close",
+   "text": "Macroscopic propagation through optically dense helium sequentially enhances weak side peaks near the 2s2p resonance in attosecond transient absorption, driven by a π phase jump in the XUV spectral phase when out-of-phase subpulses overtake the main pulse. Their model is a three-level atom coupled to one-dimensional Maxwell propagation, with tunnelling included only as PPT total population-loss rates — no photoelectron momentum, angular, channel or phase dynamics.",
+   "project": "Replace the three-level atom in the propagation model with the ab initio TDSE response and test whether the propagation-enhanced side peaks and π phase jump survive electron correlation and the neighbouring doubly excited states.",
+   "paper": "Fu et al., Phys. Rev. A 114, 063105 (2026)",
+   "url": "https://doi.org/10.1103/kmdl-gsxz",
    "discussion": "fu-etal-propagation.html"
   },
   {
-   "title": "Strong-field photoelectron holography with near-single-cycle pulses",
+   "title": "Paper: He et al. (2026) — laser-dressed dark states in strong-field HHG",
+   "closeness": "Close",
+   "text": "The same group as the 2025 helium ATAS work has shown laser-dressed dark states also matter in strong-field high-harmonic generation.",
+   "project": "Scoping variant of the helium ATAS project: check whether dark-state dressing changes HHG observables in a TDSE calculation for helium.",
+   "paper": "He et al., arXiv:2611.07764 (2026)",
+   "url": "https://arxiv.org/abs/2611.07764"
+  },
+  {
+   "title": "Paper: Hasan et al. (2025) — strong-field photoelectron holography",
    "closeness": "Close",
    "text": "Photoelectron momentum distributions from tunnelling ionisation carry holographic “spider-leg” and “fishbone” fringes. CEP-stable sub-4-fs Yb lasers now make them quantitative, and theory is the bottleneck for interpreting each new dataset.",
    "project": "Compute channel-resolved PMDs for helium driven by a near-single-cycle pulse with the existing TDSE, and extract the holographic fringes and scattering phase versus CEP — including a resonant-channel signature from the 2s2p state.",
@@ -853,15 +869,23 @@
    "url": "https://arxiv.org/abs/2509.01866"
   },
   {
-   "title": "Photoemission time delays near correlation minima",
+   "title": "Paper: Li et al. (2025) — photoemission delays near correlation minima",
    "closeness": "Close",
    "text": "Attosecond interferometry now measures photoemission delays precisely enough to expose electron correlation, most sharply near cross-section minima where theories disagree by hundreds of attoseconds.",
-   "project": "Compute the Wigner delay for photoemission from helium across the 2s2p Fano resonance, channel-resolved, from the scattering phases already in the existing TDSE — a natural companion to the helium paper. A sharper variant uses the frequency-separated continuum–continuum amplitude formalism (Liao & Lindroth, arXiv:2612.05788, Dec 2026) to isolate the continuum–continuum part of the delay and benchmark it against the full TDSE.",
+   "project": "Compute the Wigner delay for photoemission from helium across the 2s2p Fano resonance, channel-resolved, from the scattering phases already in the existing TDSE — a natural companion to the helium paper.",
    "paper": "Li et al., arXiv:2505.04837 (2025)",
    "url": "https://arxiv.org/abs/2505.04837"
   },
   {
-   "title": "Inversion-odd filtering of helium streaking PMDs",
+   "title": "Paper: Liao & Lindroth (2026) — continuum–continuum delay formalism",
+   "closeness": "Close",
+   "text": "A frequency-separated continuum–continuum amplitude formalism isolates the continuum–continuum part of the photoemission delay.",
+   "project": "Use the formalism to isolate the continuum–continuum part of the helium 2s2p delay and benchmark it against the full TDSE.",
+   "paper": "Liao & Lindroth, arXiv:2612.05788 (2026)",
+   "url": "https://arxiv.org/abs/2612.05788"
+  },
+  {
+   "title": "Paper: Gao et al. (2026) — inversion-odd filtering of helium streaking",
    "closeness": "Close",
    "text": "In attosecond streaking, the photoelectron angular distribution contains an inversion-odd part that is usually discarded. Filtering it out isolates a P1/P3 pattern that yields an effective s/d two-photon amplitude ratio — a clean observable that survives electron correlation, with resonant signatures predicted near threshold in helium.",
    "project": "Apply the inversion-odd P1/P3 filter to the existing channel-resolved 2s2p TDSE streaking PMDs: extract the s/d amplitude ratio across the resonance and look for the predicted resonant phase signatures.",
@@ -870,7 +894,7 @@
    "discussion": "gao-hasan-streaking.html"
   },
   {
-   "title": "Weak-field asymptotic theory: first-order corrections",
+   "title": "Paper: Wahyutama et al. (2025) — WFAT first-order corrections",
    "closeness": "Close–Medium",
    "text": "WFAT took two practical steps in 2025: an all-electron formulation for standard quantum-chemistry basis sets, and first-order corrections showing that orbital distortion can reverse qualitative predictions.",
    "project": "Benchmark first-order WFAT against the existing helium TDSE for a clean atomic case, testing where it succeeds and where two-electron correlation breaks it.",
@@ -878,7 +902,7 @@
    "url": "https://doi.org/10.1103/PhysRevA.111.013117"
   },
   {
-   "title": "Circular-dichroic ATAS: attosecond optical orientation",
+   "title": "Paper: Drescher et al. (2025) — circular-dichroic ATAS",
    "closeness": "Medium",
    "text": "Circularly polarised XUV and NIR pulses pick out different pathways by selection rules, orienting angular momentum on attosecond timescales — circular dichroism in an isotropic gas, without any chiral sample.",
    "project": "Extend the helium TDSE to circularly polarised XUV + IR fields and compute the circular-dichroic ATAS of the 2s2p resonance: co- versus counter-rotating signals versus delay.",
@@ -886,7 +910,7 @@
    "url": "https://arxiv.org/abs/2502.03116"
   },
   {
-   "title": "All-attosecond transient absorption (XUV-pump / XUV-probe)",
+   "title": "Paper: Volkov et al. (2026) — all-attosecond transient absorption",
    "closeness": "Medium",
    "text": "Conventional ATAS uses an XUV pulse plus a femtosecond NIR pulse; the NIR perturbs the measurement and hides 1–5 fs dynamics. All-attosecond transient absorption uses attosecond XUV pulses for both pump and probe.",
    "project": "Simulate XUV-pump/XUV-probe ATAS for helium with the existing TDSE — replace the IR probe with a second attosecond XUV pulse and compute the transient absorption of the 2s2p resonance.",
@@ -894,7 +918,7 @@
    "url": "https://www.nature.com/articles/s41467-026-76019-z"
   },
   {
-   "title": "Attosecond charge migration and ion–photoelectron entanglement",
+   "title": "Paper: Koll et al. (2026) — charge migration and ion–photoelectron entanglement",
    "closeness": "Medium–Far",
    "text": "In 2026, ion–photoelectron entanglement moved from a theoretical worry to something measured and controlled: in H₂, pulse delays control the electronic coherence of the dissociating ion.",
    "project": "A scoping study only: with the existing two-electron TDSE, compute how coherence between two ionic channels in helium depends on the photoelectron's energy and angular momentum — the helium analogue of the H₂ result.",
@@ -902,7 +926,7 @@
    "url": "https://doi.org/10.1038/s41586-026-10230-2"
   },
   {
-   "title": "Liquid-phase attosecond electron dynamics",
+   "title": "Paper: Mondal et al. (2026) — liquid-phase attosecond electron dynamics",
    "closeness": "Far",
    "text": "For the first time, electron motion in liquids has been timed with attosecond precision: 124 attoseconds per eV in water, matching quantum simulations at 125 as/eV. A headline result — but it needs liquid scattering theory, large-scale simulations, and a liquid microjet experiment the group does not have.",
    "project": "Not a one-month project. Realistic routes are a postdoc in a liquid attosecond group, or a collaboration contributing helium TDSE expertise to a liquid-phase project.",
@@ -910,5 +934,5 @@
    "url": "https://doi.org/10.1038/s41586-026-11387-6"
   }
  ],
- "futureUpdated": "2026-12-21"
+ "futureUpdated": "2026-12-22"
 }
