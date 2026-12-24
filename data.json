@@ -885,6 +885,14 @@
    "url": "https://arxiv.org/abs/2612.05788"
   },
   {
+   "title": "Paper: Kheifets (2026) — negative photoionization delay at Cooper minima",
+   "closeness": "Close",
+   "text": "Negative photoionization time delays near atomic Cooper minima are analysed for three mechanisms — partial-wave interference in noble-gas valence shells, many-electron correlations at Amusia–Cooper minima, and relativistic channel splitting in alkaline-earth atoms. A generalized Fano zero–pole parameterization reproduces the cross sections and, once the phase branch is specified, the sign of the delay excursion; retardedness constrains the pole but not which half-plane the zero lies in, so a negative delay need not violate causality. The systems are not helium, and the result is an interpretive framework rather than a new measurement.",
+   "project": "Small analysis of existing amplitudes, not a new simulation campaign: fit the channel-resolved helium 2s2p photoionization amplitude near its Fano minimum with the generalized Fano zero–pole form, locate the zero and its winding, and check how the sign of the Wigner-delay excursion follows — then test whether IR dressing moves the zero across the real axis.",
+   "paper": "Kheifets, arXiv:2612.36055 (2026)",
+   "url": "https://arxiv.org/abs/2612.36055"
+  },
+  {
    "title": "Paper: Gao et al. (2026) — inversion-odd filtering of helium streaking",
    "closeness": "Close",
    "text": "In attosecond streaking, the photoelectron angular distribution contains an inversion-odd part that is usually discarded. Filtering it out isolates a P1/P3 pattern that yields an effective s/d two-photon amplitude ratio — a clean observable that survives electron correlation, with resonant signatures predicted near threshold in helium.",
@@ -934,5 +942,5 @@
    "url": "https://doi.org/10.1038/s41586-026-11387-6"
   }
  ],
- "futureUpdated": "2026-12-22"
+ "futureUpdated": "2026-12-25"
 }
