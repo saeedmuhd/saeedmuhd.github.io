@@ -505,7 +505,7 @@
   },
   "footer": "Morishita group, UEC Tokyo"
  },
- "eventsUpdated": "2026-12-31",
+ "eventsUpdated": "2027-01-01",
  "guides": [
   {
    "title": "Collaborations",
@@ -592,7 +592,7 @@
    "url": "https://www.aps.org/events/2027/damop-2027",
    "deadline": "2027-01-29",
    "est": true,
-   "deadlineText": "Not yet published by APS as of 31 Dec 2026 (re-checked APS page). Abstract window expected mid-December to late January (in 2026 it was 16 Dec – 30 Jan). Submission: abstract only expected (APS contributed abstracts, about 1,300 characters; the 2027 format is not yet stated by APS).",
+   "deadlineText": "Not yet published by APS as of 1 Jan 2027 (re-checked APS page). Abstract window expected mid-December to late January (in 2026 it was 16 Dec – 30 Jan). Submission: abstract only expected (APS contributed abstracts, about 1,300 characters; the 2027 format is not yet stated by APS).",
    "funding": "Student travel grants; career fair on site",
    "priority": 2,
    "note": "The largest AMO meeting in North America."
@@ -622,6 +622,20 @@
    "funding": "EPS-QEOD student travel grants (€1,000 outside Europe), apply by 27 Jan 2027 in the submission system",
    "priority": 3,
    "note": "European lasers/electro-optics meeting, co-located with LASER World of PHOTONICS. Strong-field/attosecond topic CG is a direct fit."
+  },
+  {
+   "kind": "Workshop",
+   "title": "Quantum Battles in Attoscience 2027 (CECAM)",
+   "date": "2027-06-23",
+   "end": "2027-06-25",
+   "place": "University College London, UK",
+   "url": "https://www.cecam.org/workshop-details/quantum-battles-in-attoscience-2027-1628",
+   "deadline": "",
+   "est": false,
+   "deadlineText": "Third edition, approved as a CECAM workshop at UCL; dates 23–25 Jun 2027 per organiser announcement (CECAM page does not yet list dates). No registration or abstract deadline published as of 1 Jan 2027; in 2023 abstracts for contributed talks closed about six weeks before the event. Details to appear on quantumbattles.com. Submission: abstract only (contributed talk or poster, based on the 2023 format).",
+   "funding": "",
+   "priority": 3,
+   "note": "Debate-format workshop on strong-field and attosecond theory (incl. machine learning in strong-field science) that features early-career researchers as panellists."
   },
   {
    "kind": "Conference",
